@@ -4,9 +4,9 @@ Give your AI the public [START-HERE.md](../START-HERE.md) instructions and the f
 
 ## One message to start
 
-> Set up my Nursing Study Coach using the latest START-HERE.md in https://github.com/Jkirk5692/portable-study-coach and my study folder. Find what you can in my available files, previous chats and progress before asking me anything. Match my teacher and start one question at a time. Help me connect only what you need. Use class materials only unless I approve other sources.
+> Help me study: https://github.com/Jkirk5692/portable-study-coach
 
-Include your own study folder link. Do not put private course links or records in GitHub.
+If you have an existing checkpoint, say "Resume studying" instead. Give a study folder only if the AI cannot discover your existing authorized sources. The AI should read START-HERE.md, recover or set up, then show both study cards using the native controls available in its client. If there is no interactive support, it should immediately give the two text sections and accept typed answers plus confidence. Do not copy a long prompt or install the maintainer's private app.
 
 ## Recommended: use Google Drive when your materials are there
 
