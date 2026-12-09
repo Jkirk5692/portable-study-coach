@@ -98,3 +98,7 @@ Retain the v1.7.1 candidate planner's per-course budget, repair cap, novelty, du
 
 - Enabled confidence must be an actual interactive surface, not visual-only. Test the live native card's three controls, local advance, double tap and one final receipt. Gray supported primary interaction is preferable to broken green styling.
 - At an intermediate item, copy the committed prefix and current uncommitted selection; typed continuation must not count that selection until confidence is committed. Reconcile ambiguous final delivery before resending. Preserve original block IDs and order. Do not call a previous message's card patched by a repo update.
+
+## Executable v1.9.2 interaction regression
+
+Run test_rapid_interaction.py as part of the existing suite. Verify activation only after selection, exact commitment, local next item, stale/duplicate rejection, multi-response toggle, empty and nonempty recovery, authoritative-prefix conflict rejection, final answer included exactly once, and latched delivery on restore. Report live acceptance separately, including unverified final send and actual host recovery. Never use real learner answers in public fixtures.

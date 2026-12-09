@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.2 — 2026-12-09
+
+- Incorporate reported live replacement-card success (two local advances, selected third answer, no premature reveal); precise original cause remains unconfirmed.
+- Extend existing rapid controller with single-state selection/confidence, stale-tap rejection, exact final receipt, and private manifest-bound recovery preserving uncommitted selection and verified saved prefix. No auto replay after final delivery request.
+- Eight new interaction regressions and full public suite (113/113) passed on Nitro, plus readiness CLI example. New host final-send and reload acceptance remain open. Prior releases preserved.
+
 ## 1.9.1 — 2026-12-09
 
 - Prioritize supported confidence interaction over cosmetic styling; explicit synchronous commit and final-receipt rules.
