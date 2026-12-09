@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.1 — 2026-12-09
+
+- Clarify optional free GitHub signup (including Google/Apple sign-in) and the distinction between public reading, authentication and issue-writing access.
+- Add official setup/permission references and explicit capability checks; retain the nonblocking, no-account study fallback.
+- No scoring or reporting-helper code changes.
+
 ## 1.5.0 — 2026-12-09
 
 - Add AI-owned error recovery and structured public GitHub issue reporting, with no student-authored form required.

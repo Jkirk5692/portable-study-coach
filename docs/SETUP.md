@@ -31,3 +31,16 @@ Keep all private records, clinical identifiers, restricted assessments and keys 
 Tell your AI what happened in everyday words, or let it recognize a failed action. The AI prepares the bug report, not the student. Follow [BUG-REPORTING.md](BUG-REPORTING.md). GitHub posting is optional and needs authorized access and the learner's permission. Use the safe study fallback immediately; do not block studying on installing another plugin.
 
 Reporting is not a setup step. The AI prepares reports automatically and uses existing scoped authorization if supported; otherwise it keeps them private and does not stop the student from studying.
+
+## Optional: GitHub account for automatic bug reporting
+
+Reading the public Nursing Study Coach does not require an account. Do not delay setup or studying just to create one.
+
+If a student wants their AI to report bugs for them, the AI should first check whether an authorized issue-writing connection already exists. If it doesn't, and the student asks to enable reporting, help with these simple steps:
+
+1. Visit [github.com/signup](https://github.com/signup). Choose a free account; Continue with Google or Apple is available when offered. Verify the email and complete the provider's own security prompts. Never share passwords, verification codes or tokens with the AI.
+2. In ChatGPT, open Settings → Plugins → GitHub (or the plugin containing it), if available. Use Install/Connect and review the requested access. Other AI assistants may have a different supported GitHub connection.
+3. Ask the AI to inspect the actual connected capabilities for creating issues in this public repository. The standard ChatGPT GitHub connection is documented as read-only; connecting it is not proof of issue-writing access. Do not grant repository write access, install unrelated plugins, create a fork, or give a token to the AI merely to enable bug reports.
+4. If a supported issue-writing connection and scoped standing reporting authorization are already available, use them for sanitized routine reports, subject to any host confirmation. Otherwise, generate a private draft automatically and continue studying. No recurring consent prompts or mandatory GitHub signup.
+
+The AI must distinguish account creation, repository reading, and issue-writing authorization. It may guide a student through the setup when requested, but cannot approve permissions on the student's behalf. See [GitHub signup help](https://docs.github.com/en/account-and-profile/how-tos/account-management/creating-an-account-on-github), [ChatGPT GitHub setup](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt), and [ChatGPT app permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt). Capabilities may change; inspect the actual connected tool rather than assume a plan or plugin supports writes.

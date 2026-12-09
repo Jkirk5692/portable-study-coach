@@ -51,3 +51,7 @@ At a natural break, if useful, briefly state that a problem was handled and whet
 ## 4. Maintainer triage
 
 Reproduce using synthetic cases; preserve previous versions; identify the affected layer; record the smallest verified fix, regression and actual-client acceptance evidence. Link the fix commit and release before closing the issue. Keep external platform failures labeled until a genuine repair is verified. Never ask a student to post private materials to troubleshoot.
+
+## Connection capability check
+
+A GitHub account is not needed to study or prepare a report. Creating a public issue requires an authenticated, authorized write route. A normal read-only GitHub connector does not suffice. If the learner requests reporting setup, follow [SETUP.md](SETUP.md#optional-github-account-for-automatic-bug-reporting), inspect the actual capabilities, and retain the no-interruption draft fallback. Never recommend broad allow-all permissions solely to suppress confirmations.

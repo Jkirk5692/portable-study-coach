@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Version 1.5.0 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.5.1 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
@@ -35,6 +35,8 @@ The AI checks its available context before asking the student for any customizat
 Just say **"Something isn't working; please fix it and prepare a bug report."** The AI should also notice failures during ordinary studying without being asked. It preserves your progress, tries a safe fallback, reproduces the problem with fictional data, and checks [existing issues](https://github.com/Jkirk5692/portable-study-coach/issues). It writes the report using the [bug-report guide](docs/BUG-REPORTING.md) and [GitHub issue template](.github/ISSUE_TEMPLATE/bug_report.md).
 
 You do not need to write a report or install GitHub to study. If your AI already has your explicit standing authorization and supported issue-writing access, it can file routine privacy-checked reports without repeated approval, subject to the host's controls. Otherwise it prepares the report privately and defers optional approval until a natural break; study continues without interruption. GitHub issues are public and may show your GitHub username; automatic preparation is not consent to publication. Otherwise the AI keeps the report private and can offer a ready-to-submit draft. It must never share course files, patient details, grades, question banks, chat history, or private links.
+
+A free GitHub account is optional for students who want issue reporting. Google or Apple sign-in can simplify signup. The AI must check for real issue-writing access; the standard ChatGPT GitHub connection alone is read-only. [Optional account setup](docs/SETUP.md#optional-github-account-for-automatic-bug-reporting). Never make this a prerequisite for study.
 
 ## Help and documentation
 

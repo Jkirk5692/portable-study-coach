@@ -4,7 +4,8 @@ This is the same public repository for every update. No history is rewritten. Th
 
 | Version | Source |
 | --- | --- |
-| 1.5.0 | Current release; see CHANGELOG.md |
+| 1.5.1 | Current release; see CHANGELOG.md |
+| 1.5.0 | [AI-owned bug reporting](https://github.com/Jkirk5692/portable-study-coach/tree/e087faebcb408d7921a7151d2a67054ea61665a4) |
 | 1.4.0 | [Drive-first setup and fixed-bank continuity](https://github.com/Jkirk5692/portable-study-coach/tree/208d6d3946f5efa53dd97873ea32944ce6e72a6f) |
 | 1.3.0 | [Nursing-first calibration](https://github.com/Jkirk5692/portable-study-coach/tree/eabafccfe4f1ac03bd246111adebc2df3e869c7a) |
 | 1.2.0 | [Universal AI and adaptive courses](https://github.com/Jkirk5692/portable-study-coach/tree/20698f1cd4a55719b710a7b83f3831e945d2d402) |
