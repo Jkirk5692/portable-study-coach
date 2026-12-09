@@ -14,7 +14,7 @@ class IndexTests(unittest.TestCase):
         b,i=fixture(); i["rows"]=[row(1)]
         first=assess(b,i); self.assertEqual(first["readiness_index"],25)
         i["rows"][0]["attempt"]["confidence"]="guess"
-        guess=assess(b,i); self.assertEqual(guess["readiness_index"],12.5)
+        guess=assess(b,i); self.assertEqual(guess["readiness_index"],0)
         self.assertEqual(guess["qualified_accuracy"],first["qualified_accuracy"])
         self.assertEqual(guess["coverage"]["unverified_weight_percent"],50)
     def test_spaced_transfer_and_demotion(self):
@@ -38,6 +38,7 @@ class IndexTests(unittest.TestCase):
         r=assess(b,i); self.assertEqual(r["readiness_index"],80)
         self.assertEqual(r["coverage"]["unverified_weight_percent"],20)
         self.assertEqual(r["scope_status"],"partial")
+        self.assertIsNone(r["whole_exam_evidence_index"])
     def test_archive_no_retention_or_invented_confidence(self):
         b,i=fixture(); a=archive("arch")
         r=assess(b,i,[a]); self.assertEqual(r["readiness_index"],12.5)
@@ -54,4 +55,12 @@ class IndexTests(unittest.TestCase):
         z["attempt"]["at"]="2042-01-01T01:05:00Z"; i["rows"]=[a,z]
         self.assertEqual(assess(b,i)["readiness_index"],37.5)
         self.assertEqual(assess(b,i)["coverage"]["confirmed_retained_skills"],0)
+    def test_retention_preserved_by_consistent_fresh_sure(self):
+        b,i=fixture(); i["rows"]=[row(1),row(3,kind="retest"),row(4)]
+        i["rows"][-1]["attempt"]["at"]="2042-01-01T03:05:00Z"
+        self.assertEqual(assess(b,i)["coverage"]["confirmed_retained_skills"],1)
+    def test_input_digest_changes_with_evidence(self):
+        b,i=fixture(); i["rows"]=[row(1)]
+        x=assess(b,i); i["rows"][0]["attempt"]["confidence"]="unsure"
+        self.assertNotEqual(x["input_sha256"],assess(b,i)["input_sha256"])
 if __name__=="__main__": unittest.main()

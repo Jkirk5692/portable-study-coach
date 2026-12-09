@@ -4,7 +4,8 @@ This is the same public repository for every update. No history is rewritten. Th
 
 | Version | Source |
 | --- | --- |
-| 1.9.0 | Current release; see CHANGELOG.md |
+| 1.9.1 | Current release; see CHANGELOG.md |
+| 1.9.0 | [Criterion readiness and snapshot baseline](https://github.com/Jkirk5692/portable-study-coach/tree/0cc2bbf33564c2b313c64aa23c42ede410262906) |
 | 1.8.0 | [Configurable cards and archive reconciliation](https://github.com/Jkirk5692/portable-study-coach/tree/0a80c04e7daf81dba81ff1f1eadb26231f1aeb97) |
 | 1.7.1 | [Adaptive planner and approved feedback](https://github.com/Jkirk5692/portable-study-coach/tree/fc16331f45f2a9430afdda88f36310d67d6b8f66) |
 | 1.7.0 | [Exam evidence quality gate](https://github.com/Jkirk5692/portable-study-coach/tree/d08619ae4acca7e97eebbc20712c388afb3d26d3) |

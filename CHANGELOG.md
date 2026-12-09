@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.1 — 2026-12-09
+
+- Harden criterion readiness: correct guesses earn no demonstrated credit; preserve consistent retained evidence, disclose provisional scope, bind exact inputs to snapshots.
+- Add explicit comparable exam groups and prospective held-out candidate evaluation without outcome leakage. Keep calibration private and no automatic model deployment.
+- Add native answer-letter receipt adapter and regression tests; preserve configurable block size, archive gate, adaptive selection and earlier releases.
+
 ## 1.9.0 — 2026-12-09
 
 - Add a versioned criterion readiness index: coverage, reviewed question quality, confidence, independent transfer and delayed retention, with verified section weighting and transparent missing-scope labels.

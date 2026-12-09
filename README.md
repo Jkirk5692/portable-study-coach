@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Version 1.9.0 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.9.1 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
@@ -114,3 +114,7 @@ Before creating a block, check available source material and old evidence. Audit
 Rank current instructor emphasis separately from performance. Use verified unit budgets over a rolling sequence, and explicit review cues if weights are unknown. Prioritize high-weight untested decisions and due confidently wrong repairs. Wrong/Unsure or Guess calls for teaching and a later changed case; correct/Guess or Unsure gets a later independent check; repeated correct/Sure moves down in priority, and confirmed delayed mastery is maintenance rather than endless re-drilling. Do not infer mastery from one item, an easy item, an exact replay or an immediate coached response. Never invent a probability that a specific question is on the exam. Archive evidence may influence routing even if incomplete; include it in qualified accuracy only after exact identity, key, result, source relevance and quality are reviewed. Untimed archived originals do not supply delayed-mastery evidence. Unknown confidence stays unknown.
 
 Read [adaptive practice](docs/ADAPTIVE-PRACTICE.md) and [the reconstructed visual reference](docs/rapid-workflow-snapshot.svg).
+
+## Audited policy revision v1.9.1
+
+Use criterion-evidence-v2: correct guesses give zero demonstrated credit (remain a repair signal and count in qualified accuracy); correct/Unsure or correct with unknown confidence is tentative, correct/Sure once is one independent case, another genuinely different case is transfer, and delayed explicit retest confirms retention. A consistent fresh confident answer does not demote already retained evidence; later uncertain/wrong evidence can. Keep whole-exam index unavailable when scope or history is incomplete; provisional evidence floor must not be presented as predicted readiness or actual ability. The report includes a hash of exact reviewed inputs. Personal freeze v2 binds that hash plus explicit comparable-group ID and verified pre-exam chronology. Earlier v1 snapshots remain readable but cannot train a personal candidate without explicit comparable group. Evaluate only same-group/same-policy complete exams using prior outcomes actually available before each later snapshot. Require five training exams and three chronological held-out checks for candidate review. This is a transparent initial rubric and conservative validation policy, not measured personal coefficients. No automatic deployment or grade prediction. Keep all actual calibration inputs and outcomes private. Native answer-letter receipt adapter validates against the exact pinned key-free block and caller-authenticated delivery; use verified persistence independently.

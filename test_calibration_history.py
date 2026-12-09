@@ -30,4 +30,22 @@ class HistoryTests(unittest.TestCase):
         with self.assertRaises(Invalid): freeze("exam-1","2042-01-01T00:00:00Z",r,captured_at="2042-01-02T13:00:00Z")
         o["verified_at"]="2042-01-02T12:00:00Z"
         with self.assertRaises(Invalid): compare(s,o)
+    def test_explicit_group_and_chronological_holdout(self):
+        pairs=[]
+        for j in range(1,9):
+            b,i=fixture(); i["history_complete"]=True; i["rows"]=[row(1)]
+            r=assess(b,i); r["readiness_index"]=30+j*5
+            r["qualified_accuracy"]["percent"]=80
+            s=freeze("exam-"+str(j),f"2042-02-{j:02}T10:00:00Z",r,captured_at=f"2042-02-{j:02}T09:00:00Z",comparable_group="same-format")
+            o={"exam_id":"exam-"+str(j),"verified_at":f"2042-02-{j:02}T18:00:00Z","earned":40+j*5,"possible":100,"source":"fictional"}
+            pairs.append({"snapshot":s,"outcome":o})
+        g=audit_history(list(reversed(pairs)))["policy_groups"][0]
+        self.assertEqual(g["held_out_checks"],3)
+        self.assertEqual(g["adjusted_index_mae"],0)
+        self.assertEqual(g["status"],"candidate_for_review")
+        pairs[0]["outcome"]["verified_at"]="2042-02-09T18:00:00Z"
+        self.assertEqual(audit_history(pairs)["policy_groups"][0]["held_out_checks"],2)
+    def test_infinite_points_rejected(self):
+        r,s,o=sample(); o["possible"]=float("inf")
+        with self.assertRaises(Invalid): compare(s,o)
 if __name__=="__main__": unittest.main()
