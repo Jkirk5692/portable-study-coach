@@ -20,6 +20,10 @@ Returning learners can say **"Resume studying"** with the same link. The AI read
 
 No installation or GitHub account is needed for the study method. Your assistant's actual source access and controls determine which capabilities work. See the [simple setup guide](docs/SETUP.md) for fallback. Use the stable default branch for study, not experimental branches.
 
+## AI: show the study cards immediately
+
+After reading [START-HERE.md](START-HERE.md) and verifying the first source, render the two separate in-chat panels: readiness (Calibrating if unknown) and the actual question with selectable answers and Sure / Unsure / Guess. Do not send the learner a layout description or ask them to install the maintainer's private plugin. Native controls depend on the current client; if unavailable, continue with the two text sections and typed answer/confidence. See the [card contract](docs/card-layout.md).
+
 ## Faster study: rapid blocks
 
 Study one question at a time for immediate feedback, or say **"Give me ten questions at a time."** Rapid mode lets you choose the number of questions per card (1–25 in the reference); it presents one question at a time, advances on each confidence selection, and sends one receipt at the end. The AI keeps the same source verification, question difficulty, scoring, confidence, mastery and review standards. No answer keys in the client card; feedback and verified score updates follow the submitted block. [Rapid mode and safe fallback](docs/RAPID-BLOCKS.md).
