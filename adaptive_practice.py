@@ -1,6 +1,7 @@
 """Deterministic candidate prioritization, not exam prediction or automated retrieval."""
 from readiness import array, obj, key, require, timestamp
 from collections import Counter
+from study_session import MAX_BLOCK_SIZE
 
 STATES = {"untested": 5, "wrong_sure": 9, "wrong_unsure": 8,
           "wrong_guess": 8, "correct_guess": 7, "correct_unsure": 6,
@@ -16,8 +17,8 @@ def choose(candidates, budgets, *, as_of, repair_caps=None):
     require(type(budgets) is dict and 1 <= len(budgets) <= 5, "invalid course budgets")
     for course, n in budgets.items():
         key(course)
-        require(type(n) is int and 0 <= n <= 10, "invalid course count")
-    require(1 <= sum(budgets.values()) <= 10, "invalid block total")
+        require(type(n) is int and 0 <= n <= MAX_BLOCK_SIZE, "invalid course count")
+    require(1 <= sum(budgets.values()) <= MAX_BLOCK_SIZE, "invalid block total")
     caps = repair_caps if repair_caps is not None else {
         c: (n+1)//2 for c,n in budgets.items()}
     require(type(caps) is dict and set(caps)==set(budgets), "invalid repair caps")

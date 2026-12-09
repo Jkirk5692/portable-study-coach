@@ -11,7 +11,7 @@ INTAKE = (
     ("exam_format", "What will your test be like?"),
     ("prior_progress", "What have you already studied? What still feels hard?"),
     ("session_budget", "How many questions do you want to do, or how much time do you have?"),
-    ("preferences", "How would you like to study?"),
+    ("preferences", "How many questions per card would you like, and how would you like to study?"),
     ("tracking", "Where should I keep your progress?"),
 )
 KNOWN_FIELDS = {key for key, _ in INTAKE}
@@ -119,3 +119,20 @@ def readiness_rows(courses, totals=None, *, narrow=False):
         cells.append(cell)
     width = 1 if narrow else 2
     return [cells[i:i + width] for i in range(0, len(cells), width)]
+
+
+MAX_BLOCK_SIZE = 25
+
+def block_plan(remaining, preferred=None, *, rapid=False):
+    """Choose only prospective block lengths. A pending block is not changed."""
+    if type(remaining) is not int or remaining < 0:
+        raise ValueError("Remaining questions must be a nonnegative integer")
+    if preferred is None:
+        preferred = 10 if rapid else 1
+    if type(preferred) is not int or preferred < 1:
+        raise ValueError("Questions per card must be a positive integer")
+    size = min(preferred, MAX_BLOCK_SIZE)
+    full, tail = divmod(remaining, size)
+    return {"preferred": preferred, "supported": size,
+            "split_large_request": preferred > MAX_BLOCK_SIZE,
+            "blocks": [size] * full + ([tail] if tail else [])}

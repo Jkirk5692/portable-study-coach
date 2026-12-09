@@ -56,7 +56,7 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 
 ## Rapid mode acceptance
 
-- One-to-ten source-verified items in order, with mixed course formats when appropriate. Selecting an option alone never commits. Confidence requires a valid selection.
+- One-to-25 source-verified items in order, with mixed course formats when appropriate. Selecting an option alone never commits. Confidence requires a valid selection.
 - First nine confidence taps advance without a chat round trip or key exposure. Tenth includes the tenth answer and submits one complete ordered receipt. Repeated clicks do not create another completed answer. SATA uses unique selected IDs and exact-set grading.
 - Missing confidence, forged correctness, missing/extra IDs, altered manifest, invalid choice or out-of-order response: reject and reconcile without scoring. A verified partial checkpoint never treats absent answers as misses.
 - Replay an already saved receipt: no duplicate attempt or count. Uncertain individual writes: read back and reconcile before retry. Pending/local answers do not imply saved progress. Test refresh loss and manual receipt recovery in the actual client. Unit tests are not proof of actual UI delivery.
@@ -74,8 +74,10 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - Apply the same gate to incorrect and correct attempts. Never use the observed result as a quality criterion. A duplicate import adds no evidence. Conflicting duplicate identities or unverifiable mappings fail closed.
 - Empty eligible sample displays Calibrating; incomplete inventory is labeled. An old aggregate cannot be split into qualifying attempts by guessing. Preserve actual dates and confidence for spaced independent evidence.
 
-## Adaptive selection and feedback
+## Configurable cards and adaptive review
 
-- A confident miss gets priority when due, not an immediate repeat. Correct/Guess and Correct/Unsure are not mastery. Known mastered decisions move to maintenance; a later miss reopens them. Unknown history remains unknown.
-- Instructor weights stay separate from learner accuracy; no made-up probabilities or score modifiers. Maintain breadth, per-course allocations, and exact-case novelty. Source gaps or cooling-down items must not block valid new coverage.
-- Verify one receipt with ten choices/confidences, score/course breakdown and confidence denominators; give each miss the actual choice, key, decisive cue and source. For multi-response show extras/omissions. Preserve first attempts and label exact replays. Do not count unreconciled history or local responses as saved.
+- Onboarding asks about questions per card only when not resolved. One, 5, 10 and 25-item blocks preserve the final answer and order; a larger request is split with disclosure, and a short final block stays short. Changing preference never changes a pending block.
+- Old verified original plus exact replay: canonicalize and keep original first result only; reject overlaps. Do not invent timestamp/confidence. A 10/10 easy warm-up stays outside qualified accuracy. Correct and wrong outcomes use the same quality gate.
+- High-emphasis uncovered decisions and due confident misses lead; cooldown and mastered skills stay held. No repeated case family for immediate repair. Report all misses, correct/attempted by confidence and source references after submission. Actual-client delivery is separate from offline regression tests.
+
+Retain the v1.7.1 candidate planner's per-course budget, repair cap, novelty, due-date and verified-source checks; larger blocks must satisfy the same constraints. Retain original rapid-feedback-snapshot.svg alongside the updated reference.

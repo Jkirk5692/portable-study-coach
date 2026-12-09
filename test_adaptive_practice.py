@@ -30,3 +30,10 @@ class PlannerTests(unittest.TestCase):
     def test_duplicate_fails(self):
         with self.assertRaises(Invalid): choose([row(1),row(1)],{"demo":1},as_of=NOW)
 if __name__=="__main__": unittest.main()
+
+
+class VariableBudgetTests(unittest.TestCase):
+    def test_larger_block_keeps_gaps_explicit(self):
+        from adaptive_practice import choose
+        r=choose([], {'demo':25}, as_of='2042-01-01T00:00:00Z')
+        self.assertEqual(r['gaps'], {'demo':25})

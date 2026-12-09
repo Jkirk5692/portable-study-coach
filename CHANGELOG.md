@@ -1,10 +1,15 @@
 # Changelog
 
+## 1.8.0 — 2026-12-09
+
+- Add learner-selected questions per card (1–25 reference limit, split larger requests); retain ten intake fields and preserve pending block order.
+- Freeze the approved rapid workflow and post-quiz review in a reconstructed fictional snapshot, with plain-language labels and confidence feedback.
+- Add same-gate untimed archive reconciliation, explicit unknown confidence, canonical duplicate rejection and confidence-aware focus ranking. Keep historical scores and existing scoring rules intact.
+- Audit banks for meaningful difficulty, exam scope, source/key quality and missing decisions; preserve versioned original items.
+
 ## 1.7.1 — 2026-12-09
 
-- Preserve the approved rapid-block feedback design as a synthetic SVG snapshot and documented interaction contract.
-- Add a source-aware confidence/coverage planner with tested spacing and case-novelty gates; confidence affects next-practice priority, not grade weighting.
-- Preserve prior exam evidence quality filter, all existing scoring, and earlier versions.
+- Preserve the approved rapid feedback snapshot and source-aware candidate planner with spacing, novelty, and repair caps. Retained in v1.8.0, with configurable block sizes.
 
 ## 1.7.0 — 2026-12-09
 

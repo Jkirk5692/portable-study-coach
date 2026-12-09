@@ -41,3 +41,7 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 - Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
 - Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
 - The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
+
+## Approved rapid card and post-quiz feedback
+
+Use [the fictional workflow snapshot](rapid-workflow-snapshot.svg). The progress counter is answered/selected block size, and the final confidence tap submits the full receipt. Keep the same card hierarchy, plain-language labels and score rings. The approved feedback reports overall, course and confidence counts and concise source-linked correction cards. One-question drill mode remains available. Do not claim a reconstructed SVG is a screenshot of a particular device.

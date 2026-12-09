@@ -4,13 +4,14 @@ from hashlib import sha256
 from hmac import compare_digest
 from portable import display, encoded, _choice, CONFIDENCE
 from readiness import obj, array, key, require
+from study_session import MAX_BLOCK_SIZE
 
 def validate_block(block):
     obj(block, ("version", "block_id", "items"), "rapid block")
     require(type(block["version"]) is int and block["version"] == 1, "invalid block version")
     key(block["block_id"])
     rows = array(block["items"], "block items")
-    require(1 <= len(rows) <= 10, "block size must be 1 through 10")
+    require(1 <= len(rows) <= MAX_BLOCK_SIZE, "unsupported block size")
     ids = set()
     for row in rows:
         obj(row, ("course", "card"), "block item")

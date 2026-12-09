@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Version 1.7.1 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.8.0 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
@@ -16,7 +16,7 @@ The AI handles setup and organization. **GitHub is optional; Google Drive is rec
 
 ## Faster study: rapid blocks
 
-Study one question at a time for immediate feedback, or say **"Give me ten questions at a time."** Rapid mode presents one question at a time inside a ten-question block, advances on each confidence selection, and sends one receipt at the end. The AI keeps the same source verification, question difficulty, scoring, confidence, mastery and review standards. No answer keys in the client card; feedback and verified score updates follow the submitted block. [Rapid mode and safe fallback](docs/RAPID-BLOCKS.md).
+Study one question at a time for immediate feedback, or say **"Give me ten questions at a time."** Rapid mode lets you choose the number of questions per card (1–25 in the reference); it presents one question at a time, advances on each confidence selection, and sends one receipt at the end. The AI keeps the same source verification, question difficulty, scoring, confidence, mastery and review standards. No answer keys in the client card; feedback and verified score updates follow the submitted block. [Rapid mode and safe fallback](docs/RAPID-BLOCKS.md).
 
 ## What the coach handles
 
@@ -46,9 +46,13 @@ A free GitHub account is optional for students who want issue reporting. Google 
 
 The AI can reconcile relevant earlier questions for the upcoming exam, not just today's session. Only sufficiently discriminating, valid, source-verified questions qualify for exam practice accuracy; easy or flawed questions remain separate from that score. See [exam evidence reconciliation](docs/EXAM-EVIDENCE.md). Historical practice accuracy is retained.
 
-## Adaptive practice and useful feedback
+## Adaptive study and post-quiz review
 
-After each rapid block, the AI uses instructor emphasis, your verified misses, confidence and remaining coverage to select a balanced next block. Preserve the [approved rapid feedback design](docs/rapid-feedback-snapshot.svg) and [adaptive study rules](docs/ADAPTIVE-PRACTICE.md). No guessing exam weights or mastery.
+[Original approved feedback reference](docs/rapid-feedback-snapshot.svg)
+
+![Fictional rapid-study and feedback layout](docs/rapid-workflow-snapshot.svg)
+
+Choose your questions per card. The coach reviews your old and new exam evidence, prioritizes high-emphasis gaps and confidence mistakes, and provides the approved concise post-block breakdown. [Adaptive practice](docs/ADAPTIVE-PRACTICE.md).
 
 ## Help and documentation
 
@@ -94,3 +98,15 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 - Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
 - Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
 - The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
+
+## Approved adaptive rapid study (v1.8.0)
+
+Ask only if not already known: **"How many questions would you like per card?"** This is part of the existing study-preference intake, separate from the overall session question target. One question gives immediate feedback; 2–25 questions can advance locally and send one ordered receipt at the end. Offer a default of 10 for rapid study if the learner has no preference; do not make choosing a setting a blocker. If the host cannot reliably render a requested larger block, explain and split it into supported blocks (reference maximum 25) while preserving the target and exact item order. Apply preference changes to the next block, never an unfinished block. Do not ask again when a choice is already recorded.
+
+Use the approved one-visible-question card, green Practice accuracy rings, plain-language format, difficulty and provenance, exact source/locator, full-width options and Sure/Unsure/Guess. Freeze each committed answer without revealing feedback until the block is submitted. The final confidence selection must include its own answer and submit once. After verified delivery and private readback, display the total/per-course score, correct/attempted by confidence, and a short review of every miss: selected answer and confidence, correct answer, decisive cue, closest distractor, missing/extra selections for select-all, and class source. Reinforce correct-but-uncertain answers briefly. Keep an optional partial receipt and single-question fallback.
+
+Before creating a block, check available source material and old evidence. Audit the current bank for ambiguous keys, giveaway or too-easy distractors, mismatched formats, duplicates and missing in-scope decisions. Preserve original IDs and first attempts; never silently edit an answered item. Label a stronger replacement with a new revision/ID and a distinct meaningful case when testing transfer. Keep basic teaching and authentic original recall separate from qualified exam evidence. Create missing questions only after verifying an exact class source and defensible key; make alternatives plausible and parallel. No padded or guessed coverage.
+
+Rank current instructor emphasis separately from performance. Use verified unit budgets over a rolling sequence, and explicit review cues if weights are unknown. Prioritize high-weight untested decisions and due confidently wrong repairs. Wrong/Unsure or Guess calls for teaching and a later changed case; correct/Guess or Unsure gets a later independent check; repeated correct/Sure moves down in priority, and confirmed delayed mastery is maintenance rather than endless re-drilling. Do not infer mastery from one item, an easy item, an exact replay or an immediate coached response. Never invent a probability that a specific question is on the exam. Archive evidence may influence routing even if incomplete; include it in qualified accuracy only after exact identity, key, result, source relevance and quality are reviewed. Untimed archived originals do not supply delayed-mastery evidence. Unknown confidence stays unknown.
+
+Read [adaptive practice](docs/ADAPTIVE-PRACTICE.md) and [the reconstructed visual reference](docs/rapid-workflow-snapshot.svg).
