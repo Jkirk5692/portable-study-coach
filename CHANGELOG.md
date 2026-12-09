@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.1 — 2026-12-09
+
+- Clarify learner-facing format, difficulty and question provenance; keep internal schema intact.
+- Label rings Practice accuracy, distinguish practiced/mastered skills, and require explicit aggregate refresh after verified answers.
+- Documentation/presentation contract only; no scoring algorithm or receipt schema changes.
+
 ## 1.6.0 — 2026-12-09
 
 - Add optional rapid practice: one visible question in a preverified block of up to ten; local confidence commits advance; one complete receipt on the last tap.

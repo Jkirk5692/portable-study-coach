@@ -4,7 +4,8 @@ This is the same public repository for every update. No history is rewritten. Th
 
 | Version | Source |
 | --- | --- |
-| 1.6.0 | Current release; see CHANGELOG.md |
+| 1.6.1 | Current release; see CHANGELOG.md |
+| 1.6.0 | [Rapid practice blocks](https://github.com/Jkirk5692/portable-study-coach/tree/409a78a9d70b028aa41f16e9ad12aa972ec33841) |
 | 1.5.1 | [Optional GitHub setup and bug reporting](https://github.com/Jkirk5692/portable-study-coach/tree/efb377261bbef63b966c9f5af37706b76cda27fb) |
 | 1.5.0 | [AI-owned bug reporting](https://github.com/Jkirk5692/portable-study-coach/tree/e087faebcb408d7921a7151d2a67054ea61665a4) |
 | 1.4.0 | [Drive-first setup and fixed-bank continuity](https://github.com/Jkirk5692/portable-study-coach/tree/208d6d3946f5efa53dd97873ea32944ce6e72a6f) |

@@ -61,3 +61,9 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - Missing confidence, forged correctness, missing/extra IDs, altered manifest, invalid choice or out-of-order response: reject and reconcile without scoring. A verified partial checkpoint never treats absent answers as misses.
 - Replay an already saved receipt: no duplicate attempt or count. Uncertain individual writes: read back and reconcile before retry. Pending/local answers do not imply saved progress. Test refresh loss and manual receipt recovery in the actual client. Unit tests are not proof of actual UI delivery.
 - Preserve prior single-item mode, verified totals, instructor priorities and delayed novel-case retests. Grade at block end, then adapt the next block; do not claim real-time in-block adaptation or instant feedback in rapid mode.
+
+## Plain-language acceptance
+
+- Show Choose one answer or Select all that apply, explicit Difficulty: Basic/Moderate/Hard, and meaningful source provenance. No unexplained MCQ/SATA, Applied/Adapted, or internal IDs in student-facing headers.
+- Check that a label change preserves all ordered item IDs, selection rules and receipts, and never resets an active block.
+- A newly verified correct answer updates the count even when rounding leaves the ring percentage unchanged. Missing complete historical evidence stays unknown for coverage and mastery; no invented composite readiness score.

@@ -9,3 +9,14 @@ At block completion, validate the receipt against the exact key-free ordered man
 ## Implementation boundary
 
 The offline rapid_block.py reference creates key-free ordered block manifests, freezes valid answers with confidence in an in-memory controller, and emits a complete or explicitly partial receipt. The receipt is untrusted input, not proof of learner identity, timestamp, grading or durable storage. A caller checks its own pinned manifest digest and authenticated chat delivery, scores using private keys, and reconciles the existing attempt ledger. The trusted store provides idempotent per-item saves; if only single-item writes are available, process the ordered receipt serially with readback before proceeding. Do not reuse a real learner's records in tests. The reference does not itself call a host or persist a bank. Actual interactive delivery must be verified separately.
+
+## Plain-language cards (v1.6.1)
+
+Keep technical fields for tracking and validation, but use meaningful learner-facing labels. This rule governs presentation only; it does not change question IDs, formats, source verification, keys, difficulty ratings, or scoring.
+
+- Use the course's familiar name. Show "Choose one answer" for standard multiple choice and "Select all that apply" for multiple response, rather than MCQ, SATA, or internal format codes.
+- Display "Difficulty: Basic" (recall/recognition), "Difficulty: Moderate" (apply knowledge to a situation), or "Difficulty: Hard" (integrate multiple cues or discriminate close alternatives). Keep the existing Foundation/Applied/Challenging classifications internally.
+- Use "Instructor's question" only for an actual verified original; otherwise use "Practice question" for an authored or adapted item. Retain exact source and slide/page/timestamp. Do not reveal the answer through a topic label.
+- Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
+- Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
+- The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.

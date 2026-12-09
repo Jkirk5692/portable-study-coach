@@ -30,3 +30,14 @@ Keep the green ring as observed accuracy of the first response to each distinct,
 ## Rapid-block variation (v1.6.0)
 
 Keep the approved two-card design. The question card gains a small question-number indicator and a local index into the preverified block. On each valid confidence tap, freeze that answer, reset selection and advance without a chat request. Only the final confidence tap sends the complete ordered receipt. Do not preload keys or explanations. Readiness rings remain verified pre-block figures until the server validates and records the responses. If the block fails to send, show the receipt for recovery; do not automatically resend or replay saved attempts. The student may opt to return to the original one-at-a-time drill. See [rapid mode](RAPID-BLOCKS.md).
+
+## Plain-language cards (v1.6.1)
+
+Keep technical fields for tracking and validation, but use meaningful learner-facing labels. This rule governs presentation only; it does not change question IDs, formats, source verification, keys, difficulty ratings, or scoring.
+
+- Use the course's familiar name. Show "Choose one answer" for standard multiple choice and "Select all that apply" for multiple response, rather than MCQ, SATA, or internal format codes.
+- Display "Difficulty: Basic" (recall/recognition), "Difficulty: Moderate" (apply knowledge to a situation), or "Difficulty: Hard" (integrate multiple cues or discriminate close alternatives). Keep the existing Foundation/Applied/Challenging classifications internally.
+- Use "Instructor's question" only for an actual verified original; otherwise use "Practice question" for an authored or adapted item. Retain exact source and slide/page/timestamp. Do not reveal the answer through a topic label.
+- Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
+- Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
+- The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
