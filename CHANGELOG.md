@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.0 — 2026-12-09
+
+- Add coverage-, confidence- and retention-aware evidence index using verified instructor weights or explicit unweighted mapped skills.
+- Integrate dated and untimed archive quality gates; retain all historical metrics and configurable rapid blocks.
+- Add prospective private-input calibration audit and native chat receipt adapter. No personal records, fitted coefficients or grade predictions included.
+
 ## 1.8.0 — 2026-12-09
 
 - Add learner-selected questions per card (1–25 reference limit, split larger requests); retain ten intake fields and preserve pending block order.

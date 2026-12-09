@@ -81,3 +81,9 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - High-emphasis uncovered decisions and due confident misses lead; cooldown and mastered skills stay held. No repeated case family for immediate repair. Report all misses, correct/attempted by confidence and source references after submission. Actual-client delivery is separate from offline regression tests.
 
 Retain the v1.7.1 candidate planner's per-course budget, repair cap, novelty, due-date and verified-source checks; larger blocks must satisfy the same constraints. Retain original rapid-feedback-snapshot.svg alongside the updated reference.
+
+## Readiness and prospective calibration
+
+- Same qualified accuracy on narrow and broad coverage gives different evidence index; guesses do not establish knowledge, same cue cannot promote, delayed genuine transfer can confirm retention, later contradictory evidence revokes it. Instructor points reconcile; missing scope/history remain partial. Untimed archives never establish delay; no fake confidence.
+- Reject post-exam snapshots, duplicate exam IDs and invalid outcomes; compare only previously available verified outcomes from comparable groups/rules. Small or incomplete samples cannot calibrate a grade.
+- Native answer-letter receipt validates exact order, pinned digest, complete/partial counts and valid exact selections. Actual host and save verification remain separate.

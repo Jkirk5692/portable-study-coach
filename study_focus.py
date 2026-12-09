@@ -4,7 +4,7 @@ from copy import deepcopy
 from readiness import array, obj, key, require, station, accuracy, confidence_summary
 from exam_evidence import reconcile, eligibility_reason, FLAGS
 
-def merge_archives(blueprint, inventory, archive_rows):
+def reviewed_archives(blueprint, inventory, archive_rows):
     """Combine independently reviewed, untimed originals. Never invent a date.
     Caller canonicalizes known aliases before use; overlaps fail closed.
     """
@@ -33,6 +33,11 @@ def merge_archives(blueprint, inventory, archive_rows):
         reason=eligibility_reason(blueprint, skills, originals, a)
         if reason: excluded[reason] += 1
         else: kept.append({"result":r["result"],"confidence":None,"skill":r["target_skill"]})
+    return timed, kept, dict(excluded)
+
+def merge_archives(blueprint, inventory, archive_rows):
+    timed, kept, excluded = reviewed_archives(blueprint, inventory, archive_rows)
+    _, skills, _, _, _ = station(blueprint)
     old=timed["exam_practice_accuracy"]
     n=old["attempted"]+len(kept)
     c=old["correct"]+sum(r["result"]=="correct" for r in kept)

@@ -78,3 +78,23 @@ class BlockSession:
         r = self.checkpoint()
         self._emitted = True
         return r
+
+
+def validate_chat_receipt(block, block_id, responses, *, expected_digest, allow_partial=False):
+    """Normalize native answer letters against a pinned key-free manifest.
+    Authenticated delivery and persistence remain caller responsibilities.
+    """
+    b=validate_block(block)
+    require(block_id==b["block_id"],"wrong block ID")
+    rows=array(responses,"chat responses")
+    require(0<len(rows)<=len(b["items"]),"invalid chat response count")
+    normalized=[]
+    for r,item in zip(rows,b["items"]):
+        obj(r,("id","answers","confidence"),"chat response")
+        card=item["card"]
+        require(r["id"]==card["item_id"],"wrong chat item ID/order")
+        letters=array(r["answers"],"answer letters")
+        require(all(type(x) is str and len(x)==1 and "A"<=x<=chr(64+len(card["options"])) for x in letters),"invalid answer letter")
+        require(r["confidence"] in ("Sure","Unsure","Guess"),"invalid confidence")
+        normalized.append({"item_id":r["id"],"selected":[card["options"][ord(x)-65]["id"] for x in letters],"confidence":r["confidence"].lower()})
+    return validate_receipt(b,{"version":1,"block_id":block_id,"manifest_sha256":expected_digest,"responses":normalized},expected_digest=expected_digest,allow_partial=allow_partial)
