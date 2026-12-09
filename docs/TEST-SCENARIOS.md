@@ -102,3 +102,13 @@ Retain the v1.7.1 candidate planner's per-course budget, repair cap, novelty, du
 ## Executable v1.9.2 interaction regression
 
 Run test_rapid_interaction.py as part of the existing suite. Verify activation only after selection, exact commitment, local next item, stale/duplicate rejection, multi-response toggle, empty and nonempty recovery, authoritative-prefix conflict rejection, final answer included exactly once, and latched delivery on restore. Report live acceptance separately, including unverified final send and actual host recovery. Never use real learner answers in public fixtures.
+
+
+## One-link, cross-account card acceptance
+
+- New learner with one readable source and no attempt history: paste only the public study link; first practice response shows readiness (Calibrating) and the question, not a card description, zero score, or lengthy onboarding.
+- Existing learner: link only plus study intent; recover pending item and earlier committed prefix, show both panels, no score changes from opening the card.
+- Native interaction capable client: select answer, all three confidence controls become actionable, confidence commits once; verify rapid final send and copy recovery. Test on an independent learner account and iOS/web as available. Use fictional source material and disposable history.
+- No interactive capability or blocked app: produce two text sections immediately, with the same pending item, exact option order and typed answer/confidence. No claim of a successful card render, no requirement to install private tools, and no lost answers.
+- Missing source: ask only for the necessary authorized study folder/file. Do not render a fabricated question to satisfy a UI check.
+- A repo link cannot install controls or grant data access. Record actual observed client results separately from offline code tests.
