@@ -31,3 +31,11 @@ class HistoryTests(unittest.TestCase):
         o["verified_at"]="2042-01-02T12:00:00Z"
         with self.assertRaises(Invalid): compare(s,o)
 if __name__=="__main__": unittest.main()
+
+class PrecisionTests(unittest.TestCase):
+    def test_date_only_bound_and_input_digest(self):
+        b,i=fixture(); i["rows"]=[row(1)]
+        r=assess(b,i)
+        s=freeze("exam-date","2042-01-03T00:00:00-08:00",r,captured_at="2042-01-02T13:00:00Z",group="demo-mc",schedule_precision="date_only")
+        self.assertEqual(s["body"]["schedule_precision"],"date_only")
+        self.assertEqual(s["body"]["report"]["evidence_sha256"],r["evidence_sha256"])

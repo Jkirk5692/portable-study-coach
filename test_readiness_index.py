@@ -14,7 +14,7 @@ class IndexTests(unittest.TestCase):
         b,i=fixture(); i["rows"]=[row(1)]
         first=assess(b,i); self.assertEqual(first["readiness_index"],25)
         i["rows"][0]["attempt"]["confidence"]="guess"
-        guess=assess(b,i); self.assertEqual(guess["readiness_index"],12.5)
+        guess=assess(b,i); self.assertEqual(guess["readiness_index"],0)
         self.assertEqual(guess["qualified_accuracy"],first["qualified_accuracy"])
         self.assertEqual(guess["coverage"]["unverified_weight_percent"],50)
     def test_spaced_transfer_and_demotion(self):
@@ -49,6 +49,21 @@ class IndexTests(unittest.TestCase):
         b,i=fixture(); a=row(1); i["rows"]=[a,deepcopy(a)]
         self.assertEqual(assess(b,i)["qualified_accuracy"]["attempted"],1)
         self.assertEqual(assess(b,i)["readiness_index"],25)
+    def test_broad_coverage_and_digest(self):
+        b,i=fixture(); i["rows"]=[row(1)]
+        before=assess(b,i)
+        x=row(2); x["target_skill"]="other"; i["rows"].append(x)
+        after=assess(b,i)
+        self.assertEqual(after["qualified_accuracy"]["percent"],before["qualified_accuracy"]["percent"])
+        self.assertGreater(after["readiness_index"],before["readiness_index"])
+        self.assertNotEqual(before["evidence_sha256"],after["evidence_sha256"])
+    def test_guess_demotes_and_retained_stays_on_new_sure(self):
+        b,i=fixture(); i["rows"]=[row(1),row(3,kind="retest")]
+        self.assertEqual(assess(b,i)["readiness_index"],50)
+        i["rows"].append(row(4))
+        self.assertEqual(assess(b,i)["readiness_index"],50)
+        x=row(5); x["attempt"]["confidence"]="guess"; i["rows"].append(x)
+        self.assertEqual(assess(b,i)["readiness_index"],0)
     def test_immediate_changed_case_not_delayed(self):
         b,i=fixture(); a=row(1); z=row(2,kind="retest")
         z["attempt"]["at"]="2042-01-01T01:05:00Z"; i["rows"]=[a,z]

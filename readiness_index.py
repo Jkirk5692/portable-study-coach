@@ -1,10 +1,12 @@
 """Criterion-referenced exam readiness: demonstrated evidence, never a grade prediction."""
 from collections import defaultdict, Counter
 from fractions import Fraction
+from hashlib import sha256
+from portable import encoded
 from readiness import station, timestamp, confidence_summary, accuracy
 from study_focus import merge_archives
 
-POLICY = "criterion-evidence-v1"
+POLICY = "criterion-evidence-v2"
 LABELS = {0:"not_demonstrated",1:"tentative",2:"single_confident_case",
           3:"independent_transfer",4:"confirmed_retention"}
 
@@ -25,13 +27,13 @@ def skill_state(timed, archived, delay):
             level=0; support.clear()
             signal="confidently_wrong" if conf=="sure" else "needs_repair"
         elif conf!="sure":
-            level=min(level,1) if not new else 1
+            level=0 if conf=="guess" else min(level,1) if not new else 1
             if conf=="unsure" and new: support.add(fam)
             elif conf in ("guess",None): support.clear()
             signal="correct_unsure" if conf=="unsure" else "correct_guess" if conf=="guess" else "unknown_confidence"
         elif new:
             independent=bool(support-{fam})
-            level=3 if independent else 2
+            level=max(level,3 if independent else 2)
             if independent and a["kind"]=="retest" and previous is not None and at-previous>=delay:
                 level=4
             support.add(fam)
@@ -79,7 +81,7 @@ def assess(blueprint, inventory, archives=None):
     complete=inventory["history_complete"] and scope=="complete"
     n=merged["exam_practice_accuracy"]["attempted"]
     return {"policy":POLICY,"course":blueprint["course"],"revision":blueprint["revision"],
-            "as_of":inventory["as_of"],"readiness_index":round(float(total/denominator*100),2) if n else None,
+            "as_of":inventory["as_of"],"evidence_sha256":sha256(encoded({"blueprint":blueprint,"inventory":inventory,"archives":archives if archives is not None else []})).hexdigest(),"readiness_index":round(float(total/denominator*100),2) if n else None,
             "status":"calibrating" if not n else "reviewed" if complete else "provisional",
             "scope_status":scope,"history_complete":inventory["history_complete"],
             "weight_basis":"verified section points; equal mapped decisions within section" if weighted else "equal mapped decisions; exam weights unknown",
