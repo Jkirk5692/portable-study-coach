@@ -93,3 +93,8 @@ Retain the v1.7.1 candidate planner's per-course budget, repair cap, novelty, du
 
 - No selection: confidence genuinely disabled; valid selection: all three visible active green controls, no correctness disclosure; tap once, local next item or final receipt. Verify one and multi-response; no instructor-name clutter or answer-revealing basis. UI host acceptance is separate from the Python tests.
 - Guess-only contributes zero criterion credit; qualified accuracy unchanged. Different coverage at identical accuracy yields different index. Retention survives another new confident case, but demotes on later weak evidence. Snapshot binds input digest, explicit group and date-only bound. Tampered snapshot or duplicate exam fails.
+
+## Confidence hotfix acceptance
+
+- Enabled confidence must be an actual interactive surface, not visual-only. Test the live native card's three controls, local advance, double tap and one final receipt. Gray supported primary interaction is preferable to broken green styling.
+- At an intermediate item, copy the committed prefix and current uncommitted selection; typed continuation must not count that selection until confidence is committed. Reconcile ambiguous final delivery before resending. Preserve original block IDs and order. Do not call a previous message's card patched by a repo update.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.1 — 2026-12-09
+
+- Prioritize supported confidence interaction over cosmetic styling; explicit synchronous commit and final-receipt rules.
+- Add nonblocking recovery instructions and copyable partial-state reference. Preserve active blocks, all readiness calculations and prior results.
+- Address reported confidence-control regression; actual external-client root cause and acceptance remain unverified.
+
 ## 1.9.0 — 2026-12-09
 
 - Finalize criterion-evidence-v2: guesses earn no readiness-stage credit; retain independent confirmed levels on subsequent confident new cases. Bind reviewed input digests and freeze explicit exam groups/date precision.

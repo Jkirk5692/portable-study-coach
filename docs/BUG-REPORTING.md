@@ -55,3 +55,5 @@ Reproduce using synthetic cases; preserve previous versions; identify the affect
 ## Connection capability check
 
 A GitHub account is not needed to study or prepare a report. Creating a public issue requires an authenticated, authorized write route. A normal read-only GitHub connector does not suffice. If the learner requests reporting setup, follow [SETUP.md](SETUP.md#optional-github-account-for-automatic-bug-reporting), inspect the actual capabilities, and retain the no-interruption draft fallback. Never recommend broad allow-all permissions solely to suppress confirmations.
+
+Confidence controls not responding: use [CONFIDENCE-RECOVERY.md](CONFIDENCE-RECOVERY.md) before diagnosing. Preserve the ordered prefix and selected-but-uncommitted answer. Record whether the control was enabled, visually active, received a tap, advanced, or sent a final receipt, using fictional reproduction only. Do not diagnose a host bug from appearance alone.

@@ -1,10 +1,14 @@
 # Nursing Study Coach
 
-**Version 1.9.0 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.9.1 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
 ![Approved two-card design, fictional example](docs/card-snapshot.svg)
+
+## Current support note
+
+If confidence buttons stop responding, ask your AI to resume the same block using the latest [START-HERE.md](START-HERE.md) and [confidence-control recovery](docs/CONFIDENCE-RECOVERY.md). Copy any completed responses first. Do not reset your progress. The update applies to newly rendered cards, not existing ones.
 
 ## Start in under a minute
 
@@ -123,3 +127,15 @@ Question header: familiar class name, question number, exact source deck/page/sl
 After a valid answer selection, all three confidence controls must use a clearly active green filled background, high-contrast text and full-size touch targets. Before a valid selection they are genuinely disabled with muted appearance. For native chat, use a supported primary button or pressable green surface with disabled state, not a grey secondary outline. Do not confuse confidence color with correctness. On confidence commit, freeze exact choices, advance locally, and reset controls for the next question. Last confidence sends the complete receipt once. Preserve choice order, no-answer-leak, exact-set multiple-response scoring and copyable partial/full recovery. Use plain text when host controls are unavailable. This presentation contract supersedes older visual wording while retaining scoring and first-attempt safeguards.
 
 [Compact card reference (fictional)](docs/compact-card-snapshot.svg) · [Criterion readiness and private calibration](docs/READINESS-INDEX.md).
+
+## Confidence-control reliability hotfix (v1.9.1)
+
+This is the current presentation rule. A learner reported confidence taps stopped working in a separate chat after the compact card change. The exact host failure is not yet established. Restore the proven interaction path before optimizing visuals. Never block studying to diagnose UI.
+
+- Keep a single current-question selection array and an ordered committed response array. Use a synchronous per-index guard for double taps. Selection alone never sends or grades anything. Render the three confidence controls with a supported pressable or button action, not decorative SVG, an inert green box, an unsupported color token, an overlay, nested clickable controls, or a disabled ancestor.
+- Use the normal working button interaction first; primary/green styling is optional if the host cannot reliably support it. A supported full-width pressable with explicit green background, dark high-contrast label, and disabled only when selection is empty is an alternative. Never trade functionality for color. Do not use a stale captured index or asynchronous state update to build the final receipt.
+- On confidence tap, check current index and valid selection, synchronously latch that index, construct the complete next response array including the current answer, update local responses and clear the selection. For the last answer only, submit that exact next array once through the host's supported new-turn action. Do not wait for a rerender or effect to submit. Do not embed keys or correctness.
+- Always offer a small “Copy responses / resume” control independent of confidence state. Include block ID, committed ordered IDs/answers/confidences, and current item ID plus current selection if any. A recovery receipt is explicitly partial; the current uncommitted selection is not a graded attempt. Keep the previous committed prefix. No fabricated local storage or successful delivery claim.
+- If a tap does nothing, stop repeated attempts, use the copy control if available and continue the SAME block by typed letter(s) + confidence. Reconcile already-received/saved responses before any replay. If no recoverable receipt exists, acknowledge which local answers cannot be recovered; do not invent them, score them as wrong, or restart the whole session silently. A newly rendered card uses the remaining pinned item IDs in the original order. A previously rendered card in another chat does not update when GitHub changes.
+- A learner can say: “My confidence buttons stopped working. Resume this exact block, preserve my completed answers, load the latest Nursing Study Coach instructions, and use working confidence controls or typed answers.” The AI should recover first and prepare a sanitized bug draft automatically, with public issue posting only when authorized.
+- Verify in an actual client: select A, tap Unsure, advance once; try select-all and double tap; final response must arrive once with all answers. Verify copy recovery and typed continuation without creating extra attempts. Offline tests are not evidence that an external AI client or a previously rendered card works. If client acceptance is unavailable, label the fix as a reference/instruction update, not a confirmed live platform repair.
