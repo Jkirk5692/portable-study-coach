@@ -88,3 +88,8 @@ Retain the v1.7.1 candidate planner's per-course budget, repair cap, novelty, du
 - Same-family correct replay cannot promote transfer or mastery. Correct independent case without spacing can demonstrate transfer, not retention. Later qualified wrong or uncertain evidence demotes readiness. Untimed archival success cannot establish retention.
 - Weighted sections use verified section points; an unmapped section remains unverified. Equal mapped skills with unknown weights are labeled. Incomplete history/scope is provisional.
 - Freeze a pre-exam snapshot and reject tampering, duplicate exam outcomes, mismatched IDs and post-exam snapshot dates. Compare actual posted standalone exam scores, not course grades. No fitted grade prediction from a small sample.
+
+## Compact cards and final readiness acceptance
+
+- No selection: confidence genuinely disabled; valid selection: all three visible active green controls, no correctness disclosure; tap once, local next item or final receipt. Verify one and multi-response; no instructor-name clutter or answer-revealing basis. UI host acceptance is separate from the Python tests.
+- Guess-only contributes zero criterion credit; qualified accuracy unchanged. Different coverage at identical accuracy yields different index. Retention survives another new confident case, but demotes on later weak evidence. Snapshot binds input digest, explicit group and date-only bound. Tampered snapshot or duplicate exam fails.

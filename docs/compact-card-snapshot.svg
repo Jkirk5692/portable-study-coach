@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="615" viewBox="0 0 700 615" role="img" aria-label="Fictional compact card and active confidence controls">
+<rect width="700" height="615" rx="18" fill="#101418"/><g font-family="system-ui,sans-serif" fill="#f1f5f9">
+<rect x="16" y="16" width="668" height="190" rx="15" fill="#1b232a" stroke="#3c4950"/>
+<text x="32" y="43" font-size="17" font-weight="700">Readiness · provisional</text>
+<g fill="none" stroke-width="8"><circle cx="190" cy="96" r="36" stroke="#414c54"/><circle cx="190" cy="96" r="36" stroke="#22c55e" stroke-dasharray="136 227" transform="rotate(-90 190 96)"/><circle cx="510" cy="96" r="36" stroke="#414c54"/><circle cx="510" cy="96" r="36" stroke="#22c55e" stroke-dasharray="170 227" transform="rotate(-90 510 96)"/></g>
+<text x="190" y="103" text-anchor="middle" font-size="22" font-weight="bold">60%</text><text x="510" y="103" text-anchor="middle" font-size="22" font-weight="bold">75%</text>
+<text x="190" y="151" text-anchor="middle" font-size="15">Course A</text><text x="510" y="151" text-anchor="middle" font-size="15">Course B</text>
+<text x="190" y="169" text-anchor="middle" fill="#adbcc3" font-size="12">8/10 skills · 6 retained</text><text x="510" y="169" text-anchor="middle" fill="#adbcc3" font-size="12">9/10 skills · 7 retained</text>
+<text x="190" y="185" text-anchor="middle" font-size="12">Accuracy 81% · 81/100</text><text x="510" y="185" text-anchor="middle" font-size="12">Accuracy 85% · 85/100</text>
+<rect x="16" y="220" width="668" height="379" rx="15" fill="#1b232a" stroke="#3c4950"/>
+<text x="32" y="247" font-size="17" font-weight="700">Course A</text><text x="665" y="247" text-anchor="end" font-size="15">4/10</text>
+<text x="32" y="271" font-size="14" fill="#b7c7cc">Final review · Slide 12</text>
+<text x="32" y="290" font-size="14" fill="#b7c7cc">Difficulty: Moderate · AI-generated</text>
+<text x="32" y="309" font-size="13" fill="#b7c7cc">Based on: high-weight review section, new decision</text>
+<text x="32" y="341" font-size="17" font-weight="600">Fictional question with four plausible options</text>
+<g font-size="15"><rect x="32" y="355" width="636" height="40" rx="9" fill="#26313a" stroke="#4b5862"/><text x="46" y="380">A   First option</text>
+<rect x="32" y="401" width="636" height="40" rx="9" fill="#143923" stroke="#22c55e" stroke-width="2"/><text x="46" y="426">B   Selected option</text>
+<rect x="32" y="447" width="636" height="40" rx="9" fill="#26313a" stroke="#4b5862"/><text x="46" y="472">C   Third option</text>
+<rect x="32" y="493" width="636" height="40" rx="9" fill="#26313a" stroke="#4b5862"/><text x="46" y="518">D   Fourth option</text>
+<text x="32" y="550" fill="#adbcc3" font-size="13">Confidence</text>
+<g fill="#22c55e"><rect x="32" y="558" width="204" height="31" rx="9"/><rect x="248" y="558" width="204" height="31" rx="9"/><rect x="464" y="558" width="204" height="31" rx="9"/></g>
+<g font-weight="700" fill="#071b0c" text-anchor="middle"><text x="134" y="579">Sure</text><text x="350" y="579">Unsure</text><text x="566" y="579">Guess</text></g></g></g></svg>

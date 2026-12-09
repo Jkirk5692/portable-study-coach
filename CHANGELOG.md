@@ -2,6 +2,9 @@
 
 ## 1.9.0 — 2026-12-09
 
+- Finalize criterion-evidence-v2: guesses earn no readiness-stage credit; retain independent confirmed levels on subsequent confident new cases. Bind reviewed input digests and freeze explicit exam groups/date precision.
+- Compact question/readiness cards, active green confidence controls and neutral AI-generated source-emphasis metadata. Retain all prior snapshots and live receipt normalization.
+
 - Add a versioned criterion readiness index: coverage, reviewed question quality, confidence, independent transfer and delayed retention, with verified section weighting and transparent missing-scope labels.
 - Add immutable per-exam snapshot/comparison helpers and tests; no automatic personal weight fitting or grade prediction.
 - Keep raw, qualified and historical accuracy separate; preserve all prior rapid-card, adaptive planner and bank continuity behavior.
