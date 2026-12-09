@@ -67,3 +67,9 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - Show Choose one answer or Select all that apply, explicit Difficulty: Basic/Moderate/Hard, and meaningful source provenance. No unexplained MCQ/SATA, Applied/Adapted, or internal IDs in student-facing headers.
 - Check that a label change preserves all ordered item IDs, selection rules and receipts, and never resets an active block.
 - A newly verified correct answer updates the count even when rounding leaves the ring percentage unchanged. Missing complete historical evidence stays unknown for coverage and mastery; no invented composite readiness score.
+
+## Exam evidence acceptance
+
+- Historical valid challenging item with verified current source equivalence and first response: include once. Off-scope, basic, coached, ambiguous or unreviewed items: retain outside qualified score with reason.
+- Apply the same gate to incorrect and correct attempts. Never use the observed result as a quality criterion. A duplicate import adds no evidence. Conflicting duplicate identities or unverifiable mappings fail closed.
+- Empty eligible sample displays Calibrating; incomplete inventory is labeled. An old aggregate cannot be split into qualifying attempts by guessing. Preserve actual dates and confidence for spaced independent evidence.

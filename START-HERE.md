@@ -1,4 +1,4 @@
-# Start here — Nursing Study Coach v1.6.1
+# Start here — Nursing Study Coach v1.7.0
 
 Give this entire file to your AI, or copy the instructions below. Any assistant that can read text can attempt this workflow. Use a private chat or workspace for your own class materials.
 
@@ -99,3 +99,11 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 - Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
 - Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
 - The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
+
+## Exam-specific evidence reconciliation (v1.7.0)
+
+Keep historical practice accuracy unchanged. Separately assess preparation for the specific upcoming exam using its current verified blueprint and eligible past and current questions. Before grading, review question quality; for older questions, apply the same rubric without using the learner's outcome to decide eligibility. Inspect the actual stem, options, key, class source, first response, format, difficulty and prior evidence. Include older questions only after a verified mapping to a current tested decision and source, with no unresolved source/key conflict. A past course or different exam is not automatically relevant. Use a private crosswalk and preserve the original item identity, source, date and answer; never reconstruct these from aggregate counts.
+
+Only include valid Moderate/Hard (internal Applied/Challenging) questions with meaningful discriminators, plausible choices, a defensible key, and an independent first response. Exclude Basic recall, giveaway/too-easy questions, ambiguous/bad keys, coached or revealed answers, unsupported or off-scope items, invalid formats, duplicates and unverified records. Keep these as learning history if appropriate, not exam readiness credit. Apply exclusions equally to correct and incorrect responses. If an item is too easy for the learner, verify its lack of meaningful discrimination rather than using correctness alone. Preserve authentic instructor recall questions as useful study coverage but not qualified readiness evidence under this strict policy. Record exclusion reasons privately. Don't infer difficulty from confidence or correctness.
+
+Show a separately labeled "Exam practice accuracy" (qualified unique-item correct/scored), with relevant skills practiced and independently mastered. Report sample size, historical and new evidence counts, exclusions and known scope gaps. Use instructor weights to prioritize practice, not invent per-skill exam probabilities. A score based on a narrow sample is not whole-exam readiness; zero qualifying items means "Calibrating." Recalculate from the exact private evidence and read-verified records after each block; don't substitute the old aggregate for qualified evidence. Preserve first-exposure and changed-case retest metrics. Missing or incomplete records remain explicitly unknown. See docs/EXAM-EVIDENCE.md.

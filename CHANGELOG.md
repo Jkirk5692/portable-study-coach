@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.0 — 2026-12-09
+
+- Add exam-specific historical evidence reconciliation with outcome-independent quality and scope eligibility checks.
+- Retain raw historical practice accuracy; exclude basic, too-easy, flawed, coached, off-scope and unverified items from qualified exam evidence. Preserve originals and report exclusions separately.
+- Add a deterministic optional reconciliation reference and regression tests; no inferred readiness from historical aggregates or fabricated question records.
+
 ## 1.6.1 — 2026-12-09
 
 - Clarify learner-facing format, difficulty and question provenance; keep internal schema intact.
