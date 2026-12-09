@@ -112,3 +112,12 @@ Run test_rapid_interaction.py as part of the existing suite. Verify activation o
 - No interactive capability or blocked app: produce two text sections immediately, with the same pending item, exact option order and typed answer/confidence. No claim of a successful card render, no requirement to install private tools, and no lost answers.
 - Missing source: ask only for the necessary authorized study folder/file. Do not render a fabricated question to satisfy a UI check.
 - A repo link cannot install controls or grant data access. Record actual observed client results separately from offline code tests.
+
+
+## One-link and card-first acceptance
+
+- Fresh ordinary study chat, public repository link plus an authorized readable class source: load the stable entrypoint and render readiness (Calibrating if no evidence) and a real question in the same first practice response. No setup essay, private plugin, code or separate app required.
+- Returning learner with an active block: preserve exact stem, choice order, stable ID and committed prefix; render both panels rather than creating a replacement question.
+- On a client supporting native controls: verify actual selection enables all three confidence choices, with green styling where functional, and confidence submits once. Verify no answer is disclosed before commitment. Check both rapid and single-question modes.
+- On an unsupported client: two visible text sections, question options and typed answer plus confidence, not a false claim that decorative elements are clickable. Missing source: one minimal source question, no fabricated content.
+- A missing-card report must recover the same pending item and produce both panels on the next usable practice response. Do not re-onboard. Preserve all attempts and release pins. Run this on actual recipient clients with fictional data before claiming live acceptance; documentation and Python regression tests alone cannot establish it.
