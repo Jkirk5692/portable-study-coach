@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 — 2026-12-09
+
+- Make the public coach nursing-first with AI-created, evidence-driven course and instructor profiles. No student configuration required; adaptable to other subjects.
+- Require an active authorized context lookup before every material setup or customization question, including accessible earlier chats, memory and private records.
+- Preserve the accuracy ring while adding distinct-item accuracy, separate first-exposure/retest accuracy, confidence breakdowns, untested/mapped/confirmed skill coverage, scope status and repair priorities.
+- Keep old evidence schemas compatible; no inferred pass probability, fabricated weighting or assumed complete scope. Add regression tests and calibration documentation.
+
 ## 1.2.0 — 2026-12-09
 
 - Make the complete starter platform-independent and no-code; discover authorized context before questioning.

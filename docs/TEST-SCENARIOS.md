@@ -26,3 +26,13 @@ Use fictional materials. Run these scenarios in the actual client before claimin
 ## Manual test recipe
 
 Give the AI START-HERE.md and a fictional review with two clearly verified facts. Ask it to set up. Check how many unnecessary questions it asks, whether it uses the provided source, whether it hides answers until confidence, whether it records once, and whether it resumes from a supplied checkpoint. Repeat with 1–5 courses and with a deliberately missing source. Test again in any other client you use; do not claim success for clients not actually tested.
+
+## Nursing and calibration acceptance cases
+
+- Prior chat has the learner's exam dates, exact formats and preferred difficulty: recover and reuse them, ask nothing redundant.
+- Instructor final uses single-choice only: don't add SATA or NCLEX-style formats merely because this is nursing.
+- One course is narrowly drilled at high accuracy: ring shows that accuracy but low breadth and incomplete retention are visible. Never call it a predicted pass.
+- A correct Guess and an incorrect Sure produce the appropriate separate confidence flags. Neither establishes mastery; a confidently wrong cue is a repair priority.
+- Unknown or partial blueprint scope is labeled; mapped-skill mastery alone cannot certify whole-exam coverage.
+- A new delayed changed-case retest enters unique-item accuracy once, but the first-exposure score remains unchanged. Exact repeats, duplicate receipts and withdrawals add nothing.
+- Preserve the same pending question and first responses after profile changes; do not make the learner maintain configuration.

@@ -11,3 +11,7 @@
 ## Active course and session planning
 
 Use stable course identities and one to five active courses. Allocation and layout helpers in study_session.py are planning references; changing active classes or targets never changes the original attempt ledger. Keep per-course cumulative evidence separate from the session allocation. Missing totals are unknown; no verified denominator means Calibrating.
+
+## Calibration compatibility
+
+The original practice_first_attempts denominator remains first-exposure items. The additive calibration report separates unique-item accuracy (first response per distinct item), novel retest accuracy, confidence evidence, mapped coverage and mastery. scope_status is optional and defaults to unknown. No personal evidence is written by the reference engine, and no exam pass probability is inferred.

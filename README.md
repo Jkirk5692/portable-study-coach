@@ -1,8 +1,8 @@
 # Portable Study Coach
 
-**Version 1.2.0 — universal AI study workflow, 1–5 active classes**
+**Version 1.3.0 — nursing-first AI study coach, 1–5 active classes**
 
-A free-to-access, no-code study method for any AI assistant that can read instructions. Designed to make studying easier at any age. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
+A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
 ![Approved two-card design, fictional example](docs/card-snapshot.svg)
 
@@ -25,6 +25,12 @@ That's it. The AI should do the organizing, planning, question writing, scoring 
 - Preserve the first answer, review the decisive clue and schedule fresh, spaced practice for uncertain or missed skills. Keep session score, cumulative accuracy, tested coverage and confirmed mastery distinct.
 - Maintain a private checkpoint when supported. Resume from real records, not guessed progress. With no persistent storage, provide a portable checkpoint in chat.
 
+## Nursing-first and customized by your AI
+
+Automatically build a course profile for each active class from the learner's authorized evidence: program/level where relevant, instructor style, current assessment scope, question formats, verified sources, deadlines, preferences and past evidence. The AI makes and maintains these choices; the learner never edits a config file, builds a tracker or fills out a profile. Ordinary requests such as “make it harder,” “use simple words,” or “switch classes” update only the relevant settings after a context check. For nursing, use course-appropriate assessment cues, pathophysiology, clinical judgment, prioritization, interventions, safety, medications, patient education, delegation and dosage calculations only where the verified course scope calls for them. Do not assume that a school exam uses NCLEX or ATI formats; match the instructor's actual format. Verify units, dose/formula references, rounding rules and source-specific answer keys before scoring. Clearly separate practice from real patient-care advice and active graded assessments. Other subjects use the same method without nursing-specific assumptions.
+
+The AI checks its available context before asking the student for any customization decision. The green readiness rings show actual observed practice accuracy; coverage, retention and confidence are separate. [Readiness guide](docs/READINESS.md) explains exactly how evidence is calculated.
+
 ## Help and documentation
 
 | File | What it does |
@@ -32,6 +38,8 @@ That's it. The AI should do the organizing, planning, question writing, scoring 
 | [START-HERE.md](START-HERE.md) | Complete instructions to give any AI; includes ten plain-language questions |
 | [AI workflow](docs/AI-WORKFLOW.md) | Detailed discovery, intake, planning, study and resume rules |
 | [Card layout](docs/card-layout.md) | Approved visual layout and accessibility fallback |
+| [Nursing profiles](docs/NURSING-PROFILES.md) | Automatic course and instructor adaptation, with no manual settings |
+| [Readiness guide](docs/READINESS.md) | Accuracy, breadth, confidence, retention and source gaps |
 | [Test scenarios](docs/TEST-SCENARIOS.md) | Repeatable assistant acceptance checks |
 | [AGENTS.md](AGENTS.md) | Entry instructions for agents that read repo instructions |
 | [CONTRACT.md](CONTRACT.md) | Optional trusted scoring and receipt contract |

@@ -47,7 +47,9 @@ def count(x, label, lower=1, upper=10000):
 
 def station(blueprint):
     obj(blueprint, ("course", "revision", "sources", "sections", "total_points",
-                    "minimum_delay_minutes", "repair_limit"), "blueprint", optional=("originals",))
+                    "minimum_delay_minutes", "repair_limit"), "blueprint", optional=("originals", "scope_status"))
+    require(blueprint.get("scope_status", "unknown") in ("complete", "partial", "unknown"),
+            "invalid scope status")
     key(blueprint["course"])
     key(blueprint["revision"])
     delay = timedelta(minutes=count(blueprint["minimum_delay_minutes"], "delay", 1, 100000))
@@ -160,12 +162,14 @@ def attempts_for(evidence, blueprint, skillmap, originals):
 def score(blueprint, evidence):
     sections, skillmap, delay, limit, originals = station(blueprint)
     as_of, by_skill, item_attempts = attempts_for(evidence, blueprint, skillmap, originals)
-    summary, queue = {}, []
+    summary, queue, confidence_flags = {}, [], {}
     ranks = {"spaced_repair": 0, "untested": 1, "independent_check": 2,
              "remediation_before_retry": 3}
     for skill, (section, _, level) in skillmap.items():
         group = by_skill[skill]
         latest = group[-1] if group else None
+        if latest:
+            confidence_flags[skill] = concern(latest)
         mastered = False
         if latest and latest["result"] == "correct" and latest["confidence"] == "sure":
             mastery_prior = any(a["result"] == "correct" and a["confidence"] in ("sure", "unsure")
@@ -215,7 +219,10 @@ def score(blueprint, evidence):
     order = {"ready": 0, "cooldown": 1, "pause_for_review": 2}
     phases = {"instructor_original": 0, "uncovered_final_review": 1,
               "final_review_repair": 2, "unit_followup": 3}
-    queue.sort(key=lambda v: (order[v[0]], phases[v[4]], -(sections[v[1]][0] or 0),
+    queue.sort(key=lambda v: (order[v[0]], phases[v[4]],
+                              0 if v[4] == "final_review_repair" and
+                              confidence_flags.get(v[2]) == "confidently_wrong" else 1,
+                              -(sections[v[1]][0] or 0),
                               ranks.get(v[3], 0), v[1], v[2], v[5] or ""))
     report = {
         "metric": "practice evidence, not a predicted exam grade",
@@ -234,6 +241,44 @@ def score(blueprint, evidence):
                            "phase": phase}, **({"original": oid} if oid is not None else {})}
                        for status, sec, sk, reason, phase, oid in queue],
     }
+    unique = [a for group in by_skill.values() for a in group]
+    retests = [a for a in unique if a["kind"] == "retest"]
+    scope_status = blueprint.get("scope_status", "unknown")
+    if any(not skills for _, skills in sections.values()):
+        scope_status = "partial"
+    report["calibration"] = {
+        "distinct_item_accuracy": accuracy(unique),
+        "first_exposure_accuracy": accuracy(firsts),
+        "changed_case_retest_accuracy": accuracy(retests),
+        "confidence": confidence_summary(unique),
+        "coverage": {
+            "mapped_skills": len(skillmap),
+            "tested_skills": report["tested_skills"],
+            "untested_skills": len(skillmap) - report["tested_skills"],
+            "confirmed_mastered_skills": report["confirmed_mastered_skills"],
+            "tested_not_confirmed": report["tested_skills"] - report["confirmed_mastered_skills"],
+            "tested_percent_of_mapped": round(100 * report["tested_skills"] / len(skillmap), 2),
+            "confirmed_percent_of_mapped": round(100 * report["confirmed_mastered_skills"] / len(skillmap), 2),
+            "scope_status": scope_status,
+            "unmapped_sections": sum(not skills for _, skills in sections.values()),
+            "original_source_gaps": gaps,
+        },
+        "evidence_stage": (
+            "calibrating" if not unique else
+            "coverage_incomplete" if report["tested_skills"] < len(skillmap) else
+            "retention_checks_remaining" if report["confirmed_mastered_skills"] < len(skillmap) else
+            "mapped_skills_confirmed"
+        ),
+        "note": "Observed practice evidence; not an exam-grade or pass prediction.",
+    }
+    for row in report["sections"]:
+        distinct = [a for a in unique if skillmap[a["skill"]][0] == row["section"]]
+        row["distinct_item_accuracy"] = accuracy(distinct)
+        row["confidence"] = confidence_summary(distinct)
+    for row in report["next_queue"]:
+        signal = confidence_flags.get(row["skill"])
+        if signal and row["phase"] != "instructor_original":
+            row["confidence_signal"] = signal
     if blueprint["total_points"] is not None:
         # Within-section skill coverage is explicitly not assumed proportional to exam items.
         report["blueprint_points"] = {
@@ -248,6 +293,33 @@ def score(blueprint, evidence):
             "note": "section weights for prioritization; these are not points earned or percent ready",
         }
     return report
+
+
+def concern(attempt):
+    confidence = attempt["confidence"]
+    if attempt["result"] == "incorrect":
+        return "confidently_wrong" if confidence == "sure" else "incorrect"
+    if confidence == "guess":
+        return "correct_guess"
+    if confidence == "unsure":
+        return "correct_unsure"
+    if confidence is None:
+        return "unknown_confidence"
+    return None
+
+
+def confidence_summary(attempts):
+    """Counts and observed accuracy by confidence; never invent missing confidence."""
+    bins = {label: accuracy([a for a in attempts if a["confidence"] == value])
+            for label, value in (("sure", "sure"), ("unsure", "unsure"),
+                                 ("guess", "guess"), ("unknown", None))}
+    return {
+        "by_confidence": bins,
+        "confidently_wrong": bins["sure"]["attempted"] - bins["sure"]["correct"],
+        "correct_guesses": bins["guess"]["correct"],
+        "correct_unsure": bins["unsure"]["correct"],
+        "unknown_confidence": bins["unknown"]["attempted"],
+    }
 
 
 def accuracy(attempts):

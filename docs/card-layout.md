@@ -1,4 +1,4 @@
-# Approved two-card layout — portable v1.2
+# Approved two-card layout — portable v1.3
 
 ![Dark-mode reconstructed snapshot](card-snapshot.svg)
 
@@ -22,3 +22,7 @@ The text-only version has the same two sections: readiness (one labeled verified
 ## Layout approval
 
 The maintainer approved the interactive two-card demonstration on 2026-12-09. This version preserves its structure: circular readiness rings, distinct session score, four full-width options, green selection, three confidence controls, and feedback only after commitment. Update the content and metrics without changing the layout. The demonstration used fictional scores and local feedback; the recipient's actual ChatGPT client and any durable record writes remain unverified. A live study question must submit the committed selection and confidence into the chat for grading, rather than relying on a local demonstration.
+
+## Readiness calibration
+
+Keep the green ring as observed accuracy of the first response to each distinct, valid scored item (including a genuinely different retest item once). Do not change it into a guessed exam score. In detailed reports, separate original first-exposure accuracy from changed-case retest accuracy. Under each ring, when verified, show tested/mapped skills and confirmed mastered/mapped skills, label incomplete or unknown scope, and flag untested skills, correct guesses, correct-but-unsure answers, confidently wrong answers and missing confidence. Correct guesses count for accuracy but not mastery. Never count exact repeats, duplicate receipts or withdrawn items. Confirmed mastery requires distinct cases and an explicitly delayed correct/Sure retest; later contradictory evidence can revoke mastery. Do not promise readiness or a passing grade from one number.
