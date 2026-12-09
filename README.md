@@ -10,13 +10,15 @@ A free-to-access, no-code study coach designed for nursing students and adaptabl
 
 If confidence buttons stop responding, ask your AI to resume the same block using the latest [START-HERE.md](START-HERE.md) and [confidence-control recovery](docs/CONFIDENCE-RECOVERY.md). Copy any completed responses first. Do not reset your progress. The update applies to newly rendered cards, not existing ones.
 
-## Start in under a minute
+## Start with one link
 
-1. Open your preferred AI in a private chat or Project. If your course files live in Google Drive, use your AI's supported Drive connection and add the folder.
-2. Give your AI the public repository link or [START-HERE.md](START-HERE.md). Copy or attach that single file if links are unavailable.
-3. Say: **"Set up my Nursing Study Coach. Use my study folder and find what you can before asking me anything. Start helping me study."**
+Paste this into your preferred AI:
 
-The AI handles setup and organization. **GitHub is optional; Google Drive is recommended when it contains your school materials.** See the [simple setup guide](docs/SETUP.md) for connection and file-upload fallback.
+**Help me study: https://github.com/Jkirk5692/portable-study-coach**
+
+Returning learners can say **"Resume studying"** with the same link. The AI reads [START-HERE.md](START-HERE.md), discovers authorized class sources and existing progress, and begins practice without asking you to copy a long prompt. If your AI cannot open the link, attach that single file. New learners may need to share a course-material folder or file once; existing records should be recovered first.
+
+No installation or GitHub account is needed for the study method. Your assistant's actual source access and controls determine which capabilities work. See the [simple setup guide](docs/SETUP.md) for fallback. Use the stable default branch for study, not experimental branches.
 
 ## Faster study: rapid blocks
 
