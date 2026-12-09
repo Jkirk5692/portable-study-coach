@@ -73,3 +73,9 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - Historical valid challenging item with verified current source equivalence and first response: include once. Off-scope, basic, coached, ambiguous or unreviewed items: retain outside qualified score with reason.
 - Apply the same gate to incorrect and correct attempts. Never use the observed result as a quality criterion. A duplicate import adds no evidence. Conflicting duplicate identities or unverifiable mappings fail closed.
 - Empty eligible sample displays Calibrating; incomplete inventory is labeled. An old aggregate cannot be split into qualifying attempts by guessing. Preserve actual dates and confidence for spaced independent evidence.
+
+## Adaptive selection and feedback
+
+- A confident miss gets priority when due, not an immediate repeat. Correct/Guess and Correct/Unsure are not mastery. Known mastered decisions move to maintenance; a later miss reopens them. Unknown history remains unknown.
+- Instructor weights stay separate from learner accuracy; no made-up probabilities or score modifiers. Maintain breadth, per-course allocations, and exact-case novelty. Source gaps or cooling-down items must not block valid new coverage.
+- Verify one receipt with ten choices/confidences, score/course breakdown and confidence denominators; give each miss the actual choice, key, decisive cue and source. For multi-response show extras/omissions. Preserve first attempts and label exact replays. Do not count unreconciled history or local responses as saved.

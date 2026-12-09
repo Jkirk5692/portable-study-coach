@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Version 1.7.0 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.7.1 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
@@ -45,6 +45,10 @@ A free GitHub account is optional for students who want issue reporting. Google 
 ## Exam-specific readiness
 
 The AI can reconcile relevant earlier questions for the upcoming exam, not just today's session. Only sufficiently discriminating, valid, source-verified questions qualify for exam practice accuracy; easy or flawed questions remain separate from that score. See [exam evidence reconciliation](docs/EXAM-EVIDENCE.md). Historical practice accuracy is retained.
+
+## Adaptive practice and useful feedback
+
+After each rapid block, the AI uses instructor emphasis, your verified misses, confidence and remaining coverage to select a balanced next block. Preserve the [approved rapid feedback design](docs/rapid-feedback-snapshot.svg) and [adaptive study rules](docs/ADAPTIVE-PRACTICE.md). No guessing exam weights or mastery.
 
 ## Help and documentation
 

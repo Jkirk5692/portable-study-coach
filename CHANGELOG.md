@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.1 — 2026-12-09
+
+- Preserve the approved rapid-block feedback design as a synthetic SVG snapshot and documented interaction contract.
+- Add a source-aware confidence/coverage planner with tested spacing and case-novelty gates; confidence affects next-practice priority, not grade weighting.
+- Preserve prior exam evidence quality filter, all existing scoring, and earlier versions.
+
 ## 1.7.0 — 2026-12-09
 
 - Add exam-specific historical evidence reconciliation with outcome-independent quality and scope eligibility checks.
