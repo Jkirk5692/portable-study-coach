@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Version 1.5.1 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.6.0 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
@@ -13,6 +13,10 @@ A free-to-access, no-code study coach designed for nursing students and adaptabl
 3. Say: **"Set up my Nursing Study Coach. Use my study folder and find what you can before asking me anything. Start helping me study."**
 
 The AI handles setup and organization. **GitHub is optional; Google Drive is recommended when it contains your school materials.** See the [simple setup guide](docs/SETUP.md) for connection and file-upload fallback.
+
+## Faster study: rapid blocks
+
+Study one question at a time for immediate feedback, or say **"Give me ten questions at a time."** Rapid mode presents one question at a time inside a ten-question block, advances on each confidence selection, and sends one receipt at the end. The AI keeps the same source verification, question difficulty, scoring, confidence, mastery and review standards. No answer keys in the client card; feedback and verified score updates follow the submitted block. [Rapid mode and safe fallback](docs/RAPID-BLOCKS.md).
 
 ## What the coach handles
 
@@ -50,6 +54,7 @@ A free GitHub account is optional for students who want issue reporting. Google 
 | [Nursing profiles](docs/NURSING-PROFILES.md) | Automatic course and instructor adaptation, with no manual settings |
 | [Readiness guide](docs/READINESS.md) | Accuracy, breadth, confidence, retention and source gaps |
 | [Bug reporting](docs/BUG-REPORTING.md) | AI diagnosis, recovery, duplicate checking and safe reporting |
+| [Rapid practice](docs/RAPID-BLOCKS.md) | Ten-question delivery, complete receipts, safe resume and feedback |
 | [Test scenarios](docs/TEST-SCENARIOS.md) | Repeatable assistant acceptance checks |
 | [AGENTS.md](AGENTS.md) | Entry instructions for agents that read repo instructions |
 | [CONTRACT.md](CONTRACT.md) | Optional trusted scoring and receipt contract |

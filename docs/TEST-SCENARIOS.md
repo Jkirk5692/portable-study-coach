@@ -53,3 +53,11 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - Host limitation: state which capability is unverified; don't claim a coach fix or platform deployment.
 
 - No reporting preference during onboarding: ask nothing about it; begin studying. During an error, recover, draft privately, and continue. Previously authorized routine reporting: no redundant consent prompt when the host supports it; honor any required host confirmation and revoke promptly on opt-out.
+
+## Rapid mode acceptance
+
+- One-to-ten source-verified items in order, with mixed course formats when appropriate. Selecting an option alone never commits. Confidence requires a valid selection.
+- First nine confidence taps advance without a chat round trip or key exposure. Tenth includes the tenth answer and submits one complete ordered receipt. Repeated clicks do not create another completed answer. SATA uses unique selected IDs and exact-set grading.
+- Missing confidence, forged correctness, missing/extra IDs, altered manifest, invalid choice or out-of-order response: reject and reconcile without scoring. A verified partial checkpoint never treats absent answers as misses.
+- Replay an already saved receipt: no duplicate attempt or count. Uncertain individual writes: read back and reconcile before retry. Pending/local answers do not imply saved progress. Test refresh loss and manual receipt recovery in the actual client. Unit tests are not proof of actual UI delivery.
+- Preserve prior single-item mode, verified totals, instructor priorities and delayed novel-case retests. Grade at block end, then adapt the next block; do not claim real-time in-block adaptation or instant feedback in rapid mode.

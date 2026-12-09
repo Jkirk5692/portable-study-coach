@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0 — 2026-12-09
+
+- Add optional rapid practice: one visible question in a preverified block of up to ten; local confidence commits advance; one complete receipt on the last tap.
+- Preserve source-first quality, the approved card design, exact-set scoring, unique first attempts, confidence and delayed mastery. Grading and adaptation occur between blocks.
+- Add key-free reference block controller, strict receipt validation, recovery instructions and synthetic regression tests. No new hosted widget, database or automatic multi-item write endpoint is implied.
+
 ## 1.5.1 — 2026-12-09
 
 - Clarify optional free GitHub signup (including Google/Apple sign-in) and the distinction between public reading, authentication and issue-writing access.
