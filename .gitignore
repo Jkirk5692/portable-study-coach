@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+private/
+local-data/
+receipts/
+*.sqlite*
+*.db
+.DS_Store

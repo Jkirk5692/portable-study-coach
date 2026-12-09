@@ -1,0 +1,16 @@
+# Approved two-card layout — portable v1.1
+
+![Dark-mode reconstructed snapshot](card-snapshot.svg)
+
+The snapshot is a design reference with fictional course names and data, not a device screenshot or a claim of new-client testing.
+
+- Two independent, naturally sized cards: readiness first, question second.
+- Readiness: equal-width course columns when possible. Green (#22c55e) circular ring on neutral track, 100-unit reference box, radius 41, stroke 8, rounded cap; centered bold ~23-unit percentage. Bold course name and smaller correct/scored caption below. Divider and separately labeled session target/count and score. Do not swap rings for bars mid-session. Show Calibrating when no scored data. Only show mastery/coverage with verified evidence.
+- Question: course/deck, difficulty and original/adapted format, exact source location and stable ID above prominent ~17 px stem. Four full-width rounded MCQ rows with bold A–D, ~15 px wrapped choice, neutral circle right, at least 46 px target height. Multiple-response only where course permits.
+- Selection: neutral rows until choice; selected state uses subtle translucent green fill, 2 px green outline and checked circle. Selection alone gives no feedback. Honor dark/light theme and contrast; no clipped text or nested scrolling.
+- Divider, instruction, three equally sized Sure / Unsure / Guess controls. Disable until valid selection. On confidence, lock and submit the selected IDs and confidence once. Keep key and rationale off the learner-facing card. If client cannot submit, typed answer plus confidence is equivalent.
+- After commitment: correct/incorrect, decisive clue, closest distractor, source, missing/extra for SATA; preserve original first answer; then display next question with same layout. Verify receipt independently of visual completion. No grade or tracker save claims before evidence.
+
+Acceptance: show two independent cards, rings not bars; exactly four single-answer options; correct source, difficulty and format; confidence disabled before choice, no precommit answer reveal; no duplicate grading; exact-set SATA; session score separate from cumulative and mastery; typed fallback when controls fail.
+
+This repository supplies a visual specification and a conversational prompt, not platform-specific interactive widget implementation. The offline code supplies a trusted-process reference, not a complete client/server product.
