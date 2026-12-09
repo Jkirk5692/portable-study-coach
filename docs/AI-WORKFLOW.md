@@ -61,3 +61,7 @@ See [READINESS.md](READINESS.md) for denominators and confidence metrics.
 ## Folder-first setup and bank continuity
 
 Use an existing authorized folder connection before requesting individual files. See [SETUP.md](SETUP.md). For a fixed bank verify exact manifest order, separate keys, durable private readback and completion ledger; do not equate a requested count with a stored bank. See [BANK-CONTINUITY.md](BANK-CONTINUITY.md).
+
+## Error recovery and bug reporting
+
+When a study error occurs, the AI handles diagnosis, safe recovery, and a structured bug report. Follow docs/BUG-REPORTING.md. Preserve the pending question and first attempts, reconcile uncertain saves, and use a supported fallback rather than repeatedly replaying an action. Gather only nonpersonal technical evidence and reproduce with fictional data. Check the existing public Issues for a matching report; do not spam duplicates. Draft a sanitized report automatically. Posting a public GitHub issue or comment requires the learner's own explicit approval (or previously granted, scoped reporting authorization supported by the host) and an authorized issue-writing connection. Never publish real school or clinical content, private links, identifiers, scores, chats, screenshots, credentials or raw logs. The learner need not write the report. If posting is unavailable or declined, keep it private, continue studying safely, and do not claim it was filed.

@@ -1,0 +1,16 @@
+{
+  "category": "card",
+  "version": "1.5.0",
+  "environment": "fictional text-only test client",
+  "summary": "Confidence control unavailable",
+  "steps": [
+    "Open a fictional practice item with four options.",
+    "Select an option in the text-only client."
+  ],
+  "expected": "A supported confidence input is offered.",
+  "observed": "The interactive control is unavailable in this synthetic test.",
+  "frequency": "once",
+  "impact": "degraded",
+  "recovery": "Keep the same fictional item and accept typed choice plus confidence.",
+  "duplicate_check": "Search not performed in offline test."
+}

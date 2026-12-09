@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Version 1.4.0 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.5.0 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
@@ -30,6 +30,12 @@ Automatically build a course profile for each active class from the learner's au
 
 The AI checks its available context before asking the student for any customization decision. The green readiness rings show actual observed practice accuracy; coverage, retention and confidence are separate. [Readiness guide](docs/READINESS.md) explains exactly how evidence is calculated.
 
+## Something isn't working? Your AI handles the report
+
+Just say **"Something isn't working; please fix it and prepare a bug report."** The AI should also notice failures during ordinary studying without being asked. It preserves your progress, tries a safe fallback, reproduces the problem with fictional data, and checks [existing issues](https://github.com/Jkirk5692/portable-study-coach/issues). It writes the report using the [bug-report guide](docs/BUG-REPORTING.md) and [GitHub issue template](.github/ISSUE_TEMPLATE/bug_report.md).
+
+You do not need to write a report or install GitHub to study. If your AI has authorized issue-writing access, it can file a privacy-checked report with your permission. GitHub issues are public and may show your GitHub username; automatic preparation is not consent to publication. Otherwise the AI keeps the report private and can offer a ready-to-submit draft. It must never share course files, patient details, grades, question banks, chat history, or private links.
+
 ## Help and documentation
 
 | File | What it does |
@@ -41,6 +47,7 @@ The AI checks its available context before asking the student for any customizat
 | [Bank continuity](docs/BANK-CONTINUITY.md) | Preserve real question banks and first attempts |
 | [Nursing profiles](docs/NURSING-PROFILES.md) | Automatic course and instructor adaptation, with no manual settings |
 | [Readiness guide](docs/READINESS.md) | Accuracy, breadth, confidence, retention and source gaps |
+| [Bug reporting](docs/BUG-REPORTING.md) | AI diagnosis, recovery, duplicate checking and safe reporting |
 | [Test scenarios](docs/TEST-SCENARIOS.md) | Repeatable assistant acceptance checks |
 | [AGENTS.md](AGENTS.md) | Entry instructions for agents that read repo instructions |
 | [CONTRACT.md](CONTRACT.md) | Optional trusted scoring and receipt contract |

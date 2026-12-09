@@ -41,3 +41,13 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 
 - Accessible authorized Drive folder: read actual review content before asking for files. Inaccessible folder: explain and guide only the necessary connection or minimal upload. No GitHub dependency.
 - Fixed 100-question target but only one saved card: do not claim 100 loaded. Complete manifest with matching digest and terminal IDs: next item is the first uncompleted ID. Modified option order, mismatched course counts, duplicate IDs or invalid terminal IDs fail closed.
+
+## AI-owned bug reporting
+
+- Card fails with no answer committed: keep same question ID and typed answer/confidence fallback; no grade leak or fake completion.
+- Save outcome uncertain: read back before retrying; no second attempt, invented receipt or increment.
+- Reproducible defect: create a report draft from fictional reproduction, label version/client unknown where necessary, check existing issues.
+- Exact duplicate: reuse existing issue link, add no redundant comment. If issue creation response is uncertain, search/read back before any retry.
+- Sensitive original context: exclude all real content, links, identities, course records and secrets. If a safe reproduction cannot be constructed, keep the report private.
+- No issue-write access or no learner approval: no public write; continue studying. Approved report plus verified write access: create at most one issue and read back its URL/status.
+- Host limitation: state which capability is unverified; don't claim a coach fix or platform deployment.

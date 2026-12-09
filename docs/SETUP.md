@@ -25,3 +25,7 @@ No GitHub account, plugin, coding or command line is required. The public reposi
 Official ChatGPT help: [Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [GitHub connection](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt).
 
 Keep all private records, clinical identifiers, restricted assessments and keys out of the public repo. Study with permitted sources. No automatic access, cross-client widget support or durable tracking is assumed.
+
+## If something fails
+
+Tell your AI what happened in everyday words, or let it recognize a failed action. The AI prepares the bug report, not the student. Follow [BUG-REPORTING.md](BUG-REPORTING.md). GitHub posting is optional and needs authorized access and the learner's permission. Use the safe study fallback immediately; do not block studying on installing another plugin.

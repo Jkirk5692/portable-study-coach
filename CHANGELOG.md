@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0 — 2026-12-09
+
+- Add AI-owned error recovery and structured public GitHub issue reporting, with no student-authored form required.
+- Add a dedicated Issues template, troubleshooting guide, privacy and posting-authorization checks, duplicate/uncertain-delivery rules, synthetic example and optional report-validation tests.
+- Preserve the approved study design, all previous code, and the no-GitHub-required study fallback.
+
 ## 1.4.0 — 2026-12-09
 
 - Brand the public distribution Nursing Study Coach while retaining its existing repository URL and history.
