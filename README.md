@@ -1,10 +1,14 @@
 # Nursing Study Coach
 
-**Version 1.9.0 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.9.1 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
 ![Approved two-card design, fictional example](docs/card-snapshot.svg)
+
+## Confidence buttons not responding?
+
+Keep the active quiz open. Tell your AI: **“Fix the confidence buttons without restarting my block. Preserve my answers and use the latest Nursing Study Coach instructions.”** If buttons still fail, type your answer and confidence (for example, B Sure). Your AI should recover the same question or ordered block, not restart it. [Recovery instructions](docs/CONFIDENCE-RECOVERY.md). Existing rendered cards may need to be re-created in the same chat; a GitHub update alone cannot patch the AI host.
 
 ## Start in under a minute
 
@@ -123,3 +127,11 @@ Question header: familiar class name, question number, exact source deck/page/sl
 After a valid answer selection, all three confidence controls must use a clearly active green filled background, high-contrast text and full-size touch targets. Before a valid selection they are genuinely disabled with muted appearance. For native chat, use a supported primary button or pressable green surface with disabled state, not a grey secondary outline. Do not confuse confidence color with correctness. On confidence commit, freeze exact choices, advance locally, and reset controls for the next question. Last confidence sends the complete receipt once. Preserve choice order, no-answer-leak, exact-set multiple-response scoring and copyable partial/full recovery. Use plain text when host controls are unavailable. This presentation contract supersedes older visual wording while retaining scoring and first-attempt safeguards.
 
 [Compact card reference (fictional)](docs/compact-card-snapshot.svg) · [Criterion readiness and private calibration](docs/READINESS-INDEX.md).
+
+## Confidence control recovery (v1.9.1; highest-priority interaction contract)
+
+**Function first, color second.** If a confidence control appears grey or does not respond after a valid answer selection, do not continue presenting broken controls, clear the block, or ask the learner to restart. Preserve the exact active manifest, ordered committed prefix, current selection, stable IDs, and prior feedback state. Offer typed answer + confidence for the same item immediately (e.g. B Sure, A,C Unsure); ask only for confidence when a valid selection is already known. If the prefix exists only in inaccessible client memory, request only the missing receipt/choices, never invent or silently discard them. Keep all previously verified attempts unchanged.
+
+Use the host's supported standard buttons with explicit enabled/disabled state and a real click handler; do not use decorative surfaces or unsupported custom styles as a substitute. After selection, Sure, Unsure and Guess must be enabled and clearly active; prefer green where the host supports it, otherwise use its normal primary active style. Do not require a particular color for functionality. Before selection, disable confidence and explain “Choose an answer first.” Render choices and confidence from the same current controlled state. Maintain an authoritative synchronous event guard keyed by the exact current item ID; ignore stale events and double taps. Never use a stale captured selection or asynchronous state update to build the receipt. A valid confidence action commits once, advances locally, clears selection, and enables the next item; the final action includes its own answer in the single complete receipt. No keys, grade, or rationale in the unanswered client card. Preserve exact-set select-all behavior. An active color does not establish successful event delivery.
+
+The portable confidence_controller.js and tests are a key-free reference state machine for supported hosts, not a patch to ChatGPT or another hosted app. The actual client must use its supported controls and test a safe synthetic selection/confidence action when needed; do not require a student to leave a working study flow to test. Checkpoint partial and completed local receipts for copy/recovery; restoration validates the exact ordered prefix against the original manifest. A local receipt is not a saved response. Do not automatically retry uncertain submission; reconcile actual saved records, then deliver only the missing committed answers. If the original UI cannot be repaired, continue the original block in text without revealing feedback early. A new repository version cannot remotely modify an already-rendered card. No new account, setup step, or issue-writing permission is required to keep studying.

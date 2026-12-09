@@ -93,3 +93,9 @@ Retain the v1.7.1 candidate planner's per-course budget, repair cap, novelty, du
 
 - No selection: confidence genuinely disabled; valid selection: all three visible active green controls, no correctness disclosure; tap once, local next item or final receipt. Verify one and multi-response; no instructor-name clutter or answer-revealing basis. UI host acceptance is separate from the Python tests.
 - Guess-only contributes zero criterion credit; qualified accuracy unchanged. Different coverage at identical accuracy yields different index. Retention survives another new confident case, but demotes on later weak evidence. Snapshot binds input digest, explicit group and date-only bound. Tampered snapshot or duplicate exam fails.
+
+## Confidence-control incident acceptance (v1.9.1)
+
+- Single answer and multiple response: no confidence before valid selection; selecting an answer immediately enables all three controls, including in default light/dark appearance. Clearing the last select-all option disables confidence. No unsupported custom control required.
+- Stale choice/confidence event and duplicate tap cannot mutate the next item. Changing an uncommitted selection changes the exact committed response. Last response is included in the final receipt once.
+- Preserve and restore a committed prefix with the original IDs; invalid, reordered, extra, or fabricated rows reject. A final complete receipt remains copyable and never automatically resends. No score or answer leak before commitment. Verify live-client controls separately; offline tests are not cross-client certification.

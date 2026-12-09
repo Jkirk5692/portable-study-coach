@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.1 — 2026-12-09
+
+- Prioritize working standard confidence controls over custom styling; preserve same-block typed recovery when the host fails. Add a key-free synchronous selection/commit reference, stale-event/duplicate-tap guard, ordered receipt restoration and regression tests.
+- Keep all prior scoring, adaptive planning, snapshots, and optional setup intact. A reported hosted-client failure remains unverified at the platform layer; this release is a reference hardening and recovery update, not a live platform patch.
+
 ## 1.9.0 — 2026-12-09
 
 - Finalize criterion-evidence-v2: guesses earn no readiness-stage credit; retain independent confirmed levels on subsequent confident new cases. Bind reviewed input digests and freeze explicit exam groups/date precision.
