@@ -15,6 +15,10 @@ Acceptance: show two independent cards, rings not bars; exactly four single-answ
 
 This repository supplies a visual specification and a conversational prompt, not platform-specific interactive widget implementation. The offline code supplies a trusted-process reference, not a complete client/server product.
 
+## First-response acceptance (one-link launch)
+
+Once source evidence permits a practice item, display both panels in the same response, immediately. The readiness card is required even for a new learner: show Calibrating when the current criterion index is unavailable, and show verified practice accuracy separately. Present the exact pending or first eligible question, not an instruction to build a card. Use available native selectable controls with the current v1.9.2 confidence/receipt behavior. Never substitute a static snapshot or source code for live controls. In a text-only client, keep both visible sections and accept typed answer plus confidence. The [card-first startup rule](../START-HERE.md#required-first-study-response--render-both-cards) is authoritative for launch and missing-card recovery. No new UI implementation or external-client certification is implied.
+
 ## Cross-client fallback
 
 The text-only version has the same two sections: readiness (one labeled verified score per active course, or Calibrating), then one question and the instruction to type a choice plus Sure / Unsure / Guess. Do not promise an interactive widget on another AI. Preserve all course ledgers when active course count changes, and keep session target/allocation separate from cumulative accuracy.
