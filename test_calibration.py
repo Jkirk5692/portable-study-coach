@@ -46,6 +46,19 @@ class CalibrationTests(unittest.TestCase):
         self.assertEqual(c["distinct_item_accuracy"]["attempted"], 2)
         self.assertEqual(c["coverage"]["confirmed_mastered_skills"], 1)
 
+    def test_same_family_distinct_retest_not_verified_changed_case(self):
+        c = self.run_score(event(1, 1), event(2, 4, kind="retest", family="family1"))["calibration"]
+        self.assertEqual(c["distinct_retest_item_accuracy"]["attempted"], 1)
+        self.assertEqual(c["changed_case_retest_accuracy"]["attempted"], 0)
+        self.assertEqual(c["retest_without_verified_case_change_accuracy"]["attempted"], 1)
+        self.assertEqual(c["coverage"]["confirmed_mastered_skills"], 0)
+
+    def test_retest_without_prior_evidence_not_verified_changed_case(self):
+        c = self.run_score(event(1, 1, kind="retest"))["calibration"]
+        self.assertEqual(c["distinct_retest_item_accuracy"]["attempted"], 1)
+        self.assertEqual(c["changed_case_retest_accuracy"]["attempted"], 0)
+        self.assertEqual(c["retest_without_verified_case_change_accuracy"]["attempted"], 1)
+
     def test_repeat_duplicate_withdrawal_add_nothing(self):
         a = event(1, 1, result="incorrect")
         repeat = event(2, 4, item="item1", family="family1", kind="retest")

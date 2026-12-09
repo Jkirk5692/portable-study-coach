@@ -14,4 +14,4 @@ Use stable course identities and one to five active courses. Allocation and layo
 
 ## Calibration compatibility
 
-The original practice_first_attempts denominator remains first-exposure items. The additive calibration report separates unique-item accuracy (first response per distinct item), novel retest accuracy, confidence evidence, mapped coverage and mastery. scope_status is optional and defaults to unknown. No personal evidence is written by the reference engine, and no exam pass probability is inferred.
+The original practice_first_attempts denominator remains first-exposure items. The additive calibration report separates unique-item accuracy (first response per distinct item), distinct retest-item accuracy, verified changed-case accuracy, retests without verified case change, confidence evidence, mapped coverage and mastery. scope_status is optional and defaults to unknown. No personal evidence is written by the reference engine, and no exam pass probability is inferred.

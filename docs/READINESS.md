@@ -8,7 +8,8 @@ The coach measures observed learning evidence, not an official exam-grade predic
 | --- | --- |
 | Distinct-item accuracy (ring) | Correct / valid first response to each distinct item, including novel retest items once. Exact repeats, duplicates and withdrawn items are excluded. No denominator = Calibrating. |
 | First-exposure accuracy | Correct / unique scored items marked first exposure; unchanged by later retests. This preserves the existing practice_first_attempts field. |
-| Changed-case retest accuracy | Correct / distinct scored items marked retest. Same-item repeats cannot add evidence. Retest success is not automatically mastery. |
+| Distinct retest-item accuracy | Correct / distinct scored retest items. Same-item repeats cannot add evidence. |
+| Changed-case retest accuracy | Retests with a verified prior response on the same skill and a new recorded case family. Retests without this evidence are reported separately, not treated as verified transfer. Retest success is not automatically mastery. |
 | Tested coverage | Distinct tested skills / all mapped skills; untested skills are explicitly counted. |
 | Confirmed mastery | Mapped skills with a correct prior response on a different case family at Sure or Unsure and a subsequent correct/Sure explicitly delayed retest. A later miss or weak confidence removes current confirmation. |
 | Confidence evidence | Correct/scored for Sure, Unsure, Guess and Unknown; counts of confidently wrong answers, correct guesses, correct Unsure answers and missing confidence. |

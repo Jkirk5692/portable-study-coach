@@ -243,13 +243,24 @@ def score(blueprint, evidence):
     }
     unique = [a for group in by_skill.values() for a in group]
     retests = [a for a in unique if a["kind"] == "retest"]
+    changed_retests, other_retests = [], []
+    for group in by_skill.values():
+        seen_families = set()
+        for a in group:
+            family = a["case_family"]
+            if a["kind"] == "retest":
+                target = changed_retests if seen_families and family not in seen_families else other_retests
+                target.append(a)
+            seen_families.add(family)
     scope_status = blueprint.get("scope_status", "unknown")
     if any(not skills for _, skills in sections.values()):
         scope_status = "partial"
     report["calibration"] = {
         "distinct_item_accuracy": accuracy(unique),
         "first_exposure_accuracy": accuracy(firsts),
-        "changed_case_retest_accuracy": accuracy(retests),
+        "distinct_retest_item_accuracy": accuracy(retests),
+        "changed_case_retest_accuracy": accuracy(changed_retests),
+        "retest_without_verified_case_change_accuracy": accuracy(other_retests),
         "confidence": confidence_summary(unique),
         "coverage": {
             "mapped_skills": len(skillmap),
