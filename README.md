@@ -24,6 +24,8 @@ No installation or GitHub account is needed for the study method. Your assistant
 
 After reading [START-HERE.md](START-HERE.md) and verifying the first source, render the two separate in-chat panels: readiness (Calibrating if unknown) and the actual question with selectable answers and Sure / Unsure / Guess. Do not send the learner a layout description or ask them to install the maintainer's private plugin. Native controls depend on the current client; if unavailable, continue with the two text sections and typed answer/confidence. See the [card contract](docs/card-layout.md).
 
+The first practice response must actually display the separate readiness and question cards. New learners with no practice results see Calibrating, not a missing readiness card. Native interactive controls are preferred; two visible text sections with typed answer + confidence are the fallback when the client cannot render real controls. [Card-first startup rule](START-HERE.md#required-first-study-response--render-both-cards).
+
 ## Faster study: rapid blocks
 
 Study one question at a time for immediate feedback, or say **"Give me ten questions at a time."** Rapid mode lets you choose the number of questions per card (1–25 in the reference); it presents one question at a time, advances on each confidence selection, and sends one receipt at the end. The AI keeps the same source verification, question difficulty, scoring, confidence, mastery and review standards. No answer keys in the client card; feedback and verified score updates follow the submitted block. [Rapid mode and safe fallback](docs/RAPID-BLOCKS.md).
