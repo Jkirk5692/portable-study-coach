@@ -29,6 +29,6 @@ assignees: ""
 
 ## Privacy review
 - [ ] Synthetic or nonpersonal reproduction only; no private data or secrets.
-- [ ] Learner authorized posting this public report under their account.
+- [ ] Public posting is covered by the learner's explicit permission or supported standing authorization.
 
 <!-- AI: do not claim a report was posted without reading back the issue. -->

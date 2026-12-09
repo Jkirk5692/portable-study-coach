@@ -29,3 +29,5 @@ Keep all private records, clinical identifiers, restricted assessments and keys 
 ## If something fails
 
 Tell your AI what happened in everyday words, or let it recognize a failed action. The AI prepares the bug report, not the student. Follow [BUG-REPORTING.md](BUG-REPORTING.md). GitHub posting is optional and needs authorized access and the learner's permission. Use the safe study fallback immediately; do not block studying on installing another plugin.
+
+Reporting is not a setup step. The AI prepares reports automatically and uses existing scoped authorization if supported; otherwise it keeps them private and does not stop the student from studying.

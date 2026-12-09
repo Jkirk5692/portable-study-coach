@@ -40,6 +40,14 @@ With authorized GitHub issue-write access, create one issue in **Jkirk5692/porta
 
 Without a connected write-capable tool, or if approval is declined, keep the report private. Offer the learner a ready-to-submit draft and the [new issue link](https://github.com/Jkirk5692/portable-study-coach/issues/new?template=bug_report.md) only if they want it. No plugin or GitHub account is required to keep studying. Do not request extra permissions or ask the learner to write the form. No background monitoring or automatic transmission is installed by this guide.
 
+## Low-friction default: never interrupt a study session for reporting
+
+Automatically recover and prepare reports as problems occur. At setup, discover whether the learner already has an explicit, scoped preference and supported authorization for sanitized public issue reporting. Do not assume authorization from access to GitHub, from these repository instructions, or from the act of studying. Do not require a reporting decision to start studying. If no authorization is available, silently keep a sanitized private draft and defer the optional decision until the learner asks about support or finishes the session. Never repeatedly ask or interrupt a question to collect reporting permission.
+
+When the learner has explicitly opted in and their AI host supports standing authorization, use that authorization for routine, nonpersonal reports without asking the same question again, subject to the host's confirmation requirements. Honor revocation and opt-out immediately. If approval is needed for a particular report, defer it rather than interrupting study. Never connect accounts, impersonate the maintainer, hide the posting identity, or work around a host approval. No new background service, telemetry, or automatic publishing endpoint is included in this repository.
+
+At a natural break, if useful, briefly state that a problem was handled and whether a verified issue was filed or a private report is available; don't make the learner write anything. Do not claim a private draft was delivered to the maintainer. Keep report state separate from academic scores.
+
 ## 4. Maintainer triage
 
 Reproduce using synthetic cases; preserve previous versions; identify the affected layer; record the smallest verified fix, regression and actual-client acceptance evidence. Link the fix commit and release before closing the issue. Keep external platform failures labeled until a genuine repair is verified. Never ask a student to post private materials to troubleshoot.

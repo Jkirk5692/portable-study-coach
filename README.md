@@ -34,7 +34,7 @@ The AI checks its available context before asking the student for any customizat
 
 Just say **"Something isn't working; please fix it and prepare a bug report."** The AI should also notice failures during ordinary studying without being asked. It preserves your progress, tries a safe fallback, reproduces the problem with fictional data, and checks [existing issues](https://github.com/Jkirk5692/portable-study-coach/issues). It writes the report using the [bug-report guide](docs/BUG-REPORTING.md) and [GitHub issue template](.github/ISSUE_TEMPLATE/bug_report.md).
 
-You do not need to write a report or install GitHub to study. If your AI has authorized issue-writing access, it can file a privacy-checked report with your permission. GitHub issues are public and may show your GitHub username; automatic preparation is not consent to publication. Otherwise the AI keeps the report private and can offer a ready-to-submit draft. It must never share course files, patient details, grades, question banks, chat history, or private links.
+You do not need to write a report or install GitHub to study. If your AI already has your explicit standing authorization and supported issue-writing access, it can file routine privacy-checked reports without repeated approval, subject to the host's controls. Otherwise it prepares the report privately and defers optional approval until a natural break; study continues without interruption. GitHub issues are public and may show your GitHub username; automatic preparation is not consent to publication. Otherwise the AI keeps the report private and can offer a ready-to-submit draft. It must never share course files, patient details, grades, question banks, chat history, or private links.
 
 ## Help and documentation
 

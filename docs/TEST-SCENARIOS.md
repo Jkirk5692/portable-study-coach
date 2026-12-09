@@ -51,3 +51,5 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - Sensitive original context: exclude all real content, links, identities, course records and secrets. If a safe reproduction cannot be constructed, keep the report private.
 - No issue-write access or no learner approval: no public write; continue studying. Approved report plus verified write access: create at most one issue and read back its URL/status.
 - Host limitation: state which capability is unverified; don't claim a coach fix or platform deployment.
+
+- No reporting preference during onboarding: ask nothing about it; begin studying. During an error, recover, draft privately, and continue. Previously authorized routine reporting: no redundant consent prompt when the host supports it; honor any required host confirmation and revoke promptly on opt-out.
