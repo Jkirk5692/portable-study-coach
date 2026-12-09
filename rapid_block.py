@@ -48,36 +48,140 @@ def validate_receipt(block, receipt, *, expected_digest, allow_partial=False):
             "responses": normalized}
 
 class BlockSession:
-    """In-memory UI reference, with no keys or grading."""
+    """Synchronous, key-free interaction reference; caller owns delivery and storage.
+
+    One state contains the ordered committed prefix, current selection and local
+    emission latch. The latch means an emission was requested, NOT received.
+    """
     def __init__(self, block):
         self._block = validate_block(block)
         self._digest = block_digest(self._block)
-        self._responses = []
-        self._emitted = False
+        self._state = {"responses": [], "selected": [], "emitted": False}
 
     def current(self):
-        i = len(self._responses)
+        i = len(self._state["responses"])
         return deepcopy(self._block["items"][i]) if i < len(self._block["items"]) else None
 
-    def commit(self, item_id, selected, confidence):
+    def _card(self, item_id):
         item = self.current()
         require(item is not None and item["card"]["item_id"] == item_id,
                 "stale or completed question")
+        return item["card"]
+
+    def selected(self):
+        return list(self._state["selected"])
+
+    def confidence_enabled(self):
+        return self.current() is not None and bool(self._state["selected"])
+
+    def select(self, item_id, option_id):
+        """Select one option, or toggle a multiple-response choice; no commit."""
+        card = self._card(item_id)
+        require(option_id in {o["id"] for o in card["options"]}, "invalid option")
+        current = self._state["selected"]
+        if card["format"] == "mc":
+            choices = [option_id]
+        else:
+            choices = [x for x in current if x != option_id] if option_id in current else current + [option_id]
+        self._state = {**self._state, "selected": sorted(choices)}
+        return {"selected": self.selected(), "confidence_enabled": self.confidence_enabled()}
+
+    def _receipt(self, rows):
+        return {"version": 1, "block_id": self._block["block_id"],
+                "manifest_sha256": self._digest, "responses": deepcopy(rows)}
+
+    def _commit(self, item_id, selected, confidence, *, emit_final):
+        card = self._card(item_id)
         require(confidence in CONFIDENCE, "confidence required")
-        choices = _choice(item["card"], selected)
-        self._responses.append({"item_id": item_id, "selected": choices, "confidence": confidence})
-        return {"committed": len(self._responses), "complete": self.current() is None}
+        choices = _choice(card, selected)
+        rows = self._state["responses"] + [{"item_id": item_id, "selected": choices,
+                                            "confidence": confidence}]
+        complete = len(rows) == len(self._block["items"])
+        receipt = None
+        if complete and emit_final:
+            require(not self._state["emitted"], "already emitted")
+            # Build and validate the exact final array before changing state.
+            receipt = validate_receipt(self._block, self._receipt(rows),
+                                       expected_digest=self._digest)
+        self._state = {"responses": rows, "selected": [],
+                       "emitted": self._state["emitted"] or receipt is not None}
+        return {"committed": len(rows), "complete": complete, "receipt": receipt}
+
+    def commit(self, item_id, selected, confidence):
+        """Backward-compatible explicit choice + confidence commit."""
+        r = self._commit(item_id, selected, confidence, emit_final=False)
+        return {"committed": r["committed"], "complete": r["complete"]}
+
+    def confirm(self, item_id, confidence):
+        """Confidence tap: freeze selection, advance once, return final receipt only."""
+        self._card(item_id)
+        require(self.confidence_enabled(), "select an answer first")
+        return self._commit(item_id, self.selected(), confidence, emit_final=True)
 
     def checkpoint(self):
-        receipt = {"version": 1, "block_id": self._block["block_id"],
-                   "manifest_sha256": self._digest, "responses": deepcopy(self._responses)}
-        return validate_receipt(self._block, receipt, expected_digest=self._digest, allow_partial=True)
+        """Legacy nonempty receipt; no selection or keys."""
+        return validate_receipt(self._block, self._receipt(self._state["responses"]),
+                                expected_digest=self._digest, allow_partial=True)
 
     def finish(self):
-        require(self.current() is None and not self._emitted, "incomplete or already emitted block")
+        """Legacy explicit emission, once; never automatically replay an emission."""
+        require(self.current() is None and not self._state["emitted"],
+                "incomplete or already emitted block")
         r = self.checkpoint()
-        self._emitted = True
+        self._state = {**self._state, "emitted": True}
         return r
+
+    def recovery(self):
+        """Copyable local checkpoint, including zero commits or an unsent choice.
+
+        Treat as private and untrusted on return. An uncommitted choice is not
+        a scored response. Copy is not a server save or proof of delivery.
+        """
+        item = self.current()
+        return {**self._receipt(self._state["responses"]),
+                "current_item_id": item["card"]["item_id"] if item else None,
+                "selected": self.selected(), "delivery_requested": self._state["emitted"]}
+
+    @classmethod
+    def restore(cls, block, recovery, *, expected_digest, verified_prefix):
+        """Restore original ordered block after caller reconciles authoritative saves.
+
+        verified_prefix is the actual verified saved prefix (empty if verified
+        none). A longer or conflicting saved prefix requires reconciliation;
+        never overwrite it. An already requested final receipt remains latched,
+        available for copy/readback but never auto-resubmitted.
+        """
+        session = cls(block)
+        require(type(expected_digest) is str and expected_digest.isascii() and
+                compare_digest(session._digest, expected_digest), "changed block manifest")
+        obj(recovery, ("version", "block_id", "manifest_sha256", "responses",
+                       "current_item_id", "selected", "delivery_requested"), "recovery")
+        require(type(recovery["version"]) is int and recovery["version"] == 1 and
+                recovery["block_id"] == session._block["block_id"] and
+                recovery["manifest_sha256"] == session._digest, "wrong recovery block")
+        def prefix(rows):
+            array(rows, "recovery responses")
+            if not rows:
+                return []
+            return validate_receipt(session._block, session._receipt(rows),
+                                    expected_digest=session._digest, allow_partial=True)["responses"]
+        rows = prefix(recovery["responses"])
+        saved = prefix(verified_prefix)
+        require(len(saved) <= len(rows) and rows[:len(saved)] == saved,
+                "saved prefix differs; reconcile before resuming")
+        session._state["responses"] = rows
+        item = session.current()
+        current_id = item["card"]["item_id"] if item else None
+        require(recovery["current_item_id"] == current_id, "wrong current item")
+        choices = array(recovery["selected"], "uncommitted selection")
+        if choices:
+            require(item is not None, "completed block cannot have a selection")
+            choices = _choice(item["card"], choices)
+        require(type(recovery["delivery_requested"]) is bool and
+                (not recovery["delivery_requested"] or item is None), "invalid delivery latch")
+        session._state = {"responses": rows, "selected": list(choices),
+                          "emitted": recovery["delivery_requested"]}
+        return session
 
 
 def validate_chat_receipt(block, block_id, responses, *, expected_digest, allow_partial=False):
