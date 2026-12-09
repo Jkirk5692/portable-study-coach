@@ -1,0 +1,13 @@
+# Previous distributions
+
+This is the same public repository for every update. No history is rewritten. The initial portable engine is retained in the first public distribution.
+
+| Version | Source |
+| --- | --- |
+| 1.2.0 | See current CHANGELOG.md and the release history on the repository |
+| 1.1.1 | [Approved layout source](https://github.com/Jkirk5692/portable-study-coach/tree/01a400ab7cd5303077e6dc57fde46cdfb604af87) |
+| 1.1.0 | [Initial public distribution source](https://github.com/Jkirk5692/portable-study-coach/tree/85def3fa6bbd4b5d69b52497653bade6a29f7627) |
+
+Version 1.0.0 describes the original reference-engine baseline in CHANGELOG.md; no separate public source snapshot is claimed for it. Never import a private school repository's history to fill that gap.
+
+Students should load the current START-HERE.md into their existing private study context without deleting their checkpoint, scores or attempts.

@@ -1,43 +1,54 @@
 # Portable Study Coach
 
-**Current version: 1.1.1 — maintainer-approved layout.**
+**Version 1.2.0 — universal AI study workflow, 1–5 active classes**
 
-A reusable, source-first study workflow for any course. It combines instructor-aligned questions, blind confidence, first-attempt scoring, spaced retests and a consistent two-card study interface. No school-specific records or answer banks are included.
+A free-to-access, no-code study method for any AI assistant that can read instructions. Designed to make studying easier at any age. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
-![Two-card dark-mode reference](docs/card-snapshot.svg)
+![Approved two-card design, fictional example](docs/card-snapshot.svg)
 
-## Start studying in ChatGPT (no coding)
+## Start in under a minute
 
-1. Open a new chat or a private project. Upload your own authorized syllabus/blueprint, lecture slides, review guides, transcripts and released practice questions. Do not upload confidential patient information or restricted exam content.
-2. Open [START-HERE.md](START-HERE.md), copy the entire starter prompt into that chat, and tell it your course(s) and desired session length.
-3. Check that the coach reports what it actually accessed, and that the initial question uses a verified course source. Tap an option then Sure, Unsure or Guess. If interactive controls are unavailable, type the answer and confidence together (e.g. B Sure).
-4. Continue one question at a time. Keep your private attempt ledger in your own project or authorized storage. When returning, provide the last checkpoint or exact pending question if the coach cannot access it.
+1. Open your preferred AI assistant in a private chat or project.
+2. Upload [START-HERE.md](START-HERE.md), or copy its starter instructions into the chat. If your AI can read public links, give it the link instead.
+3. Say: **"Set up my study coach. Find what you can from the information I have already given you, and start helping me study."**
+4. Answer only the short questions the AI still needs. Add your own class files if it cannot access them. Say "I don't know" whenever needed.
 
-This repository is instructions and reference code, not a ChatGPT integration or a hosted study service. Interactive chat controls depend on the client and model; typed answers work without a custom card. No subscription, external data provider or separate coding session is required by the instructions. The repo does not automatically read your files, gradebook or other chats.
+That's it. The AI should do the organizing, planning, question writing, scoring and review work. The learner studies and answers questions; they do not have to create a spreadsheet, write code, organize slides, or design a tracker.
 
-## Optional offline reference tools
+## What the coach handles
 
-Python 3.11+, standard library only. Clone or download this standalone repository, then in its directory:
+- Discover available authorized files, notes, prior chats and progress before asking setup questions. Never claim to have searched unavailable sources.
+- Support one to five active classes; add, remove, pause or switch classes without losing prior attempts.
+- Build course plans from actual review guides, instructor notes and assessment formats. If something is unknown, label it unknown.
+- Use ten simple setup questions as an adaptive checklist, not a compulsory survey. [Read the intake questions](START-HERE.md#the-ten-setup-questions).
+- Use the approved two-card layout: readiness rings by class, then one question with answers and Sure / Unsure / Guess. Text-only assistants use the same sequence in plain text.
+- Preserve the first answer, review the decisive clue and schedule fresh, spaced practice for uncertain or missed skills. Keep session score, cumulative accuracy, tested coverage and confirmed mastery distinct.
+- Maintain a private checkpoint when supported. Resume from real records, not guessed progress. With no persistent storage, provide a portable checkpoint in chat.
+
+## Help and documentation
+
+| File | What it does |
+| --- | --- |
+| [START-HERE.md](START-HERE.md) | Complete instructions to give any AI; includes ten plain-language questions |
+| [AI workflow](docs/AI-WORKFLOW.md) | Detailed discovery, intake, planning, study and resume rules |
+| [Card layout](docs/card-layout.md) | Approved visual layout and accessibility fallback |
+| [Test scenarios](docs/TEST-SCENARIOS.md) | Repeatable assistant acceptance checks |
+| [AGENTS.md](AGENTS.md) | Entry instructions for agents that read repo instructions |
+| [CONTRACT.md](CONTRACT.md) | Optional trusted scoring and receipt contract |
+| [CHANGELOG.md](CHANGELOG.md) | Updates and previous versions |
+| [MAINTAINING.md](MAINTAINING.md) | Safe release and privacy checklist |
+
+## Optional offline tools for developers
+
+Python 3.11+; standard library only. Not needed to study with an AI. Run from the downloaded repository:
 
     python -m unittest -v
     python readiness.py examples/blueprint.json examples/evidence.json
 
-- [AGENTS.md](AGENTS.md): portable AI workspace instructions.
-- [CONTRACT.md](CONTRACT.md): trusted state and receipt specification.
-- [docs/card-layout.md](docs/card-layout.md): approved layout, behaviors and fallback.
-- `portable.py`: in-process card/receipt verification.
-- `readiness.py`: weighted blueprint coverage, first-attempt accuracy, delayed mastery and next-practice order.
-- `examples/`: entirely fictional data.
-- [CHANGELOG.md](CHANGELOG.md): release history; [MAINTAINING.md](MAINTAINING.md): update and privacy checklist.
+`study_session.py` supplies deterministic intake, one-to-five-course allocation, and readiness layout reference helpers. `portable.py` verifies in-process attempts and receipts. `readiness.py` computes weighted coverage, accuracy and delayed mastery. These are reference modules, not a hosted app or AI connector. They do not access accounts, search files, store real learner data or generate course questions on their own.
 
-The Python reference is not a hosted UI, authentication service or durable database. A real app needs its own trusted store, identity, time and one-time attempt boundaries.
+## Privacy, learning and updates
 
-## Updating
+Keep learner files, course materials, grades, names, identifiers, question keys, and study records in the learner's own authorized private workspace. Do not add them to this public repository. Use the method for practice, not to obtain answers during live graded assessments. Never upload patient identifiers, restricted assessment materials, or other confidential information.
 
-Return to this repository for the latest START-HERE.md and CHANGELOG.md. Apply updated instructions to your existing private chat without resetting its question ledger. The shared repository never stores individual learners' records.
-
-## Privacy and distribution
-
-Keep personal notes, questions, grades, answer keys, source URLs, receipts, credentials and transcripts out of the shared repo. Use opaque source IDs. Never grant access to a private source repository just to share an isolated branch; share a separate clean repo or source-only archive. Do not fork or merge a private study history into this distribution.
-
-Practice accuracy is not a predicted exam grade. Coverage and confirmed mastery are distinct metrics. Review the actual course material and verify uncertainty rather than silently inventing sources, question order, weights or mastery.
+Return to this same repository to get newer instructions. Ask your AI to apply them to your existing checkpoint, preserving stable question IDs, first attempts and score history. Older source versions remain in Git history. The design is portable, but different AIs and devices may not render interactive cards or persist progress; the text workflow works without those features. No external AI client is guaranteed or certified.

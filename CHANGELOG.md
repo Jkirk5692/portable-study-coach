@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 — 2026-12-09
+
+- Make the complete starter platform-independent and no-code; discover authorized context before questioning.
+- Add ten plain-language adaptive intake fields, safe defaults, source boundaries, and resume/checkpoint rules.
+- Support 1–5 active courses with the approved ring/card layout, fair or explicit allocations, and preserved paused-course evidence.
+- Add deterministic reference intake/allocation/layout helpers, regression tests and a cross-client manual acceptance checklist.
+- Keep the existing scoring engine and all previous source history. No automatic outside-source permission or claims of cross-client UI certification.
+
 ## 1.1.1 — 2026-12-09
 
 - Record maintainer approval of the interactive two-card demonstration and freeze its visual structure for the distribution.

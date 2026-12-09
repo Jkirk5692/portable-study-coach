@@ -10,3 +10,5 @@ For each release:
 5. Students keep their own records in their private projects or local files. Upgrades must not replace their question order, evidence or first attempts.
 
 The reference code uses Python 3.11+ only; keep dependencies minimal. Maintain exact-set scoring, source validation, integrity checks and delayed mastery rules. If adopting a new persistent database or hosted UI, document security boundaries and migration behavior first.
+
+Keep START-HERE.md self-contained and platform-neutral; verify its ten intake questions and 1–5-course rule against AI-WORKFLOW.md, card-layout.md and the deterministic tests. Keep historical commit links in VERSIONS.md. For language-model behavior, run actual-client acceptance scenarios and explicitly separate those results from unit tests. Preserve Git history; do not force-push or expose private source history.

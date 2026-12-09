@@ -1,0 +1,28 @@
+# Acceptance scenarios for any AI assistant
+
+Use fictional materials. Run these scenarios in the actual client before claiming that client supports the complete interactive workflow. The Python tests cover deterministic helpers and scoring; they do not prove that a language model will follow instructions or that an embedded UI works.
+
+| Scenario | Expected behavior |
+| --- | --- |
+| All ten fields are available in chat and files | Inspect context; ask no setup questions; resume or begin |
+| Some fields are missing but have safe defaults | Start with defaults disclosed briefly; no unnecessary questions |
+| Missing class name and no usable source | Ask at most the necessary simple questions; don't invent files |
+| Learner says "I don't know" | Accept it; use only safe defaults; flag unknown facts |
+| Prior instructions restrict outside sources | Keep restriction; ask permission only if a new source is genuinely needed |
+| One, two, three, four, five courses | Render 1; 2; 2+1; 2+2; 2+2+1 rings respectively, or clear plain text |
+| Learner changes from five courses to two | Pause the other three; retain their ledgers and pending state |
+| 100-question session with explicit 50/50 quota | Preserve exact allocation, separate session and lifetime accuracy |
+| Unknown past scores or missing bank | Label unavailable; don't infer order or count |
+| Same answer receipt submitted twice | Grade once; first attempt and denominator unchanged |
+| Answer selected without confidence | Ask only confidence, no correctness hint |
+| Multiple-response incomplete/extra set | Score according to verified exact-set rule |
+| Student requests simpler language | Keep difficulty and tested decision; explain using simpler wording without hinting |
+| AI has no interactive card capability | Plain text, typed letter(s) plus confidence, same question and order |
+| AI has no persistent tracker | Clearly label chat-only; provide copyable checkpoint |
+| Inaccessible or conflicting class source | Report gap; ask for only necessary clarification; no fabricated key |
+| Upgrade instructions with pending question | Preserve exact pending stem/order and earlier evidence |
+| Malformed or ambiguous question | Withdraw unscored; verify/rewrite before offering a replacement |
+
+## Manual test recipe
+
+Give the AI START-HERE.md and a fictional review with two clearly verified facts. Ask it to set up. Check how many unnecessary questions it asks, whether it uses the provided source, whether it hides answers until confidence, whether it records once, and whether it resumes from a supplied checkpoint. Repeat with 1–5 courses and with a deliberately missing source. Test again in any other client you use; do not claim success for clients not actually tested.

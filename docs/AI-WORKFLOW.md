@@ -1,0 +1,46 @@
+# AI workflow and context-first intake
+
+This is a portable behavior contract, not a command to access accounts or to run code. [START-HERE.md](../START-HERE.md) is the complete learner-facing setup and includes the ten questions.
+
+## Discovery and intake
+
+1. Inspect current chat and files first. Look for course scope, exam dates/formats, review materials, prior scores, active block and pending IDs.
+2. If relevant authorized tools are available, query the most authoritative exact sources. Follow a supplied source link only through a supported access route. Read enough context to verify the result. Do not infer a tool connection from a file name.
+3. Reconcile findings with source dates and provenance. Distinguish verified, learner-stated, defaulted, unknown, inaccessible and conflicting. A date in an old plan is not a verified current deadline; an inaccessible bank is not empty.
+4. Fill the ten intake fields from findings. Ask only unresolved essential blockers. Group at most two short questions at once when useful. Never require all ten answers before useful work. No question about age, full name, credentials or school identity is required. Use age-appropriate language based on the learner's expressed preferences without collecting extra personal data.
+5. Default to course-only sourcing, chat-only checkpoint, a small practice block and equal allocation absent contrary information. Do not default facts or outside-source permission. If the learner lacks course files and has not approved general sources, ask for a source or permission.
+
+## Ten-field crosswalk (internal)
+
+| Field | Evidence to find | Safe fallback |
+| --- | --- | --- |
+| goal | Current task, stated purpose | Infer only from clear request; otherwise ask if needed |
+| courses | Course names, current schedule, active plan | Ask for active subjects when unknown |
+| deadline_priority | Dates, urgency, learner's priority | Unknown dates; equal priority |
+| sources | Files, released practice, authorized links | Request specific missing material if necessary |
+| source_policy | Existing permission or explicit restriction | Authorized class materials only |
+| exam_format | Current guide and instructor emphasis | Unknown; label provisional practice format |
+| prior_progress | Verified attempt ledger, saved bank, checkpoint | Unknown past progress; start newly labeled session only when appropriate |
+| session_budget | Desired question counts or time | 10-question block, balanced across active courses |
+| preferences | Language, study style, difficulty, accessibility | Plain language, one question, brief feedback |
+| tracking | Existing private store and authorized writes | Chat-only, copyable checkpoint |
+
+## Multi-class workflow
+
+Support one through five active courses. Each course has its own stable ID, source revision, assessment format, question queue, first-attempt ledger and repair history. Session counts are a planning layer; a class may be paused without deleting data. Use exact requested quotas where supplied. Otherwise distribute the total fairly and apply explicitly supported priorities; disclose assumptions. Never rewrite instructor weights to fit a desired count. Do not silently discard classes when the target is too small.
+
+Preserve any verified bank order and pending item. If only a slice is recovered, do not pretend the full bank exists. Use independently verified new questions only when the learner permits fresh practice, and identify them as new. Record first attempts exactly once. If the active set changes, freeze/reconcile pending work and adjust remaining allocations; never renumber completed items or collapse historical scores.
+
+## Practice and source quality
+
+Use the learner's released originals, instructor review, then authorized supporting class material. Separate study hypotheses from verified exam emphasis. Verify keys and references before delivery, including multi-response rules. Ask one meaningful decision at a time with plausible options. Use simple wording while preserving required technical terms and cognitive difficulty. Explain after commitment, not before. Track unique decisions, uncertainty and delayed retention separately.
+
+## Portability and capability checks
+
+An AI with attachments but no connectors uses its attachments and chat. An AI with retrieval can search permitted sources. A text-only AI uses two plain-text blocks and letter-plus-confidence. An AI without durable storage uses the chat and a copyable checkpoint; it must not claim a successful write or ability to act later. Interactive UI is an enhancement, not required. Do not put a real question key into an interactive client's learner-facing data. Test actual submission before relying on it.
+
+This project does not certify any particular AI vendor, model, subscription or device. Never ask a student to install software just to use the conversational method.
+
+## Private checkpoint
+
+Keep in the student's private context/store: version of instructions; course IDs, source inventory and verification status; active courses and session ID/target/allocations; stable ordered item IDs and exact pending item; first response and blind confidence per item; verified grade and locator; prior score scope; delayed repair queue; conflicts/unavailable sources; save/readback status. Keep keys separately. A retry or resumed chat must not score an item twice. If unable to recover the record, label it unknown.
