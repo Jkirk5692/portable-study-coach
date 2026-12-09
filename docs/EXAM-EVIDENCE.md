@@ -17,3 +17,5 @@ A qualified item can be incorrect and still count. Distinct genuinely changed ca
 ## Untimed archive records
 
 The separate `study_focus.merge_archives` helper uses the same eligibility gate for independently verified original rows without exact timestamps. Archive IDs must be canonical original identities; resolve every alias/replay before import. Identical duplicate archive rows collapse and conflicting records or overlap with timed items fail closed. It does not invent confidence or dates; archive rows support qualified accuracy and practiced skills only, not delayed mastery. Caller must verify full question/key/first result and retain original provenance privately. A summary of an attempt is useful for routing but not proof of item quality.
+
+See [criterion readiness index](READINESS-INDEX.md) for the separate multidimensional evidence assessment. Qualification remains outcome-independent.

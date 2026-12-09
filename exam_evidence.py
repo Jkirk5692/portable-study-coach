@@ -34,7 +34,7 @@ def eligibility_reason(blueprint, skills, originals, first):
         reason = "original_not_verified"
     return reason
 
-def reconcile(blueprint, inventory):
+def reconcile(blueprint, inventory, *, include_details=False):
     _, skills, _, _, originals = station(blueprint)
     obj(inventory, ("course", "revision", "as_of", "history_complete", "rows"), "exam inventory")
     require(inventory["course"] == blueprint["course"] and
@@ -101,7 +101,8 @@ def reconcile(blueprint, inventory):
     normalized = {"course": blueprint["course"], "revision": blueprint["revision"],
                   "as_of": inventory["as_of"], "attempts": kept}
     report = score(blueprint, normalized)
-    return {"exam_practice_accuracy": accuracy(kept),
+    return {**({"qualified_attempts": deepcopy(kept)} if include_details else {}),
+            "exam_practice_accuracy": accuracy(kept),
             "eligible_historical": historical,
             "eligible_current": len(kept)-historical,
             "excluded": dict(sorted((k,v) for k,v in excluded.items() if v)),

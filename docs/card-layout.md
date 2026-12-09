@@ -45,3 +45,7 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 ## Approved rapid card and post-quiz feedback
 
 Use [the fictional workflow snapshot](rapid-workflow-snapshot.svg). The progress counter is answered/selected block size, and the final confidence tap submits the full receipt. Keep the same card hierarchy, plain-language labels and score rings. The approved feedback reports overall, course and confidence counts and concise source-linked correction cards. One-question drill mode remains available. Do not claim a reconstructed SVG is a screenshot of a particular device.
+
+## Readiness beyond accuracy
+
+Keep the approved rings as actual historical Practice accuracy. Add a compact separate Readiness evidence row with policy, provisional status if necessary, qualified correct/scored, skills practiced and retained. Never substitute a qualified score based on a small reviewed subset for an established historical accuracy ring. No additional decorative labels.

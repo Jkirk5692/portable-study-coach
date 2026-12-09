@@ -4,12 +4,12 @@ from copy import deepcopy
 from readiness import array, obj, key, require, station, accuracy, confidence_summary
 from exam_evidence import reconcile, eligibility_reason, FLAGS
 
-def merge_archives(blueprint, inventory, archive_rows):
+def merge_archives(blueprint, inventory, archive_rows, *, include_details=False):
     """Combine independently reviewed, untimed originals. Never invent a date.
     Caller canonicalizes known aliases before use; overlaps fail closed.
     """
     _, skills, _, _, originals = station(blueprint)
-    timed = reconcile(blueprint, inventory)
+    timed = reconcile(blueprint, inventory, include_details=include_details)
     seen = {r["attempt"]["item_id"] for r in inventory["rows"]}
     archived, excluded = {}, Counter()
     for row in array(archive_rows, "archive rows"):
@@ -37,7 +37,8 @@ def merge_archives(blueprint, inventory, archive_rows):
     n=old["attempted"]+len(kept)
     c=old["correct"]+sum(r["result"]=="correct" for r in kept)
     coverage=set(timed["qualified_skill_ids"])|{r["skill"] for r in kept}
-    return {"exam_practice_accuracy":{"correct":c,"attempted":n,"percent":round(100*c/n,2) if n else None},
+    return {**({"qualified_archive": deepcopy(kept)} if include_details else {}),
+            "exam_practice_accuracy":{"correct":c,"attempted":n,"percent":round(100*c/n,2) if n else None},
             "archive_accuracy":accuracy(kept),"archive_unknown_confidence":len(kept),
             "archive_excluded":dict(excluded),"timed":timed,
             "skills_practiced":len(coverage),"mapped_skills":len(skills),

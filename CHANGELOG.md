@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.0 — 2026-12-09
+
+- Add a versioned criterion readiness index: coverage, reviewed question quality, confidence, independent transfer and delayed retention, with verified section weighting and transparent missing-scope labels.
+- Add immutable per-exam snapshot/comparison helpers and tests; no automatic personal weight fitting or grade prediction.
+- Keep raw, qualified and historical accuracy separate; preserve all prior rapid-card, adaptive planner and bank continuity behavior.
+
 ## 1.8.0 — 2026-12-09
 
 - Add learner-selected questions per card (1–25 reference limit, split larger requests); retain ten intake fields and preserve pending block order.

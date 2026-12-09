@@ -81,3 +81,10 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - High-emphasis uncovered decisions and due confident misses lead; cooldown and mastered skills stay held. No repeated case family for immediate repair. Report all misses, correct/attempted by confidence and source references after submission. Actual-client delivery is separate from offline regression tests.
 
 Retain the v1.7.1 candidate planner's per-course budget, repair cap, novelty, due-date and verified-source checks; larger blocks must satisfy the same constraints. Retain original rapid-feedback-snapshot.svg alongside the updated reference.
+
+## Criterion readiness and personal calibration
+
+- Equal raw accuracy with different confidence, coverage or retention must produce distinguishable criterion evidence. No evidence is Calibrating. Easy, flawed or duplicate items cannot promote readiness.
+- Same-family correct replay cannot promote transfer or mastery. Correct independent case without spacing can demonstrate transfer, not retention. Later qualified wrong or uncertain evidence demotes readiness. Untimed archival success cannot establish retention.
+- Weighted sections use verified section points; an unmapped section remains unverified. Equal mapped skills with unknown weights are labeled. Incomplete history/scope is provisional.
+- Freeze a pre-exam snapshot and reject tampering, duplicate exam outcomes, mismatched IDs and post-exam snapshot dates. Compare actual posted standalone exam scores, not course grades. No fitted grade prediction from a small sample.
