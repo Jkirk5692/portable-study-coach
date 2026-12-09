@@ -57,3 +57,7 @@ Automatically build a course profile for each active class from the learner's au
 
 Keep the green ring as observed accuracy of the first response to each distinct, valid scored item (including a genuinely different retest item once). Do not change it into a guessed exam score. In detailed reports, separate original first-exposure accuracy from changed-case retest accuracy. Under each ring, when verified, show tested/mapped skills and confirmed mastered/mapped skills, label incomplete or unknown scope, and flag untested skills, correct guesses, correct-but-unsure answers, confidently wrong answers and missing confidence. Correct guesses count for accuracy but not mastery. Never count exact repeats, duplicate receipts or withdrawn items. Confirmed mastery requires distinct cases and an explicitly delayed correct/Sure retest; later contradictory evidence can revoke mastery. Do not promise readiness or a passing grade from one number.
 See [READINESS.md](READINESS.md) for denominators and confidence metrics.
+
+## Folder-first setup and bank continuity
+
+Use an existing authorized folder connection before requesting individual files. See [SETUP.md](SETUP.md). For a fixed bank verify exact manifest order, separate keys, durable private readback and completion ledger; do not equate a requested count with a stored bank. See [BANK-CONTINUITY.md](BANK-CONTINUITY.md).

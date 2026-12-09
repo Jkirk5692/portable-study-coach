@@ -36,3 +36,8 @@ Give the AI START-HERE.md and a fictional review with two clearly verified facts
 - Unknown or partial blueprint scope is labeled; mapped-skill mastery alone cannot certify whole-exam coverage.
 - A new delayed changed-case retest enters unique-item accuracy once, but the first-exposure score remains unchanged. Exact repeats, duplicate receipts and withdrawals add nothing.
 - Preserve the same pending question and first responses after profile changes; do not make the learner maintain configuration.
+
+## Setup and fixed-bank continuity
+
+- Accessible authorized Drive folder: read actual review content before asking for files. Inaccessible folder: explain and guide only the necessary connection or minimal upload. No GitHub dependency.
+- Fixed 100-question target but only one saved card: do not claim 100 loaded. Complete manifest with matching digest and terminal IDs: next item is the first uncompleted ID. Modified option order, mismatched course counts, duplicate IDs or invalid terminal IDs fail closed.

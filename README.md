@@ -1,6 +1,6 @@
-# Portable Study Coach
+# Nursing Study Coach
 
-**Version 1.3.0 — nursing-first AI study coach, 1–5 active classes**
+**Version 1.4.0 — nursing-first AI study coach, 1–5 active classes**
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
@@ -8,12 +8,11 @@ A free-to-access, no-code study coach designed for nursing students and adaptabl
 
 ## Start in under a minute
 
-1. Open your preferred AI assistant in a private chat or project.
-2. Upload [START-HERE.md](START-HERE.md), or copy its starter instructions into the chat. If your AI can read public links, give it the link instead.
-3. Say: **"Set up my study coach. Find what you can from the information I have already given you, and start helping me study."**
-4. Answer only the short questions the AI still needs. Add your own class files if it cannot access them. Say "I don't know" whenever needed.
+1. Open your preferred AI in a private chat or Project. If your course files live in Google Drive, use your AI's supported Drive connection and add the folder.
+2. Give your AI the public repository link or [START-HERE.md](START-HERE.md). Copy or attach that single file if links are unavailable.
+3. Say: **"Set up my Nursing Study Coach. Use my study folder and find what you can before asking me anything. Start helping me study."**
 
-That's it. The AI should do the organizing, planning, question writing, scoring and review work. The learner studies and answers questions; they do not have to create a spreadsheet, write code, organize slides, or design a tracker.
+The AI handles setup and organization. **GitHub is optional; Google Drive is recommended when it contains your school materials.** See the [simple setup guide](docs/SETUP.md) for connection and file-upload fallback.
 
 ## What the coach handles
 
@@ -23,7 +22,7 @@ That's it. The AI should do the organizing, planning, question writing, scoring 
 - Use ten simple setup questions as an adaptive checklist, not a compulsory survey. [Read the intake questions](START-HERE.md#the-ten-setup-questions).
 - Use the approved two-card layout: readiness rings by class, then one question with answers and Sure / Unsure / Guess. Text-only assistants use the same sequence in plain text.
 - Preserve the first answer, review the decisive clue and schedule fresh, spaced practice for uncertain or missed skills. Keep session score, cumulative accuracy, tested coverage and confirmed mastery distinct.
-- Maintain a private checkpoint when supported. Resume from real records, not guessed progress. With no persistent storage, provide a portable checkpoint in chat.
+- Maintain a verified ordered bank and private checkpoint when supported. Resume from real records, not guessed progress. With no persistent storage, provide a portable checkpoint in chat.
 
 ## Nursing-first and customized by your AI
 
@@ -38,6 +37,8 @@ The AI checks its available context before asking the student for any customizat
 | [START-HERE.md](START-HERE.md) | Complete instructions to give any AI; includes ten plain-language questions |
 | [AI workflow](docs/AI-WORKFLOW.md) | Detailed discovery, intake, planning, study and resume rules |
 | [Card layout](docs/card-layout.md) | Approved visual layout and accessibility fallback |
+| [Simple setup](docs/SETUP.md) | Drive-first, GitHub optional |
+| [Bank continuity](docs/BANK-CONTINUITY.md) | Preserve real question banks and first attempts |
 | [Nursing profiles](docs/NURSING-PROFILES.md) | Automatic course and instructor adaptation, with no manual settings |
 | [Readiness guide](docs/READINESS.md) | Accuracy, breadth, confidence, retention and source gaps |
 | [Test scenarios](docs/TEST-SCENARIOS.md) | Repeatable assistant acceptance checks |
@@ -53,7 +54,7 @@ Python 3.11+; standard library only. Not needed to study with an AI. Run from th
     python -m unittest -v
     python readiness.py examples/blueprint.json examples/evidence.json
 
-`study_session.py` supplies deterministic intake, one-to-five-course allocation, and readiness layout reference helpers. `portable.py` verifies in-process attempts and receipts. `readiness.py` computes weighted coverage, accuracy and delayed mastery. These are reference modules, not a hosted app or AI connector. They do not access accounts, search files, store real learner data or generate course questions on their own.
+`bank_manifest.py` validates a complete key-free ordered bank and selects the next item from verified terminal IDs. `study_session.py` supplies deterministic intake, one-to-five-course allocation, and readiness layout reference helpers. `portable.py` verifies in-process attempts and receipts. `readiness.py` computes weighted coverage, accuracy and delayed mastery. These are reference modules, not a hosted app or AI connector. They do not access accounts, search files, store real learner data or generate course questions on their own.
 
 ## Privacy, learning and updates
 

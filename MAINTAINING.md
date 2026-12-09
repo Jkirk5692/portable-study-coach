@@ -12,3 +12,5 @@ For each release:
 The reference code uses Python 3.11+ only; keep dependencies minimal. Maintain exact-set scoring, source validation, integrity checks and delayed mastery rules. If adopting a new persistent database or hosted UI, document security boundaries and migration behavior first.
 
 Keep START-HERE.md self-contained and platform-neutral; verify its ten intake questions and 1–5-course rule against AI-WORKFLOW.md, card-layout.md and the deterministic tests. Keep historical commit links in VERSIONS.md. For language-model behavior, run actual-client acceptance scenarios and explicitly separate those results from unit tests. Preserve Git history; do not force-push or expose private source history.
+
+Retain release refs and historical commits; verify a fixed bank's actual private readback instead of treating a target as a saved manifest. Test Drive/link fallback in the target client separately from code tests. Preserve repository identity and prior URLs where possible.

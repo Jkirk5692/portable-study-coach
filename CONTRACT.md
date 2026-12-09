@@ -15,3 +15,7 @@ Use stable course identities and one to five active courses. Allocation and layo
 ## Calibration compatibility
 
 The original practice_first_attempts denominator remains first-exposure items. The additive calibration report separates unique-item accuracy (first response per distinct item), distinct retest-item accuracy, verified changed-case accuracy, retests without verified case change, confidence evidence, mapped coverage and mastery. scope_status is optional and defaults to unknown. No personal evidence is written by the reference engine, and no exam pass probability is inferred.
+
+## Fixed bank continuity
+
+bank_manifest.py checks exact ordered key-free card manifests and verifies a pinned SHA-256 digest before selecting the next item from caller-verified terminal IDs. The caller owns the trusted keys, source validation, attempts, and durable private storage. No real bank data is part of this repository.

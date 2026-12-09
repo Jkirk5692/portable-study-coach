@@ -4,7 +4,8 @@ This is the same public repository for every update. No history is rewritten. Th
 
 | Version | Source |
 | --- | --- |
-| 1.3.0 | See current CHANGELOG.md and the release history on the repository |
+| 1.4.0 | Current release; see CHANGELOG.md |
+| 1.3.0 | [Nursing-first calibration](https://github.com/Jkirk5692/portable-study-coach/tree/eabafccfe4f1ac03bd246111adebc2df3e869c7a) |
 | 1.2.0 | [Universal AI and adaptive courses](https://github.com/Jkirk5692/portable-study-coach/tree/20698f1cd4a55719b710a7b83f3831e945d2d402) |
 | 1.1.1 | [Approved layout source](https://github.com/Jkirk5692/portable-study-coach/tree/01a400ab7cd5303077e6dc57fde46cdfb604af87) |
 | 1.1.0 | [Initial public distribution source](https://github.com/Jkirk5692/portable-study-coach/tree/85def3fa6bbd4b5d69b52497653bade6a29f7627) |

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 — 2026-12-09
+
+- Brand the public distribution Nursing Study Coach while retaining its existing repository URL and history.
+- Add simple Drive-first setup with optional GitHub and minimal-file fallback.
+- Add exact private bank persistence and resume rules, key-free manifest validation, digest and continuation helpers, and regression tests.
+
 ## 1.3.0 — 2026-12-09
 
 - Make the public coach nursing-first with AI-created, evidence-driven course and instructor profiles. No student configuration required; adaptable to other subjects.
