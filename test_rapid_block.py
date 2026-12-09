@@ -28,6 +28,15 @@ class RapidTests(unittest.TestCase):
         self.assertEqual(validate_receipt(b,r,expected_digest=block_digest(b)),r)
         with self.assertRaises(Invalid): s.finish()
 
+    def test_variable_sizes(self):
+        for n in (1, 2, 5, 10, 15, 20, 25):
+            b = block(n)
+            s = BlockSession(b)
+            while s.current():
+                c = s.current()["card"]
+                s.commit(c["item_id"], [c["options"][0]["id"]], "sure")
+            self.assertEqual(len(s.finish()["responses"]), n)
+
     def test_stale_and_missing_confidence_do_not_advance(self):
         s = BlockSession(block())
         c = s.current()["card"]
@@ -70,7 +79,7 @@ class RapidTests(unittest.TestCase):
         with self.assertRaises(Invalid): validate_receipt(b,r,expected_digest=block_digest(b))
         b["items"][1]["card"]["item_id"]=b["items"][0]["card"]["item_id"]
         with self.assertRaises(Invalid): validate_block(b)
-        with self.assertRaises(Invalid): validate_block(block(11))
+        with self.assertRaises(Invalid): validate_block(block(26))
 
     def test_sata_and_mc_selection(self):
         b=block(2)

@@ -10,6 +10,30 @@ FIELDS = ("course", "revision", "attempt", "locator", "target_skill",
 ATTEMPT_FIELDS = ("attempt_id", "item_id", "skill", "case_family", "source",
                   "at", "kind", "result", "confidence")
 
+def eligibility_reason(blueprint, skills, originals, first):
+    a = first['attempt']
+    q = first["quality"]
+    reason = None
+    if a["kind"] == "withdrawn": reason = "withdrawn"
+    elif first["course"] != blueprint["course"] or not q["relevant"]: reason = "off_scope"
+    elif not q["reviewed"] or not first["locator"] or first["difficulty"] == "unknown":
+        reason = "unverified"
+    elif not q["key_valid"]: reason = "invalid_key"
+    elif not q["source_equivalent"]: reason = "source_not_verified"
+    elif not q["independent"]: reason = "coached_or_not_independent"
+    elif not q["format_matches"]: reason = "format_mismatch"
+    elif first["difficulty"] == "foundation" or not q["discriminating"]:
+        reason = "too_easy"
+    elif (first["target_skill"] not in skills or
+          first["target_source"] not in skills[first["target_skill"]][1]):
+        reason = "unmapped"
+    elif a["item_id"] in originals and (
+            originals[a["item_id"]]["state"] != "available" or
+            originals[a["item_id"]]["skill"] != first["target_skill"] or
+            originals[a["item_id"]]["source"] != first["target_source"]):
+        reason = "original_not_verified"
+    return reason
+
 def reconcile(blueprint, inventory):
     _, skills, _, _, originals = station(blueprint)
     obj(inventory, ("course", "revision", "as_of", "history_complete", "rows"), "exam inventory")
@@ -65,26 +89,7 @@ def reconcile(blueprint, inventory):
         require(all(r["attempt"]["kind"] == "retest" for r in group[1:]),
                 "conflicting first attempt")
         excluded["same_item_repeat"] += len(group)-1
-        q = first["quality"]
-        reason = None
-        if a["kind"] == "withdrawn": reason = "withdrawn"
-        elif first["course"] != blueprint["course"] or not q["relevant"]: reason = "off_scope"
-        elif not q["reviewed"] or not first["locator"] or first["difficulty"] == "unknown":
-            reason = "unverified"
-        elif not q["key_valid"]: reason = "invalid_key"
-        elif not q["source_equivalent"]: reason = "source_not_verified"
-        elif not q["independent"]: reason = "coached_or_not_independent"
-        elif not q["format_matches"]: reason = "format_mismatch"
-        elif first["difficulty"] == "foundation" or not q["discriminating"]:
-            reason = "too_easy"
-        elif (first["target_skill"] not in skills or
-              first["target_source"] not in skills[first["target_skill"]][1]):
-            reason = "unmapped"
-        elif a["item_id"] in originals and (
-                originals[a["item_id"]]["state"] != "available" or
-                originals[a["item_id"]]["skill"] != first["target_skill"] or
-                originals[a["item_id"]]["source"] != first["target_source"]):
-            reason = "original_not_verified"
+        reason = eligibility_reason(blueprint, skills, originals, first)
         if reason:
             excluded[reason] += 1
             continue
@@ -102,4 +107,5 @@ def reconcile(blueprint, inventory):
             "excluded": dict(sorted((k,v) for k,v in excluded.items() if v)),
             "history_complete": inventory["history_complete"],
             "qualified_evidence": report,
+            "qualified_skill_ids": sorted({a["skill"] for a in kept}),
             "note": "Qualified observed practice, not a predicted grade. Historical practice accuracy is separate."}

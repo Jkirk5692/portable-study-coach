@@ -1,5 +1,5 @@
 import unittest
-from study_session import INTAKE, next_questions, allocation, readiness_rows
+from study_session import INTAKE, next_questions, allocation, readiness_rows, block_plan
 
 
 class IntakeTests(unittest.TestCase):
@@ -56,6 +56,16 @@ class MultiCourseTests(unittest.TestCase):
     def test_priority_order_and_rounding(self):
         self.assertEqual(allocation(["a", "b", "c"], 11, priorities={"a": 3, "b": 2, "c": 1}),
                          {"a": 5, "b": 4, "c": 2})
+
+    def test_block_plan_preferences_and_remainder(self):
+        self.assertEqual(block_plan(23, 10)["blocks"], [10,10,3])
+        self.assertEqual(block_plan(8, 1)["blocks"], [1]*8)
+        self.assertEqual(block_plan(29, 30)["blocks"], [25,4])
+        self.assertTrue(block_plan(29, 30)["split_large_request"])
+        self.assertEqual(block_plan(10, rapid=True)["blocks"], [10])
+        self.assertEqual(block_plan(0, 5)["blocks"], [])
+        for value in (False, 0, -1, 1.5, "5"):
+            with self.assertRaises(ValueError): block_plan(10, value)
 
     def test_no_silent_drop_or_duplicate(self):
         for courses, total in (([], 10), (["a"] * 2, 10), (list("abcdef"), 10),
