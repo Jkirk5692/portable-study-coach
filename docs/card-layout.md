@@ -14,3 +14,7 @@ The snapshot is a design reference with fictional course names and data, not a d
 Acceptance: show two independent cards, rings not bars; exactly four single-answer options; correct source, difficulty and format; confidence disabled before choice, no precommit answer reveal; no duplicate grading; exact-set SATA; session score separate from cumulative and mastery; typed fallback when controls fail.
 
 This repository supplies a visual specification and a conversational prompt, not platform-specific interactive widget implementation. The offline code supplies a trusted-process reference, not a complete client/server product.
+
+## Layout approval
+
+The maintainer approved the interactive two-card demonstration on 2026-12-09. This version preserves its structure: circular readiness rings, distinct session score, four full-width options, green selection, three confidence controls, and feedback only after commitment. Update the content and metrics without changing the layout. The demonstration used fictional scores and local feedback; the recipient's actual ChatGPT client and any durable record writes remain unverified. A live study question must submit the committed selection and confidence into the chat for grading, rather than relying on a local demonstration.

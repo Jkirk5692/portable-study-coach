@@ -1,5 +1,7 @@
 # Portable Study Coach
 
+**Current version: 1.1.1 — maintainer-approved layout.**
+
 A reusable, source-first study workflow for any course. It combines instructor-aligned questions, blind confidence, first-attempt scoring, spaced retests and a consistent two-card study interface. No school-specific records or answer banks are included.
 
 ![Two-card dark-mode reference](docs/card-snapshot.svg)
@@ -15,7 +17,7 @@ This repository is instructions and reference code, not a ChatGPT integration or
 
 ## Optional offline reference tools
 
-Python 3.11+, standard library only. Clone or download **only the standalone distribution**, then in its directory:
+Python 3.11+, standard library only. Clone or download this standalone repository, then in its directory:
 
     python -m unittest -v
     python readiness.py examples/blueprint.json examples/evidence.json
@@ -29,6 +31,10 @@ Python 3.11+, standard library only. Clone or download **only the standalone dis
 - [CHANGELOG.md](CHANGELOG.md): release history; [MAINTAINING.md](MAINTAINING.md): update and privacy checklist.
 
 The Python reference is not a hosted UI, authentication service or durable database. A real app needs its own trusted store, identity, time and one-time attempt boundaries.
+
+## Updating
+
+Return to this repository for the latest START-HERE.md and CHANGELOG.md. Apply updated instructions to your existing private chat without resetting its question ledger. The shared repository never stores individual learners' records.
 
 ## Privacy and distribution
 
