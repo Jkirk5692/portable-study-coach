@@ -4,7 +4,8 @@ This is the same public repository for every update. No history is rewritten. Th
 
 | Version | Source |
 | --- | --- |
-| 1.7.0 | Current release; see CHANGELOG.md |
+| 1.8.0 | Current release; see CHANGELOG.md |
+| 1.7.0 | [Exam evidence quality gate](https://github.com/Jkirk5692/portable-study-coach/tree/d08619ae4acca7e97eebbc20712c388afb3d26d3) |
 | 1.6.1 | [Plain-language cards](https://github.com/Jkirk5692/portable-study-coach/tree/29bc77d544b715b93f2901af85627aa0e8a0f13b) |
 | 1.6.0 | [Rapid practice blocks](https://github.com/Jkirk5692/portable-study-coach/tree/409a78a9d70b028aa41f16e9ad12aa972ec33841) |
 | 1.5.1 | [Optional GitHub setup and bug reporting](https://github.com/Jkirk5692/portable-study-coach/tree/efb377261bbef63b966c9f5af37706b76cda27fb) |

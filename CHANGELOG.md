@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8.0 — 2026-12-09
+
+- Add learner-selected questions per card (1–25 reference limit, split larger requests); retain ten intake fields and preserve pending block order.
+- Freeze the approved rapid workflow and post-quiz review in a reconstructed fictional snapshot, with plain-language labels and confidence feedback.
+- Add same-gate untimed archive reconciliation, explicit unknown confidence, canonical duplicate rejection and confidence-aware focus ranking. Keep historical scores and existing scoring rules intact.
+- Audit banks for meaningful difficulty, exam scope, source/key quality and missing decisions; preserve versioned original items.
+
 ## 1.7.0 — 2026-12-09
 
 - Add exam-specific historical evidence reconciliation with outcome-independent quality and scope eligibility checks.
