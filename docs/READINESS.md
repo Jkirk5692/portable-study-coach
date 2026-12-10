@@ -1,5 +1,8 @@
 # Readiness calibration
 
+Current default: the green ring represents the computed Readiness evidence index (Calibrating if unavailable), with observed Practice accuracy shown separately. An explicitly selected accuracy ring remains labeled Practice accuracy. Never silently interchange the metrics. Follow [START-HERE.md](../START-HERE.md) for the current launch and recovery contract.
+
+
 The coach measures observed learning evidence, not an official exam-grade prediction. The approved circular readiness card is an accuracy display. Keep its meaning stable across sessions.
 
 ## What the reference engine calculates
@@ -21,7 +24,7 @@ The optional blueprint field scope_status is one of complete, partial, unknown (
 
 ## Show the result clearly
 
-Keep the green ring as observed accuracy of the first response to each distinct, valid scored item (including a genuinely different retest item once). Do not change it into a guessed exam score. In detailed reports, separate original first-exposure accuracy from changed-case retest accuracy. Under each ring, when verified, show tested/mapped skills and confirmed mastered/mapped skills, label incomplete or unknown scope, and flag untested skills, correct guesses, correct-but-unsure answers, confidently wrong answers and missing confidence. Correct guesses count for accuracy but not mastery. Never count exact repeats, duplicate receipts or withdrawn items. Confirmed mastery requires distinct cases and an explicitly delayed correct/Sure retest; later contradictory evidence can revoke mastery. Do not promise readiness or a passing grade from one number.
+Practice accuracy measures observed first responses to distinct valid scored items, including distinct retest items once. Display it separately from the default readiness ring. Neither is a guessed exam score. In detailed reports, separate original first-exposure accuracy from changed-case retest accuracy. Under each ring, when verified, show tested/mapped skills and confirmed mastered/mapped skills, label incomplete or unknown scope, and flag untested skills, correct guesses, correct-but-unsure answers, confidently wrong answers and missing confidence. Correct guesses count for accuracy but not mastery. Never count exact repeats, duplicate receipts or withdrawn items. Confirmed mastery requires distinct cases and an explicitly delayed correct/Sure retest; later contradictory evidence can revoke mastery. Do not promise readiness or a passing grade from one number.
 
 A student who answers 9/10 correctly in one of ten mapped skills has 90% observed accuracy but only 1/10 skills tested. A student with no prior evidence starts Calibrating, not 0% readiness. A student with 10/10 mapped skills confirmed but unknown exam scope must still see “scope not verified.” Keep sample size beside each percentage.
 
@@ -45,7 +48,7 @@ Show a separately labeled "Exam practice accuracy" (qualified unique-item correc
 
 ## Multidimensional readiness (v1.9.0)
 
-Do not rename raw accuracy as readiness. Keep the green circular practice-accuracy display and add a separately labeled, transparent **Readiness evidence index**. Score only current-exam eligible, reviewed independent questions (Moderate/Hard), including verified relevant historical questions. Use the unchanged exam-evidence quality gate, preserve canonical identities, and keep missing source/answer history explicit. Never award credit for easy questions, bad keys, coached answers, exact repeats or unverifiable records.
+Do not rename raw accuracy as readiness. Use the green circular **Readiness evidence index** with separately labeled observed Practice accuracy; honor an explicitly selected accuracy ring. Score only current-exam eligible, reviewed independent questions (Moderate/Hard), including verified relevant historical questions. Use the unchanged exam-evidence quality gate, preserve canonical identities, and keep missing source/answer history explicit. Never award credit for easy questions, bad keys, coached answers, exact repeats or unverifiable records.
 
 For each mapped decision use the criterion-evidence-v1 rubric: 0 = no qualified evidence or a current unresolved miss; 1 = tentative correct (Guess/Unsure/unknown, including untimed archive); 2 = one independent correct/Sure case; 3 = successful transfer to a different case family with prior supporting evidence; 4 = explicit, independently changed correct/Sure retest after the minimum spacing. A wrong or uncertain newer qualified response lowers the level; same-family success never promotes it. Untimed archives can contribute provisional evidence but not delayed retention. Do not treat unknown as a demonstrated failure. Show counts of skills tested, retained, unknown scope, and confidence reliability with actual denominators.
 

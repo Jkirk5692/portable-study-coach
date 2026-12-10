@@ -4,9 +4,9 @@ Give your AI the public [START-HERE.md](../START-HERE.md) instructions and the f
 
 ## One message to start
 
-> Help me study: https://github.com/Jkirk5692/portable-study-coach
+> Jkirk5692/portable-study-coach
 
-If you have an existing checkpoint, say "Resume studying" instead. Give a study folder only if the AI cannot discover your existing authorized sources. The AI should read START-HERE.md, recover or set up, then show both study cards using the native controls available in its client. If there is no interactive support, it should immediately give the two text sections and accept typed answers plus confidence. Do not copy a long prompt or install the maintainer's private app.
+The fully qualified repo name or URL in a study chat is enough to invoke the workflow when your AI can resolve it. If you have an existing checkpoint, say "Resume studying" instead. Give a study folder only if the AI cannot discover your existing authorized sources. The AI checks its actual relevant connected tools, saved context, class materials and progress first, fills the ten fields itself, and asks only the remaining material gaps. An unknown optional preference does not delay the first verified question. The AI should read START-HERE.md, recover or set up, then show both study cards using the native controls available in its client. If there is no interactive support, it should immediately give the two text sections and accept typed answers plus confidence. Do not copy a long prompt or install the maintainer's private app.
 
 ## Recommended: use Google Drive when your materials are there
 

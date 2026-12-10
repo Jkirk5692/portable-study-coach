@@ -1,8 +1,11 @@
 # Criterion readiness and personal calibration
 
+Current default: the green ring represents the computed Readiness evidence index (Calibrating if unavailable), with observed Practice accuracy shown separately. An explicitly selected accuracy ring remains labeled Practice accuracy. Never silently interchange the metrics. Follow [START-HERE.md](../START-HERE.md) for the current launch and recovery contract.
+
+
 ## Multidimensional readiness (v1.9.0)
 
-Do not rename raw accuracy as readiness. Keep the green circular practice-accuracy display and add a separately labeled, transparent **Readiness evidence index**. Score only current-exam eligible, reviewed independent questions (Moderate/Hard), including verified relevant historical questions. Use the unchanged exam-evidence quality gate, preserve canonical identities, and keep missing source/answer history explicit. Never award credit for easy questions, bad keys, coached answers, exact repeats or unverifiable records.
+Do not rename raw accuracy as readiness. Use the green circular **Readiness evidence index** with separately labeled observed Practice accuracy; honor an explicitly selected accuracy ring. Score only current-exam eligible, reviewed independent questions (Moderate/Hard), including verified relevant historical questions. Use the unchanged exam-evidence quality gate, preserve canonical identities, and keep missing source/answer history explicit. Never award credit for easy questions, bad keys, coached answers, exact repeats or unverifiable records.
 
 For each mapped decision use the criterion-evidence-v2 rubric: 0 = no qualified evidence, a current unresolved miss, or guess-only; 1 = tentative correct (Unsure/unknown, including untimed archive); 2 = one independent correct/Sure case; 3 = successful transfer to a different case family with prior supporting evidence; 4 = explicit, independently changed correct/Sure retest after the minimum spacing. A wrong or uncertain newer qualified response lowers the level; same-family success never promotes it. Untimed archives can contribute provisional evidence but not delayed retention. Do not treat unknown as a demonstrated failure. Show counts of skills tested, retained, unknown scope, and confidence reliability with actual denominators.
 

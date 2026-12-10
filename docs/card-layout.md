@@ -1,5 +1,8 @@
 # Approved two-card layout — current presentation contract
 
+Current default: the green ring represents the computed Readiness evidence index (Calibrating if unavailable), with observed Practice accuracy shown separately. An explicitly selected accuracy ring remains labeled Practice accuracy. Never silently interchange the metrics. Follow [START-HERE.md](../START-HERE.md) for the current launch and recovery contract.
+
+
 ![Dark-mode reconstructed snapshot](card-snapshot.svg)
 
 The snapshot is a design reference with fictional course names and data, not a device screenshot or a claim of new-client testing.
