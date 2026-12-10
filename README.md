@@ -24,7 +24,7 @@ No installation or GitHub account is needed for the study method. Your assistant
 
 After reading [START-HERE.md](START-HERE.md) and verifying the first source, render the two separate in-chat panels: readiness (Calibrating if unknown) and the actual question with selectable answers and Sure / Unsure / Guess. Do not send the learner a layout description or ask them to install the maintainer's private plugin. Native controls depend on the current client; if unavailable, continue with the two text sections and typed answer/confidence. See the [card contract](docs/card-layout.md).
 
-The first practice response must actually display the separate readiness and question cards. New learners with no practice results see Calibrating, not a missing readiness card. Native interactive controls are preferred; two visible text sections with typed answer + confidence are the fallback when the client cannot render real controls. [Card-first startup rule](START-HERE.md#required-first-study-response--render-both-cards).
+The first practice response must follow the [single authoritative card-first startup rule](START-HERE.md#required-first-study-response--render-both-cards).
 
 ## Faster study: rapid blocks
 
@@ -44,7 +44,7 @@ Study one question at a time for immediate feedback, or say **"Give me ten quest
 
 Automatically build a course profile for each active class from the learner's authorized evidence: program/level where relevant, instructor style, current assessment scope, question formats, verified sources, deadlines, preferences and past evidence. The AI makes and maintains these choices; the learner never edits a config file, builds a tracker or fills out a profile. Ordinary requests such as “make it harder,” “use simple words,” or “switch classes” update only the relevant settings after a context check. For nursing, use course-appropriate assessment cues, pathophysiology, clinical judgment, prioritization, interventions, safety, medications, patient education, delegation and dosage calculations only where the verified course scope calls for them. Do not assume that a school exam uses NCLEX or ATI formats; match the instructor's actual format. Verify units, dose/formula references, rounding rules and source-specific answer keys before scoring. Clearly separate practice from real patient-care advice and active graded assessments. Other subjects use the same method without nursing-specific assumptions.
 
-The AI checks its available context before asking the student for any customization decision. The green readiness rings show actual observed practice accuracy; coverage, retention and confidence are separate. [Readiness guide](docs/READINESS.md) explains exactly how evidence is calculated.
+The AI checks its available context before asking the student for any customization decision. The default green rings show the computed readiness evidence index (Calibrating when unknown); observed practice accuracy, coverage, retention and confidence remain separately labeled. Honor a learner's explicit accuracy-ring preference without conflating the metrics. [Readiness guide](docs/READINESS.md) explains exactly how evidence is calculated.
 
 ## Something isn't working? Your AI handles the report
 
@@ -112,7 +112,7 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 - Display "Difficulty: Basic" (recall/recognition), "Difficulty: Moderate" (apply knowledge to a situation), or "Difficulty: Hard" (integrate multiple cues or discriminate close alternatives). Keep the existing Foundation/Applied/Challenging classifications internally.
 - Use "Instructor's question" only for an actual verified original; otherwise use "Practice question" for an authored or adapted item. Retain exact source and slide/page/timestamp. Do not reveal the answer through a topic label.
 - Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
-- Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
+- Label the default green rings "Readiness evidence index" (Calibrating when unavailable), and show verified Practice accuracy with its own correct/scored count. An explicitly selected practice-accuracy ring must be labeled accordingly. Neither metric is a predicted exam score. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
 - The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
 
 ## Approved adaptive rapid study (v1.8.0)

@@ -1,4 +1,4 @@
-# Approved two-card layout — portable v1.3
+# Approved two-card layout — current presentation contract
 
 ![Dark-mode reconstructed snapshot](card-snapshot.svg)
 
@@ -29,7 +29,7 @@ The maintainer approved the interactive two-card demonstration on 2026-12-09. Th
 
 ## Readiness calibration
 
-Keep the green ring as observed accuracy of the first response to each distinct, valid scored item (including a genuinely different retest item once). Do not change it into a guessed exam score. In detailed reports, separate original first-exposure accuracy from changed-case retest accuracy. Under each ring, when verified, show tested/mapped skills and confirmed mastered/mapped skills, label incomplete or unknown scope, and flag untested skills, correct guesses, correct-but-unsure answers, confidently wrong answers and missing confidence. Correct guesses count for accuracy but not mastery. Never count exact repeats, duplicate receipts or withdrawn items. Confirmed mastery requires distinct cases and an explicitly delayed correct/Sure retest; later contradictory evidence can revoke mastery. Do not promise readiness or a passing grade from one number.
+Observed practice accuracy is the first response to each distinct, valid scored item (including a genuinely different retest item once). Show it separately from the default criterion-readiness ring; a learner may explicitly request a clearly labeled accuracy ring. Neither is a guessed exam score. In detailed reports, separate original first-exposure accuracy from changed-case retest accuracy. Under each ring, when verified, show tested/mapped skills and confirmed mastered/mapped skills, label incomplete or unknown scope, and flag untested skills, correct guesses, correct-but-unsure answers, confidently wrong answers and missing confidence. Correct guesses count for accuracy but not mastery. Never count exact repeats, duplicate receipts or withdrawn items. Confirmed mastery requires distinct cases and an explicitly delayed correct/Sure retest; later contradictory evidence can revoke mastery. Do not promise readiness or a passing grade from one number.
 
 ## Rapid-block variation (v1.6.0)
 
@@ -43,7 +43,7 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 - Display "Difficulty: Basic" (recall/recognition), "Difficulty: Moderate" (apply knowledge to a situation), or "Difficulty: Hard" (integrate multiple cues or discriminate close alternatives). Keep the existing Foundation/Applied/Challenging classifications internally.
 - Use "Instructor's question" only for an actual verified original; otherwise use "Practice question" for an authored or adapted item. Retain exact source and slide/page/timestamp. Do not reveal the answer through a topic label.
 - Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
-- Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
+- Label the default green rings "Readiness evidence index" (Calibrating when unavailable), and show verified Practice accuracy with its own correct/scored count. An explicitly selected practice-accuracy ring must be labeled accordingly. Neither metric is a predicted exam score. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
 - The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
 
 ## Approved rapid card and post-quiz feedback
@@ -52,7 +52,7 @@ Use [the fictional workflow snapshot](rapid-workflow-snapshot.svg). The progress
 
 ## Readiness beyond accuracy
 
-Keep the approved rings as actual historical Practice accuracy. Add a compact separate Readiness evidence row with policy, provisional status if necessary, qualified correct/scored, skills practiced and retained. Never substitute a qualified score based on a small reviewed subset for an established historical accuracy ring. No additional decorative labels.
+Use the current compact Readiness evidence index ring with separate historical Practice accuracy. If the learner explicitly requests a historical accuracy ring, preserve it with its verified correct/scored count and separate Readiness evidence status. Never relabel a small qualified subset as historical accuracy. No additional decorative labels.
 
 ## Compact cards — latest presentation contract
 
@@ -84,14 +84,5 @@ Live evidence reported by the maintainer from a separate study chat: the replace
 
 See [confidence recovery](CONFIDENCE-RECOVERY.md).
 
-## Required first practice response: two actual cards
 
-Once a usable source and active course are known, produce the first practice response now. Do not merely describe the interface, promise to create it later, return code for the learner to run, or replace it with a screenshot. When the client supports native interactive answers, use its available interactive components directly in the chat, not a private maintainer plugin. Render two distinct panels even for one course and even with zero past attempts.
-
-1. **Readiness card:** course name, circular readiness evidence ring (Calibrating if not verified), separately labeled practice accuracy and current block progress. Do not wait for historical scores to become available. A missing score is unknown, not 0%.
-2. **Question card:** actual source and locator, question number, reviewed difficulty, provenance, stem and four tappable options for ordinary single-choice questions. Use independent selections only for an authorized multiple-response format. A selected choice enables three real Sure / Unsure / Guess actions. Confidence commits exactly once, advances the question or submits the final receipt, and never reveals the key before the required commitment.
-
-Render the same layout for one question or a rapid block. No separate app, Python installation, GitHub account, maintainer dashboard, paid service, or special developer mode is required by the study method. Use only interaction capabilities the current client actually exposes. A Markdown table, static image, SVG-only drawing, or decorative buttons do not establish working controls. If interactive rendering is not available, explain that limitation once in one short sentence and immediately present the two clearly separated text sections with typed answer plus confidence. Do not repeatedly retry a failed card or restart a pending block. Keep its exact item and option order.
-
-If a student says their cards did not appear, first recover their current item and committed prefix. Re-render both panels once using the client's supported native controls; if unavailable, continue the same item in text. Include a usable copy/resume receipt. Do not require the student to find a plugin or reproduce the maintainer's private setup. Code tests and a success on the maintainer's account are not evidence that another student's client supports cards. Record a sanitized manual acceptance outcome per client; never publish real student content.
-
+The authoritative [card-first startup rule](../START-HERE.md#required-first-study-response--render-both-cards) governs missing-card recovery and unsupported clients. This is a visual and interaction contract, not an installed widget or guarantee that a host can render one.
