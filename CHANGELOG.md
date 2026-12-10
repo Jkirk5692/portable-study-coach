@@ -5,6 +5,7 @@
 - The README starts the coach from one repo link and the learner's own files. Add a canonical build manifest and explicit fallbacks for link, card and save limitations.
 - Label historical feature versions separately from the current build. Keep the readiness evidence index and observed practice accuracy distinct across entry docs.
 - No scoring or application code changes, no data migration and no new UI or hosted service.
+- Verified one fresh signed-out ChatGPT trial with the direct README link and a fictional handout: the correct build marker appeared, the readiness and four-choice sections rendered, and one confidence submission was graded. A bare repository-home request started practice but missed readiness in the comparison, so the direct README is the recommended one link. This is a single-client result, not a guarantee across assistants.
 
 ## 1.9.2 — 2026-12-09
 

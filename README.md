@@ -6,7 +6,7 @@ A free-to-access, no-code study coach designed for nursing students and adaptabl
 
 ## One-link setup
 
-Send this in your own chat or private Project: **Use https://github.com/Jkirk5692/portable-study-coach as my study coach.**
+Send this in your own chat or private Project: **Start my study coach from https://github.com/Jkirk5692/portable-study-coach/blob/main/README.md. Verify the current build using its linked manifest, then show readiness and the first sourced four-choice question with confidence.**
 
 Attach your authorized class files or connect your own Google Drive folder if supported. No second setup prompt, GitHub login or installation is required to read this public repo. Never put course files or results here.
 

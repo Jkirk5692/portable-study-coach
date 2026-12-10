@@ -4,7 +4,7 @@
 
 ## One message to start
 
-> Use https://github.com/Jkirk5692/portable-study-coach as my study coach.
+> Start my study coach from https://github.com/Jkirk5692/portable-study-coach/blob/main/README.md. Verify the current build using its linked manifest, then show readiness and the first sourced four-choice question with confidence.
 
 Add your own course files or authorized Drive folder privately. The [one-link entry point](../README.md#one-link-setup) carries the setup.
 
