@@ -107,3 +107,6 @@ The authoritative [card-first startup rule](../START-HERE.md#required-first-stud
 ## Exam sprint override
 
 Respect the learner's requested rapid mode, course alternation and strict novelty per [EXAM-SPRINT.md](EXAM-SPRINT.md); no repeat after correct/Sure when requested. Audit source wording and distractors before release. Preserve the native blind-confidence and receipt workflow, and do not import bank-author progress.
+
+
+Optional quality annotations when requested: [four-button row and receipt contract](QUESTION-QUALITY-FLAGS.md). Flags never change answers, confidence or advancement.

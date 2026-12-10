@@ -2,7 +2,7 @@
 
 
 **Exam sprint preference overrides the tutor default.** See [EXAM-SPRINT.md](docs/EXAM-SPRINT.md) for alternating rapid blocks, strict correct/Sure retirement, source-faithful wording and distractor audits. Do not import another learner's results.
-**Candidate onboarding marker:** `PSC-1.9.2-EXAM-SPRINT-R7-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
+**Candidate onboarding marker:** `PSC-1.9.2-EXAM-SPRINT-R8-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
 
 A portable, source-first study workflow for nursing and other courses. No installation or GitHub account is required to use the conversational method.
 
@@ -86,3 +86,6 @@ python readiness.py examples/blueprint.json examples/evidence.json
 ```
 
 The reference code does not discover accounts, create questions, persist learner data or install a native widget. Offline tests and visual references are not proof of live guest, mobile or signed-in card behavior.
+
+
+Optional quality annotations when requested: [four-button row and receipt contract](docs/QUESTION-QUALITY-FLAGS.md). Flags never change answers, confidence or advancement.

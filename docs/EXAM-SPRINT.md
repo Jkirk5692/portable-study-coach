@@ -7,3 +7,6 @@ Strict no-repeat when requested: retire correct/Sure decisions; only actual inco
 Quality gate before delivery: use authorized instructor review wording, highlighted notes, explicit verbal hints and verified exam weights. Highlighting is a selection aid, not a prediction model. Check each stem, key, format, terminology, cutoff, relevant source locator and plausible parallel distractors; avoid length cues and giveaway options. Label genuine recall Basic. Hold ambiguous or conflicting material. Preserve original answered records; revised questions get a new identity. No claim of actual final questions or full clinical validation from structural checks alone.
 
 Separate cumulative verified practice accuracy, block scores and qualified readiness evidence. Keep the chosen correctly labeled green circular metric and show Calibrating if evidence is absent. No invented grades or mastery. Use the learner's authorized class pack; a public repo link does not grant Drive access. No extra software, downloads, mandatory plugins or private records. If source retrieval fails, ask only for a usable authorized source or use supplied source text. Do not promise identical native rendering across clients.
+
+
+Optional quality annotations when requested: [four-button row and receipt contract](QUESTION-QUALITY-FLAGS.md). Flags never change answers, confidence or advancement.

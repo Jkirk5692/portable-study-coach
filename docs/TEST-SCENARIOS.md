@@ -148,3 +148,8 @@ Run the fictional acceptance in [TUTOR-FEEDBACK.md](TUTOR-FEEDBACK.md). Verify i
 ## Exam sprint override
 
 Respect the learner's requested rapid mode, course alternation and strict novelty per [EXAM-SPRINT.md](EXAM-SPRINT.md); no repeat after correct/Sure when requested. Audit source wording and distractors before release. Preserve the native blind-confidence and receipt workflow, and do not import bank-author progress.
+
+
+## Optional quality flags regression
+
+Use a fictional two-item block. Toggle concerns on/off before selection, toggle Great and verify exclusivity, select an answer and change flags without triggering grading or advance. Confidence commits exact item, choice, confidence and optional flags once. Verify final receipt includes last item's flags, stale taps rejected, partial copy/resume retains committed flags, zero flags allowed, and flags do not change scores. Check row on narrow phone and desktop. No acceptance until observed.

@@ -2,6 +2,8 @@
 
 ## Unreleased — concise repo-name launch
 
+- R8: optional four-toggle question quality row below confidence, isolated annotation receipt and post-block audit; no change to scoring or rapid advancement. Live client verification pending.
+
 - R7: exam sprint mode, alternating blocks, strict confidence-based novelty, source wording and distractor quality gate. Preserve learner-specific evidence and rapid end feedback; docs-only candidate, no new live certification.
 
 - R6: default to immediate source-based tutor feedback per committed question, preserve learner-selected 1–25 logical block size, add deeper post-block missed/uncertain decision remediation with supported educational visuals. Explicit closed-book rapid exam mode retains delayed grading. Keep keys out of client, protect receipts/order, and add separate live acceptance requirements. Documentation candidate only; reference engine and release pins unchanged.

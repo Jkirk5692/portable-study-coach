@@ -1,7 +1,7 @@
 {
   "schema": "portable-study-coach.current/v1",
   "build": "1.9.2",
-  "onboarding_marker": "PSC-1.9.2-EXAM-SPRINT-R7-CANDIDATE",
+  "onboarding_marker": "PSC-1.9.2-EXAM-SPRINT-R8-CANDIDATE",
   "release_status": "candidate-not-live-certified",
   "default_branch": "main",
   "entry": "README.md",
@@ -13,5 +13,6 @@
   "visual_reference": "docs/card-style-reference.svg",
   "acceptance": "examples/native-chat-acceptance.md",
   "tutor_feedback": "docs/TUTOR-FEEDBACK.md",
-  "exam_sprint": "docs/EXAM-SPRINT.md"
+  "exam_sprint": "docs/EXAM-SPRINT.md",
+  "quality_flags": "docs/QUESTION-QUALITY-FLAGS.md"
 }
