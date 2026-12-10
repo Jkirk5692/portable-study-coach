@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Candidate onboarding marker:** `PSC-1.9.2-REPO-NAME-R2-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
+**Candidate onboarding marker:** `PSC-1.9.2-REPO-NAME-R3-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
 
 A portable, source-first study workflow for nursing and other courses. No installation or GitHub account is required to use the conversational method.
 
@@ -23,7 +23,13 @@ Once a usable source and eligible question are available, the first practice res
 
 Use actual native interactive controls when supported. If unavailable or broken, present the same two sections in text and accept a typed choice plus confidence. Do not require a private plugin, code execution or extra account. A repo reference cannot install a widget, grant source access or guarantee client capabilities.
 
-If you cannot open the repository, ask for the single START-HERE.md file. If course sources are unavailable, request only the specific missing material or permission to use general sources. Preserve the student's original item order and responses; do not fabricate a score or save.
+If the repository-page viewer cannot read this project, use the raw-file route below. If no supported reader succeeds, ask for the single QUICK-START.md file. If course sources are unavailable, request only the specific missing material or permission to use general sources. Preserve the student's original item order and responses; do not fabricate a score or save.
+
+## Retrieval and confidence-safe fallback
+
+If GitHub's repository-page viewer fails, try the actual public manifest and guide as plain text using your available authorized public-link reader or repository connector. For the default branch: [raw manifest](https://raw.githubusercontent.com/Jkirk5692/portable-study-coach/main/CURRENT.json), [raw guide](https://raw.githubusercontent.com/Jkirk5692/portable-study-coach/main/START-HERE.md), [raw quick start](https://raw.githubusercontent.com/Jkirk5692/portable-study-coach/main/QUICK-START.md). For a pinned branch or commit, substitute that exact ref in the raw path; never silently switch to main. A successful browser/connector read must return actual content and matching marker; a search snippet, inaccessible URL, or the learner stating a version is not verification. If both supported routes fail, use the visible instructions and available course sources or request only QUICK-START.md. Do not retry inaccessible sources indefinitely or claim the full repo was loaded. The public fallback does not authorize access to a private file.
+
+**Critical interaction gate:** Some built-in quiz panels reveal correctness/rationale on the first answer tap, or support only Next/Submit without a separate confidence choice. Do not use those panels for blind-confidence study. Native interactivity is eligible only if the actual available control supports answer selection without grading, then Sure / Unsure / Guess together with the selected IDs, and exactly-once delivery. If that is not known or available, use the two text panels from the outset, not a guessed widget or an auto-graded substitute. A premature reveal voids that item's independent evidence; retain its exposure, do not infer confidence, and preserve the next unexposed item. If the exposed item cannot be validly scored, mark it withdrawn; replace later only with a genuinely independent case. New learner/no attempts means Calibrating or unknown, not Beginner, not 0%, and not zero historical progress unless independently verified.
 
 ![Fictional approved layout reference, not live UI](docs/compact-card-snapshot.svg)
 

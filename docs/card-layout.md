@@ -1,5 +1,7 @@
 # Approved two-card layout — current presentation contract
 
+**Critical interaction gate:** Some built-in quiz panels reveal correctness/rationale on the first answer tap, or support only Next/Submit without a separate confidence choice. Do not use those panels for blind-confidence study. Native interactivity is eligible only if the actual available control supports answer selection without grading, then Sure / Unsure / Guess together with the selected IDs, and exactly-once delivery. If that is not known or available, use the two text panels from the outset, not a guessed widget or an auto-graded substitute. A premature reveal voids that item's independent evidence; retain its exposure, do not infer confidence, and preserve the next unexposed item. If the exposed item cannot be validly scored, mark it withdrawn; replace later only with a genuinely independent case. New learner/no attempts means Calibrating or unknown, not Beginner, not 0%, and not zero historical progress unless independently verified.
+
 Current default: the green ring represents the computed Readiness evidence index (Calibrating if unavailable), with observed Practice accuracy shown separately. An explicitly selected accuracy ring remains labeled Practice accuracy. Never silently interchange the metrics. Follow [START-HERE.md](../START-HERE.md) for the current launch and recovery contract.
 
 

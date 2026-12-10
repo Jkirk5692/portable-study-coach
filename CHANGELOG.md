@@ -2,6 +2,8 @@
 
 ## Unreleased — concise repo-name launch
 
+- Address observed logged-out quiz incompatibility: same-ref raw text retrieval fallback, compact QUICK-START, capability gate against auto-grading quizzes and unsupported learner levels, and single-defensible-option checks. Guest test confirmed ordinary selection/advancement but failed blind confidence and repo access; raw retry and recovery unverified. Native external-client acceptance remains open.
+
 - Consolidate README, AGENTS and START-HERE into a single canonical, self-contained startup workflow. Resolve the exact repo name/ref, discover relevant authorized context and connected sources, fill ten fields internally, ask only unresolved material questions and start both panels immediately when a verified item is available.
 - Consolidate context crosswalk and clarify default readiness ring versus optional labeled practice-accuracy preference in linked docs. Preserve scoring, fixed bank, blind confidence, 1–25-item rapid receipts and recovery contracts. No new client renderer or connector grant implied.
 - Retain the default branch's build-manifest idea in the candidate with a distinct onboarding marker and same-ref verification. Do not confuse a cached summary, unverified link or pinned candidate with the stable release.
