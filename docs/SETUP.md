@@ -1,17 +1,17 @@
 # Getting started — Nursing Study Coach
 
-Give your AI the public [START-HERE.md](../START-HERE.md) instructions and the folder containing your authorized school materials. The AI does the organizing, not you.
+> **Current build: 1.9.2 · Onboarding marker: `PSC-1.9.2-LINK-01`.** See [the current build manifest](../CURRENT.json) and [Start Here](../START-HERE.md). Historical labels below are not build numbers.
 
 ## One message to start
 
-> Set up my Nursing Study Coach using the latest START-HERE.md in https://github.com/Jkirk5692/portable-study-coach and my study folder. Find what you can in my available files, previous chats and progress before asking me anything. Match my teacher and start one question at a time. Help me connect only what you need. Use class materials only unless I approve other sources.
+> Use https://github.com/Jkirk5692/portable-study-coach as my study coach.
 
-Include your own study folder link. Do not put private course links or records in GitHub.
+Add your own course files or authorized Drive folder privately. The [one-link entry point](../README.md#one-link-setup) carries the setup.
 
 ## Recommended: use Google Drive when your materials are there
 
 1. In ChatGPT, open a private Project. Choose Add sources → Google Drive, if available. Connect the Google account that already has permission to read your study folder, then add the folder link.
-2. Give the AI the public repository link and the message above. If it cannot read the repository, open START-HERE.md and copy its text or download and attach the file.
+2. Send the one-line request above. If the AI cannot read the repository, attaching START-HERE.md privately is optional; do not block studying when the course materials are available.
 3. The AI checks whether it can actually read the relevant review guide, deck and key before it begins. It handles the course profile, question formats, bank, difficulty, scheduling, scoring and progress. It should ask you only for essential gaps.
 
 Availability depends on your AI, account, plan, workspace rules and source permissions. A folder link alone does not establish access or continuous synchronization. Do not broaden sharing or give the AI your password or verification code.

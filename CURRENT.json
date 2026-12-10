@@ -1,0 +1,11 @@
+{
+  "schema": "portable-study-coach.current/v1",
+  "build": "1.9.2",
+  "onboarding_marker": "PSC-1.9.2-LINK-01",
+  "default_branch": "main",
+  "entry": "README.md",
+  "guide": "START-HERE.md",
+  "history": "VERSIONS.md",
+  "notes": "CHANGELOG.md",
+  "reference_engine_unchanged": true
+}

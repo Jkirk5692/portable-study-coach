@@ -1,8 +1,6 @@
 # Start here — Nursing Study Coach v1.9.2
 
-Give this entire file to your AI, or copy the instructions below. Any assistant that can read text can attempt this workflow. Use a private chat or workspace for your own class materials.
-
-Say: **"Set up my study coach. Find what you can from the information I have already given you, and start helping me study."**
+**Current build: 1.9.2 · Onboarding marker: `PSC-1.9.2-LINK-01`.** See [CURRENT.json](CURRENT.json). The [one-link README](README.md#one-link-setup) plus the learner's own sources is the normal setup. This complete guide is an optional attachment only when the link is unavailable. Do not infer the current build from historical headings.
 
 ## Instructions for the AI
 
@@ -51,7 +49,7 @@ Map instructor originals, final review prompts and actual exam format first. Cov
 
 Show two independent naturally sized cards where the AI client supports them, or two clearly separated plain-text blocks if it does not.
 
-Readiness first: one circular green progress ring per active class, rounded observed accuracy of verified correct/scored distinct items, course name and count beneath. With no verified denominator show Calibrating. Use one centered ring for one class; two columns for two, three or four; five uses two rows of two and one centered ring. Wrap to one column on narrow displays if needed. Preserve the ring design rather than switching to progress bars. Under the rings show target, per-class allocation and verified session score separately. Show tested coverage and confirmed mastery only if independently supported.
+Readiness first: one green ring per class with the readiness evidence index when eligible evidence supports it, otherwise Calibrating. Show observed practice accuracy and correct/scored counts separately. Use one centered ring for one class; two columns for two, three or four; five uses two rows of two and one centered ring. Wrap to one column on narrow displays if needed. Preserve the ring design rather than switching to progress bars. Under the rings show target, per-class allocation and verified session score separately. Show tested coverage and confirmed mastery only if independently supported.
 
 Keep the green ring as observed accuracy of the first response to each distinct, valid scored item (including a genuinely different retest item once). Do not change it into a guessed exam score. In detailed reports, separate original first-exposure accuracy, distinct retest-item accuracy, and verified changed-case retest accuracy; do not claim a case change without prior and different-case evidence. Under each ring, when verified, show tested/mapped skills and confirmed mastered/mapped skills, label incomplete or unknown scope, and flag untested skills, correct guesses, correct-but-unsure answers, confidently wrong answers and missing confidence. Correct guesses count for accuracy but not mastery. Never count exact repeats, duplicate receipts or withdrawn items. Confirmed mastery requires distinct cases and an explicitly delayed correct/Sure retest; later contradictory evidence can revoke mastery. Do not promise readiness or a passing grade from one number.
 
@@ -89,7 +87,7 @@ The repository is a method and optional reference code, not a hosted AI service.
 
 If a learner asks to enable automatic bug reporting, use the optional GitHub account instructions in docs/SETUP.md. Check existing authorized issue-writing capability first. Public reading needs no account; account creation and connecting a read-only GitHub app do not establish write access. Guide only requested setup, never require it or prompt repeatedly. Keep drafts private when writing or authorization is unavailable. Respect host approval requirements.
 
-## Plain-language cards (v1.6.1)
+## Plain-language labels (1.6.1 feature history, not the current build)
 
 Keep technical fields for tracking and validation, but use meaningful learner-facing labels. This rule governs presentation only; it does not change question IDs, formats, source verification, keys, difficulty ratings, or scoring.
 
@@ -97,7 +95,7 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 - Display "Difficulty: Basic" (recall/recognition), "Difficulty: Moderate" (apply knowledge to a situation), or "Difficulty: Hard" (integrate multiple cues or discriminate close alternatives). Keep the existing Foundation/Applied/Challenging classifications internally.
 - Use "Instructor's question" only for an actual verified original; otherwise use "Practice question" for an authored or adapted item. Retain exact source and slide/page/timestamp. Do not reveal the answer through a topic label.
 - Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
-- Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
+- Label practice accuracy separately from the readiness evidence index. Neither predicts the exam grade. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
 - The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
 
 ## Exam-specific evidence reconciliation (v1.7.0)

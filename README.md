@@ -1,22 +1,32 @@
 # Nursing Study Coach
 
-**Version 1.9.2 — nursing-first AI study coach, 1–5 active classes**
+**Current build: 1.9.2 · Onboarding marker: `PSC-1.9.2-LINK-01`.** [Build manifest](CURRENT.json) · [Full guide](START-HERE.md).
 
 A free-to-access, no-code study coach designed for nursing students and adaptable to other subjects. Use any AI assistant that can read instructions. No specific AI subscription, school, coding tool, or account connection is required by this method. Your assistant's actual features and limits still apply.
 
-![Approved two-card design, fictional example](docs/card-snapshot.svg)
+## One-link setup
+
+Send this in your own chat or private Project: **Use https://github.com/Jkirk5692/portable-study-coach as my study coach.**
+
+Attach your authorized class files or connect your own Google Drive folder if supported. No second setup prompt, GitHub login or installation is required to read this public repo. Never put course files or results here.
+
+### Instructions for the learner's AI
+
+1. When asked to use this repo, start the coach rather than just summarizing it. Inspect the user's attached or authorized course material. If none is readable, ask for the one file or folder needed to begin.
+2. Read [CURRENT.json](CURRENT.json) on `main` to verify the build and this README for the entry rules. [START-HERE.md](START-HERE.md) is the detailed guide, not another instruction the learner must paste. Old feature headings, snapshots and search snippets are not evidence of the current build. A different onboarding marker means do not mix the documents. Only say the build is verified if you read the current bytes. If you can't open the repo, say “Repo version unverified” and keep helping from any visible source; don't claim a successful load.
+3. Show readiness first. With no eligible evidence, show **Calibrating**. The ring means the readiness evidence index only when the inputs support it. Show practice accuracy separately, not a predicted grade. Do not invent a save or a durable tracker.
+4. Show one source-backed question with a source locator, difficulty and four options for standard multiple choice. Keep any pending question. A selection alone never grades: wait for **Sure / Unsure / Guess**, then grade the committed first answer once. Use supported real controls or keep the same question and accept `B Sure` in plain text.
+5. Keep the learner's course material, answers, scores and access links private. Use their class sources unless they approve others. The public repo supplies instructions and optional reference code, not a hosted card app or automatic access to any account.
+
+If only the README is available, follow these rules; do not claim to have read the detailed guide. Copying the guide is only a fallback for a client that can't open the repo. The [raw build manifest](https://raw.githubusercontent.com/Jkirk5692/portable-study-coach/main/CURRENT.json) is also available.
+
+![Two-card design reference — fictional example](docs/card-snapshot.svg)
 
 ## Current support note (v1.9.2)
 
 If confidence buttons stop responding, ask your AI to resume the same block using the latest [START-HERE.md](START-HERE.md) and [confidence-control recovery](docs/CONFIDENCE-RECOVERY.md). Copy any completed responses first. Do not reset your progress. The update applies to newly rendered cards, not existing ones.
 
-## Start in under a minute
-
-1. Open your preferred AI in a private chat or Project. If your course files live in Google Drive, use your AI's supported Drive connection and add the folder.
-2. Give your AI the public repository link or [START-HERE.md](START-HERE.md). Copy or attach that single file if links are unavailable.
-3. Say: **"Set up my Nursing Study Coach. Use my study folder and find what you can before asking me anything. Start helping me study."**
-
-The AI handles setup and organization. **GitHub is optional; Google Drive is recommended when it contains your school materials.** See the [simple setup guide](docs/SETUP.md) for connection and file-upload fallback.
+See the [simple setup guide](docs/SETUP.md) for attaching files and supported Drive connections.
 
 ## Faster study: rapid blocks
 
@@ -36,7 +46,7 @@ Study one question at a time for immediate feedback, or say **"Give me ten quest
 
 Automatically build a course profile for each active class from the learner's authorized evidence: program/level where relevant, instructor style, current assessment scope, question formats, verified sources, deadlines, preferences and past evidence. The AI makes and maintains these choices; the learner never edits a config file, builds a tracker or fills out a profile. Ordinary requests such as “make it harder,” “use simple words,” or “switch classes” update only the relevant settings after a context check. For nursing, use course-appropriate assessment cues, pathophysiology, clinical judgment, prioritization, interventions, safety, medications, patient education, delegation and dosage calculations only where the verified course scope calls for them. Do not assume that a school exam uses NCLEX or ATI formats; match the instructor's actual format. Verify units, dose/formula references, rounding rules and source-specific answer keys before scoring. Clearly separate practice from real patient-care advice and active graded assessments. Other subjects use the same method without nursing-specific assumptions.
 
-The AI checks its available context before asking the student for any customization decision. The green readiness rings show actual observed practice accuracy; coverage, retention and confidence are separate. [Readiness guide](docs/READINESS.md) explains exactly how evidence is calculated.
+The AI checks its available context before asking the student for any customization decision. The green ring shows a supported readiness evidence index or Calibrating. Observed practice accuracy is separate from readiness, coverage, retention and confidence. [Readiness guide](docs/READINESS.md) explains exactly how evidence is calculated.
 
 ## Something isn't working? Your AI handles the report
 
@@ -96,7 +106,7 @@ Keep learner files, course materials, grades, names, identifiers, question keys,
 
 Return to this same repository to get newer instructions. Ask your AI to apply them to your existing checkpoint, preserving stable question IDs, first attempts and score history. Older source versions remain in Git history. The design is portable, but different AIs and devices may not render interactive cards or persist progress; the text workflow works without those features. No external AI client is guaranteed or certified.
 
-## Plain-language cards (v1.6.1)
+## Plain-language labels (1.6.1 feature history, not the current build)
 
 Keep technical fields for tracking and validation, but use meaningful learner-facing labels. This rule governs presentation only; it does not change question IDs, formats, source verification, keys, difficulty ratings, or scoring.
 
@@ -104,7 +114,7 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 - Display "Difficulty: Basic" (recall/recognition), "Difficulty: Moderate" (apply knowledge to a situation), or "Difficulty: Hard" (integrate multiple cues or discriminate close alternatives). Keep the existing Foundation/Applied/Challenging classifications internally.
 - Use "Instructor's question" only for an actual verified original; otherwise use "Practice question" for an authored or adapted item. Retain exact source and slide/page/timestamp. Do not reveal the answer through a topic label.
 - Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
-- Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
+- Label practice accuracy separately from the readiness evidence index. Neither predicts the exam grade. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
 - The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
 
 ## Approved adaptive rapid study (v1.8.0)
@@ -130,7 +140,7 @@ After a valid answer selection, all three confidence controls must use a clearly
 
 ## Confidence-control reliability hotfix (v1.9.1)
 
-This is the current presentation rule. A learner reported confidence taps stopped working in a separate chat after the compact card change. The exact host failure is not yet established. Restore the proven interaction path before optimizing visuals. Never block studying to diagnose UI.
+This earlier hotfix remains in effect alongside the 1.9.2 validated interaction below. A learner reported confidence taps stopped working in a separate chat after the compact card change. The exact host failure is not yet established. Restore the proven interaction path before optimizing visuals. Never block studying to diagnose UI.
 
 - Keep a single current-question selection array and an ordered committed response array. Use a synchronous per-index guard for double taps. Selection alone never sends or grades anything. Render the three confidence controls with a supported pressable or button action, not decorative SVG, an inert green box, an unsupported color token, an overlay, nested clickable controls, or a disabled ancestor.
 - Use the normal working button interaction first; primary/green styling is optional if the host cannot reliably support it. A supported full-width pressable with explicit green background, dark high-contrast label, and disabled only when selection is empty is an alternative. Never trade functionality for color. Do not use a stale captured index or asynchronous state update to build the final receipt.

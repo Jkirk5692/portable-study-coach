@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.2 · one-link onboarding update
+
+- The README starts the coach from one repo link and the learner's own files. Add a canonical build manifest and explicit fallbacks for link, card and save limitations.
+- Label historical feature versions separately from the current build. Keep the readiness evidence index and observed practice accuracy distinct across entry docs.
+- No scoring or application code changes, no data migration and no new UI or hosted service.
+
 ## 1.9.2 — 2026-12-09
 
 - Incorporate reported live replacement-card success (two local advances, selected third answer, no premature reveal); precise original cause remains unconfirmed.

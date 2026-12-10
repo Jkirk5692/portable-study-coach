@@ -1,11 +1,13 @@
-# Approved two-card layout — portable v1.3
+# Approved two-card layout
+
+> **Current build: 1.9.2 · Onboarding marker: `PSC-1.9.2-LINK-01`.** See [the current build manifest](../CURRENT.json) and [Start Here](../START-HERE.md). Historical labels below are not build numbers.
 
 ![Dark-mode reconstructed snapshot](card-snapshot.svg)
 
 The snapshot is a design reference with fictional course names and data, not a device screenshot or a claim of new-client testing.
 
 - Two independent, naturally sized cards: readiness first, question second. Support 1–5 active classes without changing the approved design.
-- Readiness: one centered ring for one class; two equal-width columns for two classes; two plus one centered for three; two by two for four; two by two plus one centered for five. On narrow displays wrap to one column without changing ring styling. Long course names wrap. Green (#22c55e) circular ring on neutral track, 100-unit reference box, radius 41, stroke 8, rounded cap; centered bold ~23-unit percentage. Bold course name and smaller correct/scored caption below. Divider and separately labeled session target/count and score. Do not swap rings for bars mid-session. Show Calibrating when no scored data. Only show mastery/coverage with verified evidence.
+- Readiness: one centered ring for one class; two equal-width columns for two classes; two plus one centered for three; two by two for four; two by two plus one centered for five. On narrow displays wrap to one column without changing ring styling. Long course names wrap. Green (#22c55e) circular ring on neutral track, 100-unit reference box, radius 41, stroke 8, rounded cap; centered ~23-unit readiness evidence index when supported. Course name and separately labeled practice accuracy/correct-scored count below. Divider and separately labeled session target/count and score. Do not swap rings for bars mid-session. Show Calibrating when no scored data. Only show mastery/coverage with verified evidence.
 - Question: course/deck, difficulty and original/adapted format, exact source location and stable ID above prominent ~17 px stem. Four full-width rounded MCQ rows with bold A–D, ~15 px wrapped choice, neutral circle right, at least 46 px target height. Multiple-response only where course permits.
 - Selection: neutral rows until choice; selected state uses subtle translucent green fill, 2 px green outline and checked circle. Selection alone gives no feedback. Honor dark/light theme and contrast; no clipped text or nested scrolling.
 - Divider, instruction, three equally sized Sure / Unsure / Guess controls. Disable until valid selection. On confidence, lock and submit the selected IDs and confidence once. Keep key and rationale off the learner-facing card. If client cannot submit, typed answer plus confidence is equivalent.
@@ -31,7 +33,7 @@ Keep the green ring as observed accuracy of the first response to each distinct,
 
 Keep the approved two-card design. The question card gains a small question-number indicator and a local index into the preverified block. On each valid confidence tap, freeze that answer, reset selection and advance without a chat request. Only the final confidence tap sends the complete ordered receipt. Do not preload keys or explanations. Readiness rings remain verified pre-block figures until the server validates and records the responses. If the block fails to send, show the receipt for recovery; do not automatically resend or replay saved attempts. The student may opt to return to the original one-at-a-time drill. See [rapid mode](RAPID-BLOCKS.md).
 
-## Plain-language cards (v1.6.1)
+## Plain-language labels (1.6.1 feature history, not the current build)
 
 Keep technical fields for tracking and validation, but use meaningful learner-facing labels. This rule governs presentation only; it does not change question IDs, formats, source verification, keys, difficulty ratings, or scoring.
 
@@ -39,7 +41,7 @@ Keep technical fields for tracking and validation, but use meaningful learner-fa
 - Display "Difficulty: Basic" (recall/recognition), "Difficulty: Moderate" (apply knowledge to a situation), or "Difficulty: Hard" (integrate multiple cues or discriminate close alternatives). Keep the existing Foundation/Applied/Challenging classifications internally.
 - Use "Instructor's question" only for an actual verified original; otherwise use "Practice question" for an authored or adapted item. Retain exact source and slide/page/timestamp. Do not reveal the answer through a topic label.
 - Keep stable IDs in the receipt/manifest or copyable diagnostics rather than cluttering the question header. Preserve confidence controls and one-at-a-time display within rapid blocks.
-- Label the green rings "Practice accuracy", not a predicted exam score. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
+- Label practice accuracy separately from the readiness evidence index. Neither predicts the exam grade. Show the verified correct/scored count. Label breadth "Skills practiced" and delayed confirmed mastery "Skills mastered" only with verified denominators; otherwise state "Coverage not verified" or "Mastery not verified" once, unobtrusively. Do not manufacture a composite readiness percentage.
 - The block progress count is answered, not graded or saved. Update accuracy and evidence only after real receipt reconciliation and readback; preserve any active block when changing presentation. A label-only upgrade does not itself change a score.
 
 ## Approved rapid card and post-quiz feedback

@@ -1,12 +1,14 @@
 # Readiness calibration
 
-The coach measures observed learning evidence, not an official exam-grade prediction. The approved circular readiness card is an accuracy display. Keep its meaning stable across sessions.
+> **Current build: 1.9.2 · Onboarding marker: `PSC-1.9.2-LINK-01`.** See [the current build manifest](../CURRENT.json) and [Start Here](../START-HERE.md). Historical labels below are not build numbers.
+
+The coach measures observed learning evidence, not an official exam-grade prediction. The current readiness ring displays the readiness evidence index when supported, or Calibrating when evidence is not eligible. Raw practice accuracy is a separate measure.
 
 ## What the reference engine calculates
 
 | Metric | Calculation |
 | --- | --- |
-| Distinct-item accuracy (ring) | Correct / valid first response to each distinct item, including novel retest items once. Exact repeats, duplicates and withdrawn items are excluded. No denominator = Calibrating. |
+| Distinct-item practice accuracy | Correct / valid first response to each distinct item, including novel retest items once. Exact repeats, duplicates and withdrawn items are excluded. No denominator = Calibrating. |
 | First-exposure accuracy | Correct / unique scored items marked first exposure; unchanged by later retests. This preserves the existing practice_first_attempts field. |
 | Distinct retest-item accuracy | Correct / distinct scored retest items. Same-item repeats cannot add evidence. |
 | Changed-case retest accuracy | Retests with a verified prior response on the same skill and a new recorded case family. Retests without this evidence are reported separately, not treated as verified transfer. Retest success is not automatically mastery. |
