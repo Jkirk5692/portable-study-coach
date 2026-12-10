@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Candidate onboarding marker:** `PSC-1.9.2-NATIVE-LAUNCH-R5-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
+**Candidate onboarding marker:** `PSC-1.9.2-TUTOR-FEEDBACK-R6-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
 
 A portable, source-first study workflow for nursing and other courses. No installation or GitHub account is required to use the conversational method.
 
@@ -8,7 +8,7 @@ A portable, source-first study workflow for nursing and other courses. No instal
 
 Tell your AI just:
 
-> Study with Jkirk5692/portable-study-coach. Read QUICK-START.md and use the native two-card quiz with green Sure / Unsure / Guess controls.
+> Study with Jkirk5692/portable-study-coach. Read QUICK-START.md; use native two-card quizzes and immediate source-based feedback.
 
 Or use the [repository link](https://github.com/Jkirk5692/portable-study-coach). In an ordinary study chat, this means **start or resume studying**, not edit the repository. For a development request, follow the requested development task instead.
 
@@ -31,6 +31,10 @@ If GitHub's repository-page viewer fails, try the actual public manifest and gui
 
 **Critical interaction gate:** Some built-in quiz panels reveal correctness/rationale on the first answer tap, or support only Next/Submit without a separate confidence choice. Do not use those panels for blind-confidence study. Native interactivity is eligible only if the actual available control supports answer selection without grading, then Sure / Unsure / Guess together with the selected IDs, and exactly-once delivery. If that is not known or available, use the two text panels from the outset, not a guessed widget or an auto-graded substitute. A premature reveal voids that item's independent evidence; retain its exposure, do not infer confidence, and preserve the next unexposed item. If the exposed item cannot be validly scored, mark it withdrawn; replace later only with a genuinely independent case. New learner/no attempts means Calibrating or unknown, not Beginner, not 0%, and not zero historical progress unless independently verified.
 
+## Immediate feedback and visual remediation
+
+**Default: immediate tutor mode.** Keep the learner's preferred logical block (1–25, default 10), one question visible. A valid choice plus Sure / Unsure / Guess commits that item once to trusted grading; immediately return Correct/Incorrect, correct answer, brief decisive source-based explanation and locator, then continue. At block/time boundary review every miss and uncertain success, group key misconceptions, use source-grounded diagrams or educational images when meaningful and supported, and schedule genuinely delayed changed-case repairs. A logical block need not be one local widget. Never preload keys for local feedback. Explicit closed-book exam/rapid mode alone withholds feedback until the final ordered receipt. Preserve existing manifests/prefixes and label any requested mode change. See [tutor feedback](docs/TUTOR-FEEDBACK.md).
+
 ## Approved appearance — use these references before rendering
 
 Native controls must preserve the design below when supported. Two separate rounded cards, circular readiness rings, full-width answers, subtle green selection, and three equally sized confidence buttons. The before/after example illustrates that a choice alone does not change readiness, reveal the key, or advance the item. The images are fictional references, not live controls; do not display them instead of the student's actual question.
@@ -45,7 +49,7 @@ Native controls must preserve the design below when supported. Two separate roun
 
 Copy this once, with an authorized source if needed:
 
-> Use Nursing Study Coach (Jkirk5692/portable-study-coach). Find relevant authorized course files, study history and saved preferences first; fill the ten setup fields yourself and ask only real gaps. Use class sources only unless I approve others. Resume the exact pending item or begin from a verified source. Show two separate panels: Readiness with green circular rings (Calibrating if unknown; accuracy and block progress separate), then Question with source/slide, difficulty, four full-width A–D choices and real Sure / Unsure / Guess controls enabled only after selection. Keep the answer hidden until choice and confidence are committed together; commit once, preserve progress, and offer copy/resume. If the repo is unreadable, say version unverified and use these instructions. If the host lacks suitable interactive controls, show both text sections, accept B Sure, and never reveal the key before confidence. Do not substitute an auto-graded quiz.
+> Use Nursing Study Coach (Jkirk5692/portable-study-coach). Find relevant authorized course files, study history and saved preferences first; fill the ten setup fields yourself and ask only real gaps. Use class sources only unless I approve others. Resume the exact pending item or begin from a verified source. Show two separate panels: Readiness with green circular rings (Calibrating if unknown; accuracy and block progress separate), then Question with source/slide, difficulty, four full-width A–D choices and real Sure / Unsure / Guess controls enabled only after selection. Keep the answer hidden until choice and confidence are committed together; commit once, give correct/incorrect, correct answer and brief source-based explanation immediately, then continue. Review actual misses with deeper source-grounded visuals at the block boundary; preserve progress and offer copy/resume. If the repo is unreadable, say version unverified and use these instructions. If the host lacks suitable interactive controls, show both text sections, accept B Sure, and never reveal the key before confidence. Do not substitute an auto-graded quiz.
 
 [Full self-contained quick start](QUICK-START.md). This fallback does not establish repository verification or custom native support.
 
@@ -60,6 +64,7 @@ The [native chat acceptance record](examples/native-chat-acceptance.md) distingu
 | [AI workflow](docs/AI-WORKFLOW.md) | Authorized context discovery, evidence and checkpoint rules |
 | [Setup](docs/SETUP.md) | Source access and optional connections |
 | [Cards](docs/card-layout.md) · [Confidence recovery](docs/CONFIDENCE-RECOVERY.md) | Native UI, blind confidence, exact-once submission and recovery |
+| [Tutor feedback](docs/TUTOR-FEEDBACK.md) | Per-item feedback and deeper source-grounded remediation |
 | [Rapid mode](docs/RAPID-BLOCKS.md) · [Bank continuity](docs/BANK-CONTINUITY.md) | 1–25 items per block, fixed bank and receipt |
 | [Adaptive practice](docs/ADAPTIVE-PRACTICE.md) · [Nursing profiles](docs/NURSING-PROFILES.md) | Course-specific scope, novel questions and due repairs |
 | [Readiness](docs/READINESS.md) · [Index](docs/READINESS-INDEX.md) · [Exam evidence](docs/EXAM-EVIDENCE.md) | Separate accuracy, coverage, mastery and evidence index |

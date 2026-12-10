@@ -2,6 +2,8 @@
 
 ## Unreleased — concise repo-name launch
 
+- R6: default to immediate source-based tutor feedback per committed question, preserve learner-selected 1–25 logical block size, add deeper post-block missed/uncertain decision remediation with supported educational visuals. Explicit closed-book rapid exam mode retains delayed grading. Keep keys out of client, protect receipts/order, and add separate live acceptance requirements. Documentation candidate only; reference engine and release pins unchanged.
+
 - R5: preserve observed Free-account native-card success with its exact fictional bootstrap, distinguish short-link retrieval/text fallback and partial interactive recovery, and prioritize the approved native interaction in the concise quick starter. Clarify Calibrating empty ring, separate accuracy and post-block layout; do not interpret a separate-submit radio form as approved rapid mode. The shorter explicit launch remains a candidate pending actual client acceptance.
 
 - R4: add fictional before/after selection reference, promote existing multi-course and post-block examples, and put a concise no-link fallback directly in README. Preserve R3 retrieval, blind-confidence and ambiguous-item withdrawal rules. Images specify appearance, not live functionality or source access.

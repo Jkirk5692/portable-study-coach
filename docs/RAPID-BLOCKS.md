@@ -1,5 +1,8 @@
 # Rapid practice — v1.6.0
 
+**Default: immediate tutor mode.** Keep the learner's preferred logical block (1–25, default 10), one question visible. A valid choice plus Sure / Unsure / Guess commits that item once to trusted grading; immediately return Correct/Incorrect, correct answer, brief decisive source-based explanation and locator, then continue. At block/time boundary review every miss and uncertain success, group key misconceptions, use source-grounded diagrams or educational images when meaningful and supported, and schedule genuinely delayed changed-case repairs. A logical block need not be one local widget. Never preload keys for local feedback. Explicit closed-book exam/rapid mode alone withholds feedback until the final ordered receipt. Preserve existing manifests/prefixes and label any requested mode change. See [tutor feedback](TUTOR-FEEDBACK.md). Historical local rapid-mode instructions below describe the explicitly selected exam-mode path, not the default tutor mode.
+
+
 Current default: the green ring represents the computed Readiness evidence index (Calibrating if unavailable), with observed Practice accuracy shown separately. An explicitly selected accuracy ring remains labeled Practice accuracy. Never silently interchange the metrics. Follow [START-HERE.md](../START-HERE.md) for the current launch and recovery contract.
 
 

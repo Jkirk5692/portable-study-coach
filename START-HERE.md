@@ -12,6 +12,8 @@ If GitHub's repository-page viewer fails, try the actual public manifest and gui
 
 Start in this chat. Recover existing learner settings, approved sources and pending work before planning. Do not ask a student to copy a long prompt, complete a setup survey, or re-upload a source that is accessible. If the assistant cannot fetch linked detail contracts, follow this self-contained core and state any material capability limit.
 
+**Default: immediate tutor mode.** Keep the learner's preferred logical block (1–25, default 10), one question visible. A valid choice plus Sure / Unsure / Guess commits that item once to trusted grading; immediately return Correct/Incorrect, correct answer, brief decisive source-based explanation and locator, then continue. At block/time boundary review every miss and uncertain success, group key misconceptions, use source-grounded diagrams or educational images when meaningful and supported, and schedule genuinely delayed changed-case repairs. A logical block need not be one local widget. Never preload keys for local feedback. Explicit closed-book exam/rapid mode alone withholds feedback until the final ordered receipt. Preserve existing manifests/prefixes and label any requested mode change. See [tutor feedback](docs/TUTOR-FEEDBACK.md).
+
 ## 1. Discover context before asking
 
 Use all **relevant, available, authorized** context sources and plugins; do not indiscriminately search unrelated accounts or ask for unnecessary personal information. Inspect the current conversation and attached/project files. Recover actually accessible earlier chats, memory, existing study checkpoints and private course profiles. Discover the actual tools and their scoped access: use course portals for instructor scope and released material; connected Drive/cloud folders for class guides, slides, transcripts and practice; relevant school messages/calendars for dates and notices; an existing learner-authorized study tracker for real progress. Follow supplied source links through the appropriate authorized connector. Use a public web lookup for public material only when permitted by the source policy. If a relevant specialized tool is already connected, use it rather than asking the learner to retrieve its data manually.
@@ -76,7 +78,9 @@ C. [option]
 D. [option]  
 Type your answer and confidence, e.g. B Sure. No key until committed.
 
-## Rapid practice mode (learner-selected blocks)
+## Optional closed-book rapid exam mode (learner-selected blocks)
+
+The default is [immediate tutor feedback](docs/TUTOR-FEEDBACK.md), with the same preferred logical block length. The local end-of-block-only protocol below applies only when explicitly requested or already active. Do not conflate these modes.
 
 Honor the learner's saved preference for 1–25 items per card within actual host limits. Show one item at a time; in single mode grade after each valid commitment. In rapid mode, freeze the key-free block and each first response; advance locally after confidence without revealing answers. Construct the full final ordered receipt including the last answer **before** state update and request delivery once using the actual supported host action. A delivery request is not a received or saved result.
 

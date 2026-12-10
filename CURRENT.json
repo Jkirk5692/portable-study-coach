@@ -1,7 +1,7 @@
 {
   "schema": "portable-study-coach.current/v1",
   "build": "1.9.2",
-  "onboarding_marker": "PSC-1.9.2-NATIVE-LAUNCH-R5-CANDIDATE",
+  "onboarding_marker": "PSC-1.9.2-TUTOR-FEEDBACK-R6-CANDIDATE",
   "release_status": "candidate-not-live-certified",
   "default_branch": "main",
   "entry": "README.md",
@@ -11,5 +11,6 @@
   "reference_engine_unchanged": true,
   "quick_start": "QUICK-START.md",
   "visual_reference": "docs/card-style-reference.svg",
-  "acceptance": "examples/native-chat-acceptance.md"
+  "acceptance": "examples/native-chat-acceptance.md",
+  "tutor_feedback": "docs/TUTOR-FEEDBACK.md"
 }
