@@ -102,3 +102,8 @@ See [confidence recovery](CONFIDENCE-RECOVERY.md).
 
 
 The authoritative [card-first startup rule](../START-HERE.md#required-first-study-response--render-both-cards) governs missing-card recovery and unsupported clients. This is a visual and interaction contract, not an installed widget or guarantee that a host can render one.
+
+
+## Exam sprint override
+
+Respect the learner's requested rapid mode, course alternation and strict novelty per [EXAM-SPRINT.md](EXAM-SPRINT.md); no repeat after correct/Sure when requested. Audit source wording and distractors before release. Preserve the native blind-confidence and receipt workflow, and do not import bank-author progress.

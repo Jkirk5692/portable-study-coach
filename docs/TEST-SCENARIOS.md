@@ -143,3 +143,8 @@ Use [the native-chat acceptance record and exact successful fictional bootstrap]
 ## R6 tutor feedback and visual remediation acceptance
 
 Run the fictional acceptance in [TUTOR-FEEDBACK.md](TUTOR-FEEDBACK.md). Verify immediate received first-item grading after confidence, correct/incorrect, correct choice and exact review rationale; one committed item before Next, no answer key in the unanswered card. Verify the next question remains unchanged; duplicate taps and uncertain delivery do not create new scores. Test a wrong and a correct-but-unsure item, exact-set multi-response, interrupted prefix recovery, post-block deeper source-grounded remediation and meaningful visuals or honest text fallback. Compare the same ring layout before/after feedback. Independently exercise optional existing rapid exam mode: no in-block answer feedback; exact final ordered receipt including the last answer. Do not claim live acceptance from instructions or offline tests.
+
+
+## Exam sprint override
+
+Respect the learner's requested rapid mode, course alternation and strict novelty per [EXAM-SPRINT.md](EXAM-SPRINT.md); no repeat after correct/Sure when requested. Audit source wording and distractors before release. Preserve the native blind-confidence and receipt workflow, and do not import bank-author progress.

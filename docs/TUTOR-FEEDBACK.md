@@ -20,3 +20,8 @@ Schedule genuinely distinct delayed retests of wrong/Unsure/Guess decisions with
 ## Acceptance
 
 Use fictional material only. Before choice confidence is disabled; selecting an answer never reveals the key; confidence submits that exact answer once and returns a source-backed short rationale; Next preserves the ordered block and ring meaning. Test a wrong answer, correct-but-unsure, exact-set multi-response, duplicate confidence, uncertain delivery, interruption after an actual commit, and the final block summary. Confirm visuals are correct and postcommit only; text alternative works when unavailable. In separate exam mode, verify no in-block answers or grading and one complete final ordered receipt. This is an instruction/presentation contract, not a deployed host widget, new grading engine, or proof of cross-client acceptance.
+
+
+## Exam sprint override
+
+Respect the learner's requested rapid mode, course alternation and strict novelty per [EXAM-SPRINT.md](EXAM-SPRINT.md); no repeat after correct/Sure when requested. Audit source wording and distractors before release. Preserve the native blind-confidence and receipt workflow, and do not import bank-author progress.

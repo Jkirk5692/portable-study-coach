@@ -1,6 +1,8 @@
 # Nursing Study Coach
 
-**Candidate onboarding marker:** `PSC-1.9.2-TUTOR-FEEDBACK-R6-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
+
+**Exam sprint preference overrides the tutor default.** See [EXAM-SPRINT.md](docs/EXAM-SPRINT.md) for alternating rapid blocks, strict correct/Sure retirement, source-faithful wording and distractor audits. Do not import another learner's results.
+**Candidate onboarding marker:** `PSC-1.9.2-EXAM-SPRINT-R7-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
 
 A portable, source-first study workflow for nursing and other courses. No installation or GitHub account is required to use the conversational method.
 
@@ -8,7 +10,7 @@ A portable, source-first study workflow for nursing and other courses. No instal
 
 Tell your AI just:
 
-> Study with Jkirk5692/portable-study-coach. Read QUICK-START.md; use native two-card quizzes and immediate source-based feedback.
+> Study with Jkirk5692/portable-study-coach. Use native two-card rapid quizzes, 25 per course, alternate courses, green Sure/Unsure/Guess, feedback at block end; no repeats after correct/Sure.
 
 Or use the [repository link](https://github.com/Jkirk5692/portable-study-coach). In an ordinary study chat, this means **start or resume studying**, not edit the repository. For a development request, follow the requested development task instead.
 

@@ -33,3 +33,8 @@ The authoritative candidate selector adaptive_practice.choose supports up to 25 
 ## Readiness-based routing
 
 Use the criterion index's per-skill state alongside the original private evidence, current instructor emphasis and adaptive_practice.choose. High-weight untested and confidently wrong decisions compete for coverage and spaced repairs. Independent retention is the maintenance target. The index is a planning measure, not a forecast.
+
+
+## Exam sprint override
+
+Respect the learner's requested rapid mode, course alternation and strict novelty per [EXAM-SPRINT.md](EXAM-SPRINT.md); no repeat after correct/Sure when requested. Audit source wording and distractors before release. Preserve the native blind-confidence and receipt workflow, and do not import bank-author progress.

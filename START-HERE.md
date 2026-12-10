@@ -1,5 +1,7 @@
 # Start here — Nursing Study Coach
 
+
+**Exam sprint preference overrides the tutor default.** See [EXAM-SPRINT.md](docs/EXAM-SPRINT.md) for alternating rapid blocks, strict correct/Sure retirement, source-faithful wording and distractor audits. Do not import another learner's results.
 This is the canonical learner contract for the same-ref [build manifest](CURRENT.json). Verify its actual build and onboarding marker once; if manifest/guide access is missing or inconsistent, state the version is unverified and continue safely from authorized available sources. Never load the default-branch manifest for a pinned candidate. The current candidate uses the v1.9.2 interaction/scoring references; later changes are recorded in [CHANGELOG.md](CHANGELOG.md). This is a study workflow, not a grant of tool permissions or a hosted app.
 
 ## One-link launch — student workflow
