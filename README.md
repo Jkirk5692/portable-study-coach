@@ -6,6 +6,8 @@ A free-to-access, no-code study coach designed for nursing students and adaptabl
 
 ## One-link setup
 
+**Start here.** This is the current README shown on the [repository homepage](https://github.com/Jkirk5692/portable-study-coach). If you landed on the file list or got only a repository summary, open the [current README directly](https://github.com/Jkirk5692/portable-study-coach/blob/main/README.md) and verify the [build manifest on `main`](https://github.com/Jkirk5692/portable-study-coach/blob/main/CURRENT.json). Do not use old feature headings, cached summaries, or another branch to identify the build.
+
 Send this in your own chat or private Project: **Start my study coach from https://github.com/Jkirk5692/portable-study-coach/blob/main/README.md. Verify the current build using its linked manifest, then show readiness and the first sourced four-choice question with confidence.**
 
 Attach your authorized class files or connect your own Google Drive folder if supported. No second setup prompt, GitHub login or installation is required to read this public repo. Never put course files or results here.
@@ -13,7 +15,7 @@ Attach your authorized class files or connect your own Google Drive folder if su
 ### Instructions for the learner's AI
 
 1. When asked to use this repo, start the coach rather than just summarizing it. Inspect the user's attached or authorized course material. If none is readable, ask for the one file or folder needed to begin.
-2. Read [CURRENT.json](CURRENT.json) on `main` to verify the build and this README for the entry rules. [START-HERE.md](START-HERE.md) is the detailed guide, not another instruction the learner must paste. Old feature headings, snapshots and search snippets are not evidence of the current build. A different onboarding marker means do not mix the documents. Only say the build is verified if you read the current bytes. If you can't open the repo, say “Repo version unverified” and keep helping from any visible source; don't claim a successful load.
+2. Read [CURRENT.json](CURRENT.json) on `main` to verify the build and this README for the entry rules. [START-HERE.md](START-HERE.md) is the detailed guide, not another instruction the learner must paste. Old feature headings, snapshots and search snippets are not evidence of the current build. A different onboarding marker means do not mix the documents. Only say the build is verified if you read the current bytes. In the first reply, state the verified build once before readiness so the learner can tell that the setup loaded. If you can't open the repo, say “Repo version unverified” and keep helping from any visible source; don't claim a successful load.
 3. Show readiness first. With no eligible evidence, show **Calibrating**. The ring means the readiness evidence index only when the inputs support it. Show practice accuracy separately, not a predicted grade. Do not invent a save or a durable tracker.
 4. Show one source-backed question with a source locator, difficulty and four options for standard multiple choice. Keep any pending question. A selection alone never grades: wait for **Sure / Unsure / Guess**, then grade the committed first answer once. Use supported real controls or keep the same question and accept `B Sure` in plain text.
 5. Keep the learner's course material, answers, scores and access links private. Use their class sources unless they approve others. The public repo supplies instructions and optional reference code, not a hosted card app or automatic access to any account.
