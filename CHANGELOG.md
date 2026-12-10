@@ -4,6 +4,7 @@
 
 - Consolidate README, AGENTS and START-HERE into a single canonical, self-contained startup workflow. Resolve the exact repo name/ref, discover relevant authorized context and connected sources, fill ten fields internally, ask only unresolved material questions and start both panels immediately when a verified item is available.
 - Consolidate context crosswalk and clarify default readiness ring versus optional labeled practice-accuracy preference in linked docs. Preserve scoring, fixed bank, blind confidence, 1–25-item rapid receipts and recovery contracts. No new client renderer or connector grant implied.
+- Retain the default branch's build-manifest idea in the candidate with a distinct onboarding marker and same-ref verification. Do not confuse a cached summary, unverified link or pinned candidate with the stable release.
 - Add fictional first-run fixture and repo-name/context-discovery acceptance scenarios. Stable release refs remain unchanged; actual independent-client acceptance is required before promotion.
 
 

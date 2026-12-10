@@ -1,5 +1,7 @@
 # Nursing Study Coach
 
+**Candidate onboarding marker:** `PSC-1.9.2-REPO-NAME-R2-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
+
 A portable, source-first study workflow for nursing and other courses. No installation or GitHub account is required to use the conversational method.
 
 ## Start studying
@@ -9,6 +11,8 @@ Tell your AI just:
 > Jkirk5692/portable-study-coach
 
 Or use the [repository link](https://github.com/Jkirk5692/portable-study-coach). In an ordinary study chat, this means **start or resume studying**, not edit the repository. For a development request, follow the requested development task instead.
+
+Verify the [build manifest](CURRENT.json) from the **same repository ref** as this README and guide. Read the actual bytes, not a search snippet or cached version label. State the verified build/marker once before practice; if unavailable or inconsistent, say “Repo version unverified” and use any available authorized study source without inventing a successful load. An unpinned name uses the current default branch; an explicitly pinned acceptance test uses its pinned ref. Never combine documents from different refs.
 
 **AI: read [START-HERE.md](START-HERE.md) now** from the supplied ref or stable default branch. Resolve the exact repository with your actual tools. Search relevant authorized learner context, prior chats, files, class materials and existing connected apps before asking any setup questions. Fill the ten intake fields internally; ask only unresolved questions that matter. Recover an existing block before opening a new one.
 
