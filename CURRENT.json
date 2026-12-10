@@ -1,7 +1,7 @@
 {
   "schema": "portable-study-coach.current/v1",
   "build": "1.9.2",
-  "onboarding_marker": "PSC-1.9.2-REPO-NAME-R3-CANDIDATE",
+  "onboarding_marker": "PSC-1.9.2-CARD-STYLE-R4-CANDIDATE",
   "release_status": "candidate-not-live-certified",
   "default_branch": "main",
   "entry": "README.md",
@@ -9,5 +9,6 @@
   "history": "VERSIONS.md",
   "notes": "CHANGELOG.md",
   "reference_engine_unchanged": true,
-  "quick_start": "QUICK-START.md"
+  "quick_start": "QUICK-START.md",
+  "visual_reference": "docs/card-style-reference.svg"
 }

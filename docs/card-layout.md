@@ -5,7 +5,13 @@
 Current default: the green ring represents the computed Readiness evidence index (Calibrating if unavailable), with observed Practice accuracy shown separately. An explicitly selected accuracy ring remains labeled Practice accuracy. Never silently interchange the metrics. Follow [START-HERE.md](../START-HERE.md) for the current launch and recovery contract.
 
 
-![Dark-mode reconstructed snapshot](card-snapshot.svg)
+![Fictional selection disabled/enabled states](card-style-reference.svg)
+
+![Fictional current multi-course rings](compact-card-snapshot.svg)
+
+[Earlier reconstruction](card-snapshot.svg) · [Post-block review](rapid-feedback-snapshot.svg)
+
+The new-learner example keeps the neutral Calibrating ring and exact question unchanged before and after selection. The answer row alone becomes selected; confidence becomes available. This is visual acceptance, not proof of host interaction.
 
 The snapshot is a design reference with fictional course names and data, not a device screenshot or a claim of new-client testing.
 

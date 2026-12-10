@@ -2,6 +2,8 @@
 
 ## Unreleased — concise repo-name launch
 
+- R4: add fictional before/after selection reference, promote existing multi-course and post-block examples, and put a concise no-link fallback directly in README. Preserve R3 retrieval, blind-confidence and ambiguous-item withdrawal rules. Images specify appearance, not live functionality or source access.
+
 - Address observed logged-out quiz incompatibility: same-ref raw text retrieval fallback, compact QUICK-START, capability gate against auto-grading quizzes and unsupported learner levels, and single-defensible-option checks. Guest test confirmed ordinary selection/advancement but failed blind confidence and repo access; raw retry and recovery unverified. Native external-client acceptance remains open.
 
 - Consolidate README, AGENTS and START-HERE into a single canonical, self-contained startup workflow. Resolve the exact repo name/ref, discover relevant authorized context and connected sources, fill ten fields internally, ask only unresolved material questions and start both panels immediately when a verified item is available.

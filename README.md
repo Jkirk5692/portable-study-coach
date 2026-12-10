@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Candidate onboarding marker:** `PSC-1.9.2-REPO-NAME-R3-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
+**Candidate onboarding marker:** `PSC-1.9.2-CARD-STYLE-R4-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
 
 A portable, source-first study workflow for nursing and other courses. No installation or GitHub account is required to use the conversational method.
 
@@ -31,12 +31,29 @@ If GitHub's repository-page viewer fails, try the actual public manifest and gui
 
 **Critical interaction gate:** Some built-in quiz panels reveal correctness/rationale on the first answer tap, or support only Next/Submit without a separate confidence choice. Do not use those panels for blind-confidence study. Native interactivity is eligible only if the actual available control supports answer selection without grading, then Sure / Unsure / Guess together with the selected IDs, and exactly-once delivery. If that is not known or available, use the two text panels from the outset, not a guessed widget or an auto-graded substitute. A premature reveal voids that item's independent evidence; retain its exposure, do not infer confidence, and preserve the next unexposed item. If the exposed item cannot be validly scored, mark it withdrawn; replace later only with a genuinely independent case. New learner/no attempts means Calibrating or unknown, not Beginner, not 0%, and not zero historical progress unless independently verified.
 
-![Fictional approved layout reference, not live UI](docs/compact-card-snapshot.svg)
+## Approved appearance — use these references before rendering
+
+Native controls must preserve the design below when supported. Two separate rounded cards, circular readiness rings, full-width answers, subtle green selection, and three equally sized confidence buttons. The before/after example illustrates that a choice alone does not change readiness, reveal the key, or advance the item. The images are fictional references, not live controls; do not display them instead of the student's actual question.
+
+![Fictional before/after selection states](docs/card-style-reference.svg)
+
+![Fictional multi-course readiness reference](docs/compact-card-snapshot.svg)
+
+[Post-block feedback appearance](docs/rapid-feedback-snapshot.svg)
+
+## Short fallback when external links cannot be read
+
+Copy this once, with an authorized source if needed:
+
+> Use Nursing Study Coach (Jkirk5692/portable-study-coach). Find relevant authorized course files, study history and saved preferences first; fill the ten setup fields yourself and ask only real gaps. Use class sources only unless I approve others. Resume the exact pending item or begin from a verified source. Show two separate panels: Readiness with green circular rings (Calibrating if unknown; accuracy and block progress separate), then Question with source/slide, difficulty, four full-width A–D choices and real Sure / Unsure / Guess controls enabled only after selection. Keep the answer hidden until choice and confidence are committed together; commit once, preserve progress, and offer copy/resume. If the repo is unreadable, say version unverified and use these instructions. If the host lacks suitable interactive controls, show both text sections, accept B Sure, and never reveal the key before confidence. Do not substitute an auto-graded quiz.
+
+[Full self-contained quick start](QUICK-START.md). This fallback does not establish repository verification or custom native support.
 
 ## Core documentation
 
 | Read when needed | Purpose |
 | --- | --- |
+| [Quick start](QUICK-START.md) | Short self-contained startup and appearance contract |
 | [START-HERE](START-HERE.md) | Authoritative complete study contract, ten intake fields and fallback |
 | [AI workflow](docs/AI-WORKFLOW.md) | Authorized context discovery, evidence and checkpoint rules |
 | [Setup](docs/SETUP.md) | Source access and optional connections |
