@@ -2,6 +2,8 @@
 
 ## Unreleased — concise repo-name launch
 
+- R5: preserve observed Free-account native-card success with its exact fictional bootstrap, distinguish short-link retrieval/text fallback and partial interactive recovery, and prioritize the approved native interaction in the concise quick starter. Clarify Calibrating empty ring, separate accuracy and post-block layout; do not interpret a separate-submit radio form as approved rapid mode. The shorter explicit launch remains a candidate pending actual client acceptance.
+
 - R4: add fictional before/after selection reference, promote existing multi-course and post-block examples, and put a concise no-link fallback directly in README. Preserve R3 retrieval, blind-confidence and ambiguous-item withdrawal rules. Images specify appearance, not live functionality or source access.
 
 - Address observed logged-out quiz incompatibility: same-ref raw text retrieval fallback, compact QUICK-START, capability gate against auto-grading quizzes and unsupported learner levels, and single-defensible-option checks. Guest test confirmed ordinary selection/advancement but failed blind confidence and repo access; raw retry and recovery unverified. Native external-client acceptance remains open.

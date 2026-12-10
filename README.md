@@ -1,6 +1,6 @@
 # Nursing Study Coach
 
-**Candidate onboarding marker:** `PSC-1.9.2-CARD-STYLE-R4-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
+**Candidate onboarding marker:** `PSC-1.9.2-NATIVE-LAUNCH-R5-CANDIDATE`. [Build manifest](CURRENT.json) · [Full guide](START-HERE.md). The existing stable release is unchanged; this candidate requires actual client acceptance.
 
 A portable, source-first study workflow for nursing and other courses. No installation or GitHub account is required to use the conversational method.
 
@@ -8,13 +8,13 @@ A portable, source-first study workflow for nursing and other courses. No instal
 
 Tell your AI just:
 
-> Jkirk5692/portable-study-coach
+> Study with Jkirk5692/portable-study-coach. Read QUICK-START.md and use the native two-card quiz with green Sure / Unsure / Guess controls.
 
 Or use the [repository link](https://github.com/Jkirk5692/portable-study-coach). In an ordinary study chat, this means **start or resume studying**, not edit the repository. For a development request, follow the requested development task instead.
 
 Verify the [build manifest](CURRENT.json) from the **same repository ref** as this README and guide. Read the actual bytes, not a search snippet or cached version label. State the verified build/marker once before practice; if unavailable or inconsistent, say “Repo version unverified” and use any available authorized study source without inventing a successful load. An unpinned name uses the current default branch; an explicitly pinned acceptance test uses its pinned ref. Never combine documents from different refs.
 
-**AI: read [START-HERE.md](START-HERE.md) now** from the supplied ref or stable default branch. Resolve the exact repository with your actual tools. Search relevant authorized learner context, prior chats, files, class materials and existing connected apps before asking any setup questions. Fill the ten intake fields internally; ask only unresolved questions that matter. Recover an existing block before opening a new one.
+**AI: read [QUICK-START.md](QUICK-START.md) first**, then [START-HERE.md](START-HERE.md) for the detailed workflow as needed from the supplied ref or stable default branch. Resolve the exact repository with your actual tools. Search relevant authorized learner context, prior chats, files, class materials and existing connected apps before asking any setup questions. Fill the ten intake fields internally; ask only unresolved questions that matter. Recover an existing block before opening a new one.
 
 Once a usable source and eligible question are available, the first practice response must contain **both** independent panels:
 
@@ -48,6 +48,8 @@ Copy this once, with an authorized source if needed:
 > Use Nursing Study Coach (Jkirk5692/portable-study-coach). Find relevant authorized course files, study history and saved preferences first; fill the ten setup fields yourself and ask only real gaps. Use class sources only unless I approve others. Resume the exact pending item or begin from a verified source. Show two separate panels: Readiness with green circular rings (Calibrating if unknown; accuracy and block progress separate), then Question with source/slide, difficulty, four full-width A–D choices and real Sure / Unsure / Guess controls enabled only after selection. Keep the answer hidden until choice and confidence are committed together; commit once, preserve progress, and offer copy/resume. If the repo is unreadable, say version unverified and use these instructions. If the host lacks suitable interactive controls, show both text sections, accept B Sure, and never reveal the key before confidence. Do not substitute an auto-graded quiz.
 
 [Full self-contained quick start](QUICK-START.md). This fallback does not establish repository verification or custom native support.
+
+The [native chat acceptance record](examples/native-chat-acceptance.md) distinguishes observed success, design drift, and unverified shorter launches. A signed-in Free account demonstrated both custom cards and a full two-question result with a detailed bootstrap; raw-link-only launch retrieved the repo but selected text fallback. This short launch adds an explicit native-card request and still needs live acceptance.
 
 ## Core documentation
 

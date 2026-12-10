@@ -28,6 +28,8 @@ This repository supplies a visual specification and a conversational prompt, not
 
 ## First-response acceptance (one-link launch)
 
+A Free-account R4 native test with explicit custom-card instructions showed working green answer selection, confidence activation and local advancement, then a correct two-question result. A short link-only test chose text fallback; re-rendering preserved its pending question but produced radio choices, a linear bar and a separate submit button. These are different acceptance outcomes. Keep a Calibrating ring empty, show observed accuracy separately after a block, and preserve the green circular index ring across responses. Confidence should directly commit once in the approved native rapid flow. A separate-submit fallback can preserve blind confidence but is not an exact design pass. See [native chat acceptance](../examples/native-chat-acceptance.md).
+
 Once source evidence permits a practice item, display both panels in the same response, immediately. The readiness card is required even for a new learner: show Calibrating when the current criterion index is unavailable, and show verified practice accuracy separately. Present the exact pending or first eligible question, not an instruction to build a card. Use available native selectable controls with the current v1.9.2 confidence/receipt behavior. Never substitute a static snapshot or source code for live controls. In a text-only client, keep both visible sections and accept typed answer plus confidence. The [card-first startup rule](../START-HERE.md#required-first-study-response--render-both-cards) is authoritative for launch and missing-card recovery. No new UI implementation or external-client certification is implied.
 
 ## Cross-client fallback
